@@ -1,0 +1,18 @@
+
+batch of 1 | V = 151936 | forward pass: 28.19 ms
+  greedy: 0.028 ms, 0.1 % of the forward pass
+  temperature, draw: 0.177 ms, 0.6 % of the forward pass
+  top-k 50, draw: 0.352 ms, 1.2 % of the forward pass
+  top-p 0.9, draw: 0.435 ms, 1.5 % of the forward pass
+  repetition penalty, greedy: 0.098 ms, 0.3 % of the forward pass
+  all of them: 0.699 ms, 2.5 % of the forward pass
+  top-p 0.9 on the CPU: 17.5 ms, 62 % of the forward pass
+
+batch of 32 | V = 151936 | forward pass: 28.3 ms
+  greedy: 0.038 ms, 0.1 % of the forward pass
+  temperature, draw: 0.252 ms, 0.9 % of the forward pass
+  top-k 50, draw: 0.489 ms, 1.7 % of the forward pass
+  top-p 0.9, draw: 1.616 ms, 5.7 % of the forward pass
+  repetition penalty, greedy: 0.122 ms, 0.4 % of the forward pass
+  all of them: 1.851 ms, 6.5 % of the forward pass
+  top-p 0.9 on the CPU: 166.4 ms, 588 % of the forward pass

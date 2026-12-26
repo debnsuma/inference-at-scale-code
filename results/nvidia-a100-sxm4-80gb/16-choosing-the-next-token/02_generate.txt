@@ -1,0 +1,28 @@
+
+greedy
+  that it's always a little bit of a mystery. The sea is a place of endless possibilities, and it's always changing. The sea is also a place of mystery, and it's always changing. The sea is a place of mystery, and it's always changing. The se
+  tokens to choose from, on average: 1 | repeated three-token runs: 62 % | mean log-probability: -0.66
+
+greedy, repetition penalty 1.3
+  that it's always a little bit of everything. The ocean has its own rhythm, and as we've learned from our time on this planet over 4 billion years ago (and even more in recent times), life forms have adapted to survive here. But what if you 
+  tokens to choose from, on average: 1 | repeated three-token runs: 0 % | mean log-probability: -2.09
+
+temperature 1
+  that it's full of mysteries, as every shoreline is seen from the sky, offering endless possibilities, enigmatic, like a half-solved puzzle. For every beach, there is a story of the past, the present, the future. This collection of poems cel
+  tokens to choose from, on average: 151936 | repeated three-token runs: 0 % | mean log-probability: -2.27
+
+temperature 1.5
+  that it soon bands Little Lettuce The cartoon in question, initially baisi-fused, clears.". The pointسرطان is that perhaps droomer intellectuals energy_player Community/dev-schema.ALIGN_TOP Why são wraps.Title.SelectedIndexChanged由於직มีปัญหา
+  tokens to choose from, on average: 151936 | repeated three-token runs: 0 % | mean log-probability: -10.43
+
+temperature 1.5, top-k 50
+  that it is full of mystery, as every shoreline at the southern fringe of the Great Barrier Reef, on a weekend. This sentence seems to contain some grammatical or structural issues. Let me correct it for you. The current sentence is: "the be
+  tokens to choose from, on average: 51 | repeated three-token runs: 24 % | mean log-probability: -1.49
+
+temperature 1.5, top-p 0.9
+  that it soon gets to you不论迟早layın. What is the meaning of the epiceused on this sentence. Hero's son was drooping faintly, having been struck by a wave but steadily putting itself back together. ins Conflict Restoration_statement? user in _
+  tokens to choose from, on average: 28684 | repeated three-token runs: 0 % | mean log-probability: -7.33
+
+temperature 0.8, top-p 0.9
+  that it's full of mysteries, and every day there are new discoveries to be made. Which of the following statements is an example of a scientific fact? A. The moon is made of green cheese. B. The moon is made of green cheese. C. The moon is 
+  tokens to choose from, on average: 5 | repeated three-token runs: 27 % | mean log-probability: -0.74

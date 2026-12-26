@@ -1,0 +1,35 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 256,
+  "vocabulary": 151936,
+  "rows": [
+    {
+      "batch": 1,
+      "vocabulary": 151936,
+      "forward_ms": 28.194790706038475,
+      "samplers": {
+        "greedy": 0.02840743400156498,
+        "temperature, draw": 0.17671450041234493,
+        "top-k 50, draw": 0.35225460305809975,
+        "top-p 0.9, draw": 0.43511390686035156,
+        "repetition penalty, greedy": 0.09807967580854893,
+        "all of them": 0.6992442067712545
+      },
+      "top_p_cpu_ms": 17.547938972711563
+    },
+    {
+      "batch": 32,
+      "vocabulary": 151936,
+      "forward_ms": 28.299584053456783,
+      "samplers": {
+        "greedy": 0.03783591091632843,
+        "temperature, draw": 0.25197560898959637,
+        "top-k 50, draw": 0.4885897506028414,
+        "top-p 0.9, draw": 1.616077497601509,
+        "repetition penalty, greedy": 0.1215827651321888,
+        "all of them": 1.85145135037601
+      },
+      "top_p_cpu_ms": 166.38862574473023
+    }
+  ]
+}

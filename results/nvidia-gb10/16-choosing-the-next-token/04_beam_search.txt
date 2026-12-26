@@ -1,0 +1,15 @@
+Part one: the likeliest continuation found, by number of beams
+1 beams | log-probability -23.59 | that it's always... well, there's always a beach. But the best thing about living in the city is that
+2 beams | log-probability -15.98 | that you can always find a place to sit and relax. The best thing about living by the sea is that you
+4 beams | log-probability -20.91 | that you get to see the ocean every day. The ocean is the most important part of the Earth's surface, and
+8 beams | log-probability -13.4 | that you get to see the ocean every day. The best thing about living by the sea is that you get to
+
+Part two: what each step costs
+context 256 | 1 beams | step 25.3 ms | reorder 0.0 ms | cache 31 MB | 18 blocks, or 18 if shared
+context 256 | 2 beams | step 21.3 ms | reorder 0.68 ms | cache 61 MB | 36 blocks, or 19 if shared
+context 256 | 4 beams | step 22.0 ms | reorder 1.21 ms | cache 122 MB | 72 blocks, or 21 if shared
+context 256 | 8 beams | step 23.3 ms | reorder 2.15 ms | cache 245 MB | 144 blocks, or 25 if shared
+context 2048 | 1 beams | step 27.5 ms | reorder 0.0 ms | cache 227 MB | 130 blocks, or 130 if shared
+context 2048 | 2 beams | step 25.7 ms | reorder 4.26 ms | cache 453 MB | 260 blocks, or 131 if shared
+context 2048 | 4 beams | step 32.0 ms | reorder 7.91 ms | cache 906 MB | 520 blocks, or 133 if shared
+context 2048 | 8 beams | step 45.1 ms | reorder 14.69 ms | cache 1813 MB | 1040 blocks, or 137 if shared

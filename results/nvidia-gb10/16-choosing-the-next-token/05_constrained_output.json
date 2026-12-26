@@ -1,0 +1,894 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "states": 39,
+  "vocabulary": 151936,
+  "compile_s": 1.7107648379897,
+  "table_bytes": 47404032,
+  "samples": 16,
+  "free": {
+    "texts": [
+      "{\"name\": \"Elara Song\", \"age\": 28}",
+      "{\n  \"name\": \"Aria Vey\",\n  \"age\": 27\n}",
+      "{\n  \"name\": \"Lira Vey\",\n  \"age\": 27\n}",
+      "{\"name\": \"Elara Voss\", \"age\": 27}",
+      "{\n  \"name\": \"Lynara Vey\",\n  \"age\": 28\n}",
+      "{\n  \"name\": \"Eldrin Voss\",\n  \"age\": 34\n}",
+      "{\n  \"name\": \"Elara Voss\",\n  \"age\": 28\n}",
+      "{\"name\": \"Eira Mendez\", \"age\": 27}",
+      "{\"name\": \"Liora Veyra\", \"age\": 27}",
+      "```json\n{\n  \"name\": \"Lila Voss\",\n  \"age\": 28\n}\n```",
+      "{\n  \"name\": \"Elias Varen\",\n  \"age\": 28\n}",
+      "{\n  \"name\": \"Elara Voss\",\n  \"age\": 28\n}",
+      "```json\n{\n  \"name\": \"Elena Voss\",\n  \"age\": 28\n}\n```",
+      "{\n  \"name\": \"Arya Stark\",\n  \"age\": 16\n}",
+      "{\"name\": \"Elara Voss\", \"age\": 28}",
+      "{\n  \"name\": \"Elara Veyne\",\n  \"age\": 28\n}"
+    ],
+    "log": [],
+    "step_ms": 22.05553950369358,
+    "mask_ms": 0.0,
+    "parse": 14,
+    "match": 5
+  },
+  "held": {
+    "texts": [
+      "{\"name\": \"Elara Song\", \"age\": 28}",
+      "{\"name\": \"Zara Voss\", \"age\": 28}",
+      "{\"name\": \"Elara Voss\", \"age\": 27}",
+      "{\"name\": \"Elara Voss\", \"age\": 27}",
+      "{\"name\": \"Elara Voss\", \"age\": 27}",
+      "{\"name\": \"Eira Thorn\", \"age\": 27}",
+      "{\"name\": \"Elara Voss\", \"age\": 27}",
+      "{\"name\": \"Eira Mendez\", \"age\": 27}",
+      "{\"name\": \"Liora Veyra\", \"age\": 27}",
+      "{\"name\": \"Elara Voss\", \"age\": 28}",
+      "{\"name\": \"Elara Voss\", \"age\": 24}",
+      "{\"name\": \"Aria Voss\", \"age\": 24}",
+      "{\"name\": \"Elena Voss\", \"age\": 28}",
+      "{\"name\": \"Leonard\", \"age\": 32}",
+      "{\"name\": \"Elara Voss\", \"age\": 28}",
+      "{\"name\": \"Aria Voss\", \"age\": 24}"
+    ],
+    "log": [
+      {
+        "allowed": 2,
+        "legal_mass": 0.4524652063846588,
+        "token": "{\""
+      },
+      {
+        "allowed": 4,
+        "legal_mass": 1.0,
+        "token": "name"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 0.9999963045120239,
+        "token": "\":"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 66761,
+        "legal_mass": 0.9999903440475464,
+        "token": "El"
+      },
+      {
+        "allowed": 62451,
+        "legal_mass": 0.9999982118606567,
+        "token": "ara"
+      },
+      {
+        "allowed": 45913,
+        "legal_mass": 0.999468982219696,
+        "token": " Song"
+      },
+      {
+        "allowed": 1573,
+        "legal_mass": 0.999999463558197,
+        "token": "\","
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 3,
+        "legal_mass": 1.0,
+        "token": "age"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": "\":"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9968273043632507,
+        "token": " "
+      },
+      {
+        "allowed": 10,
+        "legal_mass": 1.0,
+        "token": "2"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 1.0,
+        "token": "8"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 1.0,
+        "token": "}"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9999992847442627,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9998643398284912,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.4533323049545288,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.10641870647668839,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.5925012826919556,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.8353078961372375,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9463351368904114,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9520364999771118,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9734238982200623,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9792031049728394,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.979319155216217,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9911278486251831,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9961156845092773,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9971591234207153,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.997397780418396,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9980263113975525,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9986286163330078,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9990032315254211,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9990173578262329,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989725351333618,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9986555576324463,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9982126951217651,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9986407160758972,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989149570465088,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989436268806458,
+        "token": "<|im_end|>"
+      }
+    ],
+    "step_ms": 22.122947990894318,
+    "mask_ms": 0.26554950326681137,
+    "parse": 16,
+    "match": 16
+  },
+  "slow": {
+    "texts": [
+      "{\"name\": \"Lira Vey\", \"age\": 27}"
+    ],
+    "log": [
+      {
+        "allowed": 2,
+        "legal_mass": 0.4198228716850281,
+        "token": "{\""
+      },
+      {
+        "allowed": 4,
+        "legal_mass": 1.0,
+        "token": "name"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 0.999995231628418,
+        "token": "\":"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 66761,
+        "legal_mass": 0.9999891519546509,
+        "token": "L"
+      },
+      {
+        "allowed": 65121,
+        "legal_mass": 0.9999316930770874,
+        "token": "ira"
+      },
+      {
+        "allowed": 52970,
+        "legal_mass": 0.999690592288971,
+        "token": " V"
+      },
+      {
+        "allowed": 37391,
+        "legal_mass": 0.9999771118164062,
+        "token": "ey"
+      },
+      {
+        "allowed": 17410,
+        "legal_mass": 0.999648928642273,
+        "token": "\","
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 3,
+        "legal_mass": 1.0,
+        "token": "age"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": "\":"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9914224743843079,
+        "token": " "
+      },
+      {
+        "allowed": 10,
+        "legal_mass": 0.9999999403953552,
+        "token": "2"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 1.0,
+        "token": "7"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 1.0,
+        "token": "}"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9999994039535522,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9998664855957031,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.5850068926811218,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.1818048655986786,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.622175931930542,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.8930956125259399,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9575915336608887,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9763927459716797,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9813187718391418,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9765010476112366,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9792585968971252,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.992929995059967,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9968563318252563,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9976460337638855,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9978635907173157,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9983001351356506,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9987691044807434,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989861845970154,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9991207718849182,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989369511604309,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9985775947570801,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9985830783843994,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.998711347579956,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9988837838172913,
+        "token": "<|im_end|>"
+      }
+    ],
+    "step_ms": 25.26901151239872,
+    "mask_ms": 24.348783992230892,
+    "parse": 1,
+    "match": 1
+  },
+  "fast": {
+    "texts": [
+      "{\"name\": \"Lira Vey\", \"age\": 27}"
+    ],
+    "log": [
+      {
+        "allowed": 2,
+        "legal_mass": 0.4198228716850281,
+        "token": "{\""
+      },
+      {
+        "allowed": 4,
+        "legal_mass": 1.0,
+        "token": "name"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 0.999995231628418,
+        "token": "\":"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 66761,
+        "legal_mass": 0.9999891519546509,
+        "token": "L"
+      },
+      {
+        "allowed": 65121,
+        "legal_mass": 0.9999316930770874,
+        "token": "ira"
+      },
+      {
+        "allowed": 52970,
+        "legal_mass": 0.999690592288971,
+        "token": " V"
+      },
+      {
+        "allowed": 37391,
+        "legal_mass": 0.9999771118164062,
+        "token": "ey"
+      },
+      {
+        "allowed": 17410,
+        "legal_mass": 0.999648928642273,
+        "token": "\","
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 3,
+        "legal_mass": 1.0,
+        "token": "age"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": "\":"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9914224743843079,
+        "token": " "
+      },
+      {
+        "allowed": 10,
+        "legal_mass": 0.9999999403953552,
+        "token": "2"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 1.0,
+        "token": "7"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 1.0,
+        "token": "}"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9999994039535522,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9998664855957031,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.5850068926811218,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.1818048655986786,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.622175931930542,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.8930956125259399,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9575915336608887,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9763927459716797,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9813187718391418,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9765010476112366,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9792585968971252,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.992929995059967,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9968563318252563,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9976460337638855,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9978635907173157,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9983001351356506,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9987691044807434,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989861845970154,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9991207718849182,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9989369511604309,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9985775947570801,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9985830783843994,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.998711347579956,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9988837838172913,
+        "token": "<|im_end|>"
+      }
+    ],
+    "step_ms": 24.772368013858795,
+    "mask_ms": 0.03750499337911606,
+    "parse": 1,
+    "match": 1
+  },
+  "poem": {
+    "texts": [
+      "{\"name\": \"The Sea\", \"age\": 300}"
+    ],
+    "log": [
+      {
+        "allowed": 2,
+        "legal_mass": 1.0026282026842637e-09,
+        "token": "{\""
+      },
+      {
+        "allowed": 4,
+        "legal_mass": 9.464750974075287e-07,
+        "token": "name"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 0.9999544620513916,
+        "token": "\":"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 1.0,
+        "token": " \""
+      },
+      {
+        "allowed": 66761,
+        "legal_mass": 0.9999995231628418,
+        "token": "The"
+      },
+      {
+        "allowed": 58455,
+        "legal_mass": 0.9999984502792358,
+        "token": " Sea"
+      },
+      {
+        "allowed": 27882,
+        "legal_mass": 0.8519160151481628,
+        "token": "\","
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 0.9998780488967896,
+        "token": " \""
+      },
+      {
+        "allowed": 3,
+        "legal_mass": 2.1370537339748807e-08,
+        "token": "a"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 4.5239636689564655e-14,
+        "token": "ge"
+      },
+      {
+        "allowed": 2,
+        "legal_mass": 0.9999998807907104,
+        "token": "\":"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.5,
+        "token": " "
+      },
+      {
+        "allowed": 10,
+        "legal_mass": 0.9999985694885254,
+        "token": "3"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 0.9968327283859253,
+        "token": "0"
+      },
+      {
+        "allowed": 11,
+        "legal_mass": 0.9525744318962097,
+        "token": "0"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 1.7656383022313094e-09,
+        "token": "}"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.032129328697919846,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 5.05868296470785e-13,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 1.7603413198230555e-06,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.0027998103760182858,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.2415957897901535,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.6329476237297058,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.6210485696792603,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.5521522164344788,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.7603692412376404,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.8787192702293396,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.8918704390525818,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9348934292793274,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9629771709442139,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.954279899597168,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9706576466560364,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9829112887382507,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9881033301353455,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9909998774528503,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9920958876609802,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.992864727973938,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.992811381816864,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9943181872367859,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9954881072044373,
+        "token": "<|im_end|>"
+      },
+      {
+        "allowed": 1,
+        "legal_mass": 0.9957385063171387,
+        "token": "<|im_end|>"
+      }
+    ],
+    "step_ms": 24.767879001796246,
+    "mask_ms": 0.03746500611305237,
+    "parse": 1,
+    "match": 1
+  },
+  "narrow_steps": 7,
+  "content_steps": 16
+}

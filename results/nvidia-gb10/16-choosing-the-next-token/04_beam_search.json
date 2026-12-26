@@ -1,0 +1,257 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "prompt": "The best thing about living by the sea is",
+  "new_tokens": 24,
+  "block": 16,
+  "quality": [
+    {
+      "width": 1,
+      "context": 9,
+      "text": " that it's always... well, there's always a beach. But the best thing about living in the city is that",
+      "total_logp": -23.592041015625,
+      "step_ms": 24.889458008110523,
+      "reorder_ms": 0.0,
+      "cache_bytes": 3784704,
+      "blocks_own": 3,
+      "blocks_shared": 3
+    },
+    {
+      "width": 2,
+      "context": 9,
+      "text": " that you can always find a place to sit and relax.  The best thing about living by the sea is that you",
+      "total_logp": -15.97530460357666,
+      "step_ms": 20.64859749376774,
+      "reorder_ms": 0.2699334993958473,
+      "cache_bytes": 7569408,
+      "blocks_own": 6,
+      "blocks_shared": 5
+    },
+    {
+      "width": 4,
+      "context": 9,
+      "text": " that you get to see the ocean every day. The ocean is the most important part of the Earth's surface, and",
+      "total_logp": -20.914037704467773,
+      "step_ms": 20.755968004465103,
+      "reorder_ms": 0.2808540016412735,
+      "cache_bytes": 15138816,
+      "blocks_own": 12,
+      "blocks_shared": 9
+    },
+    {
+      "width": 8,
+      "context": 9,
+      "text": " that you get to see the ocean every day.  The best thing about living by the sea is that you get to",
+      "total_logp": -13.40085220336914,
+      "step_ms": 21.04994149506092,
+      "reorder_ms": 0.35279151052236557,
+      "cache_bytes": 30277632,
+      "blocks_own": 24,
+      "blocks_shared": 15
+    }
+  ],
+  "small": {
+    "width": 3,
+    "context": 9,
+    "text": " that you get to see the",
+    "total_logp": -4.929998874664307,
+    "trace": [
+      {
+        "parent": [
+          0,
+          0,
+          0
+        ],
+        "total": [
+          -0.6970776319503784,
+          -0.9470776319503784,
+          -3.947077751159668
+        ],
+        "token": [
+          " that",
+          " the",
+          " being"
+        ]
+      },
+      {
+        "parent": [
+          0,
+          0,
+          1
+        ],
+        "total": [
+          -1.6932518482208252,
+          -1.8182517290115356,
+          -2.4402456283569336
+        ],
+        "token": [
+          " you",
+          " it",
+          " view"
+        ]
+      },
+      {
+        "parent": [
+          0,
+          1,
+          0
+        ],
+        "total": [
+          -2.522947311401367,
+          -2.831131935119629,
+          -3.522947311401367
+        ],
+        "token": [
+          " can",
+          "'s",
+          " get"
+        ]
+      },
+      {
+        "parent": [
+          2,
+          1,
+          0
+        ],
+        "total": [
+          -4.025781154632568,
+          -4.372119903564453,
+          -4.379324913024902
+        ],
+        "token": [
+          " to",
+          " always",
+          " always"
+        ]
+      },
+      {
+        "parent": [
+          0,
+          2,
+          0
+        ],
+        "total": [
+          -4.535591125488281,
+          -4.721436023712158,
+          -6.285591125488281
+        ],
+        "token": [
+          " see",
+          " find",
+          " know"
+        ]
+      },
+      {
+        "parent": [
+          0,
+          1,
+          1
+        ],
+        "total": [
+          -4.929998874664307,
+          -5.37936544418335,
+          -5.87936544418335
+        ],
+        "token": [
+          " the",
+          " a",
+          " something"
+        ]
+      }
+    ],
+    "step_ms": 20.66110099107027,
+    "reorder_ms": 0.26934999972581863,
+    "cache_bytes": 5160960,
+    "blocks_own": 3,
+    "blocks_shared": 3
+  },
+  "cost": [
+    {
+      "width": 1,
+      "context": 256,
+      "text": " users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part of machine",
+      "total_logp": -0.0919354259967804,
+      "step_ms": 25.27352850139141,
+      "reorder_ms": 0.0,
+      "cache_bytes": 32112640,
+      "blocks_own": 18,
+      "blocks_shared": 18
+    },
+    {
+      "width": 2,
+      "context": 256,
+      "text": " users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part of machine",
+      "total_logp": -0.09803174436092377,
+      "step_ms": 21.26420099288225,
+      "reorder_ms": 0.6781659945845604,
+      "cache_bytes": 64225280,
+      "blocks_own": 36,
+      "blocks_shared": 19
+    },
+    {
+      "width": 4,
+      "context": 256,
+      "text": " users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part of machine",
+      "total_logp": -0.09803174436092377,
+      "step_ms": 22.046825997531414,
+      "reorder_ms": 1.2119219899177551,
+      "cache_bytes": 128450560,
+      "blocks_own": 72,
+      "blocks_shared": 21
+    },
+    {
+      "width": 8,
+      "context": 256,
+      "text": " users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part of machine",
+      "total_logp": -0.09803174436092377,
+      "step_ms": 23.3260690048337,
+      "reorder_ms": 2.1472619995474815,
+      "cache_bytes": 256901120,
+      "blocks_own": 144,
+      "blocks_shared": 25
+    },
+    {
+      "width": 1,
+      "context": 2048,
+      "text": " learning that users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part",
+      "total_logp": -0.0004508261918090284,
+      "step_ms": 27.493781998753548,
+      "reorder_ms": 0.0,
+      "cache_bytes": 237633536,
+      "blocks_own": 130,
+      "blocks_shared": 130
+    },
+    {
+      "width": 2,
+      "context": 2048,
+      "text": " learning that users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part",
+      "total_logp": -0.00047883603838272393,
+      "step_ms": 25.670965500175953,
+      "reorder_ms": 4.260155007243156,
+      "cache_bytes": 475267072,
+      "blocks_own": 260,
+      "blocks_shared": 131
+    },
+    {
+      "width": 4,
+      "context": 2048,
+      "text": " learning that users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part",
+      "total_logp": -0.0004367609799373895,
+      "step_ms": 31.95492299646139,
+      "reorder_ms": 7.911993496119976,
+      "cache_bytes": 950534144,
+      "blocks_own": 520,
+      "blocks_shared": 133
+    },
+    {
+      "width": 8,
+      "context": 2048,
+      "text": " learning that users actually touch. Inference is the part of machine learning that users actually touch. Inference is the part",
+      "total_logp": -0.0004367609799373895,
+      "step_ms": 45.081736989319324,
+      "reorder_ms": 14.691633492708206,
+      "cache_bytes": 1901068288,
+      "blocks_own": 1040,
+      "blocks_shared": 137
+    }
+  ]
+}

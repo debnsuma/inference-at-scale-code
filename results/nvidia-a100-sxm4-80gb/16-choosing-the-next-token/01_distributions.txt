@@ -1,0 +1,14 @@
+
+prompt: 'Thank you very' | V = 151936
+T = 0.5 | top token ' much' 1.0 | entropy 0.0 bits
+T = 1.0 | top token ' much' 0.998 | entropy 0.02 bits
+T = 1.5 | top token ' much' 0.95 | entropy 0.76 bits
+top-k with k = 10 keeps 10 tokens holding 1.0 of the probability
+top-p with p = 0.9 keeps 1 tokens holding 0.998
+
+prompt: 'Once upon a time, there was a' | V = 151936
+T = 0.5 | top token ' man' 0.257 | entropy 3.26 bits
+T = 1.0 | top token ' man' 0.073 | entropy 8.37 bits
+T = 1.5 | top token ' man' 0.015 | entropy 12.67 bits
+top-k with k = 10 keeps 10 tokens holding 0.394 of the probability
+top-p with p = 0.9 keeps 1173 tokens holding 0.9
