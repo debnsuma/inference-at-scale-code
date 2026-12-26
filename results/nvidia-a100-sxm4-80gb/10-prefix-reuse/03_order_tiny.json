@@ -1,0 +1,134 @@
+{
+  "budget": 12,
+  "prefix": 8,
+  "requests": [
+    "A1",
+    "B1",
+    "A2",
+    "B2",
+    "A3",
+    "B3"
+  ],
+  "orders": {
+    "first come, first served": {
+      "steps": [
+        {
+          "name": "A1",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "A"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "B1",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "B"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "A2",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "A"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "B2",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "B"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "A3",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "A"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "B3",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "B"
+          ],
+          "tree_tokens": 10
+        }
+      ],
+      "found": 0,
+      "total": 60
+    },
+    "longest cached prefix first": {
+      "steps": [
+        {
+          "name": "A1",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "A"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "A2",
+          "hit": 8,
+          "tokens": 10,
+          "held": [
+            "A"
+          ],
+          "tree_tokens": 12
+        },
+        {
+          "name": "A3",
+          "hit": 8,
+          "tokens": 10,
+          "held": [
+            "A"
+          ],
+          "tree_tokens": 12
+        },
+        {
+          "name": "B1",
+          "hit": 0,
+          "tokens": 10,
+          "held": [
+            "B"
+          ],
+          "tree_tokens": 10
+        },
+        {
+          "name": "B2",
+          "hit": 8,
+          "tokens": 10,
+          "held": [
+            "B"
+          ],
+          "tree_tokens": 12
+        },
+        {
+          "name": "B3",
+          "hit": 8,
+          "tokens": 10,
+          "held": [
+            "B"
+          ],
+          "tree_tokens": 12
+        }
+      ],
+      "found": 32,
+      "total": 60
+    }
+  }
+}

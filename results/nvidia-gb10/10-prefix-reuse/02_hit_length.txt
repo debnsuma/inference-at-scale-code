@@ -1,0 +1,11 @@
+0 of 4096 tokens cached: 392.1 ms to the first token, 4096 tokens computed
+512 of 4096 tokens cached: 481.9 ms to the first token, 3584 tokens computed
+1024 of 4096 tokens cached: 398.4 ms to the first token, 3072 tokens computed
+2048 of 4096 tokens cached: 258.3 ms to the first token, 2048 tokens computed
+3072 of 4096 tokens cached: 139.8 ms to the first token, 1024 tokens computed
+4096 of 4096 tokens cached: 41.4 ms to the first token, 1 tokens computed
+the first token chosen is the same every time: True
+finding 4096 cached tokens and joining their rows: 4.4 ms
+the tree holds 4096 tokens in 448 MB: 112 KB per token
+one attention call over all 4096 rows, causal: 0.97 ms
+one attention call over the last 3072 rows, with a mask: 4.71 ms

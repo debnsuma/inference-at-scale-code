@@ -1,0 +1,51 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "prompt_tokens": 4096,
+  "rows": [
+    {
+      "cached": 0,
+      "computed": 4096,
+      "ttft_ms": 392.11614198982716,
+      "first": 50
+    },
+    {
+      "cached": 512,
+      "computed": 3584,
+      "ttft_ms": 481.8598449975252,
+      "first": 50
+    },
+    {
+      "cached": 1024,
+      "computed": 3072,
+      "ttft_ms": 398.4145450145006,
+      "first": 50
+    },
+    {
+      "cached": 2048,
+      "computed": 2048,
+      "ttft_ms": 258.3130719959736,
+      "first": 50
+    },
+    {
+      "cached": 3072,
+      "computed": 1024,
+      "ttft_ms": 139.77713198959827,
+      "first": 50
+    },
+    {
+      "cached": 4096,
+      "computed": 1,
+      "ttft_ms": 41.44955100119114,
+      "first": 50
+    }
+  ],
+  "find_ms": 4.4484460055828094,
+  "same_first_token": true,
+  "bytes_per_token": 114688.0,
+  "layers": 28,
+  "kernel": {
+    "rows": 3072,
+    "whole_ms": 0.9748009890317917,
+    "rest_ms": 4.714758023619652
+  }
+}

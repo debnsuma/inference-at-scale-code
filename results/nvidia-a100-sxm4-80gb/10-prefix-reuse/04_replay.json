@@ -1,0 +1,178 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "patience": 12,
+  "chat": [
+    {
+      "order": "arrival order",
+      "budget": 1000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 0,
+      "hit_rate": 0.0,
+      "ttft_ms": 32.29597148895264,
+      "longest_wait": 9
+    },
+    {
+      "order": "longest prefix",
+      "budget": 1000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 30300,
+      "hit_rate": 0.8657142857142858,
+      "ttft_ms": 35.244683873653415,
+      "longest_wait": 36
+    },
+    {
+      "order": "arrival order",
+      "budget": 2000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 22800,
+      "hit_rate": 0.6514285714285715,
+      "ttft_ms": 35.502331697940825,
+      "longest_wait": 9
+    },
+    {
+      "order": "longest prefix",
+      "budget": 2000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 31800,
+      "hit_rate": 0.9085714285714286,
+      "ttft_ms": 35.27675335407257,
+      "longest_wait": 36
+    },
+    {
+      "order": "arrival order",
+      "budget": 4000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 24150,
+      "hit_rate": 0.69,
+      "ttft_ms": 35.71373354196548,
+      "longest_wait": 9
+    },
+    {
+      "order": "longest prefix",
+      "budget": 4000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 31800,
+      "hit_rate": 0.9085714285714286,
+      "ttft_ms": 35.5788400888443,
+      "longest_wait": 36
+    },
+    {
+      "order": "arrival order",
+      "budget": 8000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 31800,
+      "hit_rate": 0.9085714285714286,
+      "ttft_ms": 36.05290675163269,
+      "longest_wait": 9
+    },
+    {
+      "order": "longest prefix",
+      "budget": 8000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 31800,
+      "hit_rate": 0.9085714285714286,
+      "ttft_ms": 35.814968538284305,
+      "longest_wait": 36
+    },
+    {
+      "order": "longest prefix, patient",
+      "budget": 1000,
+      "requests": 40,
+      "prompt_tokens": 35000,
+      "found": 20100,
+      "hit_rate": 0.5742857142857143,
+      "ttft_ms": 34.96398986577988,
+      "longest_wait": 18
+    }
+  ],
+  "few_shot": [
+    {
+      "order": "arrival order",
+      "budget": 1000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 0,
+      "hit_rate": 0.0,
+      "ttft_ms": 37.88978459835052,
+      "longest_wait": 39
+    },
+    {
+      "order": "longest prefix",
+      "budget": 1000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 0,
+      "hit_rate": 0.0,
+      "ttft_ms": 37.8871124625206,
+      "longest_wait": 39
+    },
+    {
+      "order": "arrival order",
+      "budget": 2000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 9600,
+      "hit_rate": 0.19047619047619047,
+      "ttft_ms": 37.88151451349258,
+      "longest_wait": 39
+    },
+    {
+      "order": "longest prefix",
+      "budget": 2000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 43200,
+      "hit_rate": 0.8571428571428571,
+      "ttft_ms": 36.692847836017606,
+      "longest_wait": 39
+    },
+    {
+      "order": "arrival order",
+      "budget": 4000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 30000,
+      "hit_rate": 0.5952380952380952,
+      "ttft_ms": 37.21187961101532,
+      "longest_wait": 39
+    },
+    {
+      "order": "longest prefix",
+      "budget": 4000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 43200,
+      "hit_rate": 0.8571428571428571,
+      "ttft_ms": 36.35282100439072,
+      "longest_wait": 39
+    },
+    {
+      "order": "arrival order",
+      "budget": 8000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 43200,
+      "hit_rate": 0.8571428571428571,
+      "ttft_ms": 36.61334443092346,
+      "longest_wait": 39
+    },
+    {
+      "order": "longest prefix",
+      "budget": 8000,
+      "requests": 40,
+      "prompt_tokens": 50400,
+      "found": 43200,
+      "hit_rate": 0.8571428571428571,
+      "ttft_ms": 36.43419086933136,
+      "longest_wait": 39
+    }
+  ]
+}

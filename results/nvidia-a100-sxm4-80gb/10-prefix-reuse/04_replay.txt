@@ -1,0 +1,19 @@
+chat: 40 requests, 35000 prompt tokens
+  1000 rows | arrival order | found 0% | first token 32.3 ms | longest wait 9
+  1000 rows | longest prefix | found 87% | first token 35.2 ms | longest wait 36
+  2000 rows | arrival order | found 65% | first token 35.5 ms | longest wait 9
+  2000 rows | longest prefix | found 91% | first token 35.3 ms | longest wait 36
+  4000 rows | arrival order | found 69% | first token 35.7 ms | longest wait 9
+  4000 rows | longest prefix | found 91% | first token 35.6 ms | longest wait 36
+  8000 rows | arrival order | found 91% | first token 36.1 ms | longest wait 9
+  8000 rows | longest prefix | found 91% | first token 35.8 ms | longest wait 36
+  1000 rows | longest prefix, patient | found 57% | first token 35.0 ms | longest wait 18
+few_shot: 40 requests, 50400 prompt tokens
+  1000 rows | arrival order | found 0% | first token 37.9 ms | longest wait 39
+  1000 rows | longest prefix | found 0% | first token 37.9 ms | longest wait 39
+  2000 rows | arrival order | found 19% | first token 37.9 ms | longest wait 39
+  2000 rows | longest prefix | found 86% | first token 36.7 ms | longest wait 39
+  4000 rows | arrival order | found 60% | first token 37.2 ms | longest wait 39
+  4000 rows | longest prefix | found 86% | first token 36.4 ms | longest wait 39
+  8000 rows | arrival order | found 86% | first token 36.6 ms | longest wait 39
+  8000 rows | longest prefix | found 86% | first token 36.4 ms | longest wait 39

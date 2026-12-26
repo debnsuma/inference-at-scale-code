@@ -1,0 +1,15 @@
+Three sequences in the tree: 12 tokens stored for 21 tokens of text
+[1, 2, 3] | readers: 0 | last used at 3
+    [4, 5, 6] | readers: 0 | last used at 2
+        [7, 8] | readers: 0 | last used at 1
+        [9, 9] | readers: 0 | last used at 2
+    [7, 7] | readers: 0 | last used at 3
+
+prompt: [1, 2, 3, 4, 5, 6, 9, 5, 5, 5]
+block hashes find 4 tokens: whole blocks of 4 only
+the radix tree finds 7 tokens: the match ends where the prompt differs
+
+Shrunk to a budget of 8 tokens while a request reads [1, 2, 3, 4, 5, 6, 9, 9]
+[1, 2, 3] | readers: 1 | last used at 4
+    [4, 5, 6] | readers: 1 | last used at 4
+        [9, 9] | readers: 1 | last used at 4

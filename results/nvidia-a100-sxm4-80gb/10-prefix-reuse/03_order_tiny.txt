@@ -1,0 +1,16 @@
+first come, first served
+  A1 finds 0 of 10 tokens. The tree now holds prefix A in 10 tokens
+  B1 finds 0 of 10 tokens. The tree now holds prefix B in 10 tokens
+  A2 finds 0 of 10 tokens. The tree now holds prefix A in 10 tokens
+  B2 finds 0 of 10 tokens. The tree now holds prefix B in 10 tokens
+  A3 finds 0 of 10 tokens. The tree now holds prefix A in 10 tokens
+  B3 finds 0 of 10 tokens. The tree now holds prefix B in 10 tokens
+  found in the cache: 0 of 60 prompt tokens
+longest cached prefix first
+  A1 finds 0 of 10 tokens. The tree now holds prefix A in 10 tokens
+  A2 finds 8 of 10 tokens. The tree now holds prefix A in 12 tokens
+  A3 finds 8 of 10 tokens. The tree now holds prefix A in 12 tokens
+  B1 finds 0 of 10 tokens. The tree now holds prefix B in 10 tokens
+  B2 finds 8 of 10 tokens. The tree now holds prefix B in 12 tokens
+  B3 finds 8 of 10 tokens. The tree now holds prefix B in 12 tokens
+  found in the cache: 32 of 60 prompt tokens

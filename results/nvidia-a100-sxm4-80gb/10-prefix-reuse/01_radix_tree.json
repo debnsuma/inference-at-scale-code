@@ -1,0 +1,132 @@
+{
+  "stored": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      9
+    ],
+    [
+      1,
+      2,
+      3,
+      7,
+      7
+    ]
+  ],
+  "prompt": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    5,
+    5,
+    5
+  ],
+  "block": 4,
+  "by_hash": 4,
+  "by_tree": 7,
+  "text_tokens": 21,
+  "before": [
+    {
+      "tokens": [
+        1,
+        2,
+        3
+      ],
+      "refs": 1,
+      "used": 4,
+      "children": [
+        {
+          "tokens": [
+            4,
+            5,
+            6
+          ],
+          "refs": 1,
+          "used": 4,
+          "children": [
+            {
+              "tokens": [
+                7,
+                8
+              ],
+              "refs": 0,
+              "used": 1,
+              "children": []
+            },
+            {
+              "tokens": [
+                9,
+                9
+              ],
+              "refs": 1,
+              "used": 4,
+              "children": []
+            }
+          ]
+        },
+        {
+          "tokens": [
+            7,
+            7
+          ],
+          "refs": 0,
+          "used": 3,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "tokens": [
+        1,
+        2,
+        3
+      ],
+      "refs": 1,
+      "used": 4,
+      "children": [
+        {
+          "tokens": [
+            4,
+            5,
+            6
+          ],
+          "refs": 1,
+          "used": 4,
+          "children": [
+            {
+              "tokens": [
+                9,
+                9
+              ],
+              "refs": 1,
+              "used": 4,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tokens_after": 8
+}

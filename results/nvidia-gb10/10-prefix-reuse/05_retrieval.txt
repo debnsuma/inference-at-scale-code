@@ -1,0 +1,14 @@
+as retrieved | found 45% of 43200 prompt tokens | first token after 81.5 ms
+one fixed order | found 65% of 43200 prompt tokens | first token after 60.7 ms
+most popular first | found 64% of 43200 prompt tokens | first token after 62.2 ms
+
+document D cached behind X, reused behind Y: relative difference of its values
+  layer 0 : 0.0
+  layer 1 : 0.064
+  layer 2 : 0.086
+  layer 4 : 0.146
+  layer 8 : 0.207
+  layer 16 : 0.224
+  layer 27 : 0.172
+  largest, in layer 14 : 0.371
+with the reused rows the model's first choice changes at 3 of 40 positions
