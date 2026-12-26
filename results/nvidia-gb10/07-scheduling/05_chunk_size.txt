@@ -1,21 +1,21 @@
-one 4096-token prompt alone, budget 64 -> 64 passes, 1691 ms
-one 4096-token prompt alone, budget 256 -> 16 passes, 595 ms
-one 4096-token prompt alone, budget 512 -> 8 passes, 427 ms
-one 4096-token prompt alone, budget 1024 -> 4 passes, 401 ms
-one 4096-token prompt alone, budget 4096 -> 1 passes, 527 ms
+one 4096-token prompt alone, budget 64 -> 64 passes, 1746 ms
+one 4096-token prompt alone, budget 256 -> 16 passes, 611 ms
+one 4096-token prompt alone, budget 512 -> 8 passes, 439 ms
+one 4096-token prompt alone, budget 1024 -> 4 passes, 421 ms
+one 4096-token prompt alone, budget 4096 -> 1 passes, 533 ms
 now the workload of 40 requests
 budget 64 tokens per pass
-  time to first token: long prompts 4565 ms, short prompts 3283 ms
-  worst stall 45 ms, time per output token 32.3 ms, 83 tokens/s
+  time to first token: long prompts 4927 ms, short prompts 3559 ms
+  worst stall 53 ms, time per output token 33.3 ms, 81 tokens/s
 budget 256 tokens per pass
-  time to first token: long prompts 630 ms, short prompts 340 ms
-  worst stall 60 ms, time per output token 35.4 ms, 114 tokens/s
+  time to first token: long prompts 680 ms, short prompts 395 ms
+  worst stall 67 ms, time per output token 36.9 ms, 113 tokens/s
 budget 512 tokens per pass
-  time to first token: long prompts 407 ms, short prompts 177 ms
-  worst stall 77 ms, time per output token 35.7 ms, 115 tokens/s
+  time to first token: long prompts 430 ms, short prompts 217 ms
+  worst stall 86 ms, time per output token 37.6 ms, 114 tokens/s
 budget 1024 tokens per pass
-  time to first token: long prompts 377 ms, short prompts 173 ms
-  worst stall 132 ms, time per output token 38.5 ms, 115 tokens/s
+  time to first token: long prompts 381 ms, short prompts 197 ms
+  worst stall 135 ms, time per output token 39.5 ms, 115 tokens/s
 budget 4096 tokens per pass
-  time to first token: long prompts 424 ms, short prompts 287 ms
-  worst stall 507 ms, time per output token 43.8 ms, 114 tokens/s
+  time to first token: long prompts 458 ms, short prompts 337 ms
+  worst stall 506 ms, time per output token 45.0 ms, 113 tokens/s

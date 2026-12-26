@@ -1,12 +1,12 @@
 Qwen/Qwen3-1.7B, 64 tokens of context per sequence
-B = 1: one step 23.8 ms, 42 tokens/s from the GPU, 42.0 tokens/s for each sequence
-B = 2: one step 20.2 ms, 99 tokens/s from the GPU, 49.6 tokens/s for each sequence
-B = 4: one step 20.5 ms, 195 tokens/s from the GPU, 48.8 tokens/s for each sequence
-B = 8: one step 20.9 ms, 383 tokens/s from the GPU, 47.8 tokens/s for each sequence
-B = 16: one step 22.1 ms, 724 tokens/s from the GPU, 45.2 tokens/s for each sequence
-B = 32: one step 23.5 ms, 1360 tokens/s from the GPU, 42.5 tokens/s for each sequence
-B = 64: one step 27.8 ms, 2299 tokens/s from the GPU, 35.9 tokens/s for each sequence
-B = 128: one step 37.7 ms, 3395 tokens/s from the GPU, 26.5 tokens/s for each sequence
-B = 256: one step 58.1 ms, 4405 tokens/s from the GPU, 17.2 tokens/s for each sequence
+B = 1: one step 24.7 ms, 40 tokens/s from the GPU, 40.5 tokens/s for each sequence
+B = 2: one step 20.5 ms, 98 tokens/s from the GPU, 48.8 tokens/s for each sequence
+B = 4: one step 20.8 ms, 192 tokens/s from the GPU, 48.1 tokens/s for each sequence
+B = 8: one step 21.4 ms, 375 tokens/s from the GPU, 46.8 tokens/s for each sequence
+B = 16: one step 22.5 ms, 712 tokens/s from the GPU, 44.5 tokens/s for each sequence
+B = 32: one step 24.3 ms, 1315 tokens/s from the GPU, 41.1 tokens/s for each sequence
+B = 64: one step 28.4 ms, 2251 tokens/s from the GPU, 35.2 tokens/s for each sequence
+B = 128: one step 38.8 ms, 3296 tokens/s from the GPU, 25.7 tokens/s for each sequence
+B = 256: one step 59.2 ms, 4321 tokens/s from the GPU, 16.9 tokens/s for each sequence
 
-256 sequences together: 105 times the tokens per second, and a step takes 2.44 times as long.
+256 sequences together: 107 times the tokens per second, and a step takes 2.4 times as long.

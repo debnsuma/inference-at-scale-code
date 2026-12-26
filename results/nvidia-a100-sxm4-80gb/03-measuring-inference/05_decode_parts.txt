@@ -1,8 +1,8 @@
 one decode step of Qwen/Qwen3-1.7B, part by part (256 tokens in the cache)
-attention: 19.39 ms, 55%
-norms: 7.33 ms, 21%
-feed-forward: 4.36 ms, 12%
-between the parts: 3.86 ms, 11%
+attention: 18.15 ms, 55%
+norms: 6.87 ms, 21%
+feed-forward: 4.1 ms, 12%
+between the parts: 3.48 ms, 11%
 output layer: 0.38 ms, 1%
 embedding: 0.05 ms, 0%
-all parts: 35.4 ms (the hooks add some waiting of their own)
+all parts: 33.0 ms (the hooks add some waiting of their own)

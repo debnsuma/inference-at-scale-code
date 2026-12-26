@@ -50,7 +50,8 @@ def plan(policy, budget, order, active, waiting, free):
     room = prompt_room(policy, budget, len(decoding))
     queue = [r for r in active if not r.decoding] + waiting  # in order of arrival
     if order == "shortest":
-        queue.sort(key=lambda r: len(r.prompt) - r.fed)  # least prompt left goes first
+        # the prompt with the fewest tokens left to read goes first
+        queue.sort(key=lambda r: len(r.prompt) - r.fed)
     pieces = []
     for r in queue:
         if room <= 0:

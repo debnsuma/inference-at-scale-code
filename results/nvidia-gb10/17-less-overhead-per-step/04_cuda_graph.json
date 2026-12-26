@@ -2,9 +2,11 @@
   "model": "Qwen/Qwen3-1.7B",
   "context": 256,
   "s_max": 512,
-  "eager_ms": 25.964172993553802,
-  "capture_ms": 20.11116500943899,
-  "replay_ms": 23.01403702585958,
-  "queued_ms": 0.12020699796266854,
-  "same_tokens": true
+  "eager_ms": 25.744475977262482,
+  "capture_ms": 18.832831003237516,
+  "replay_ms": 22.93799299513921,
+  "queued_ms": 0.11369501589797437,
+  "same_tokens": true,
+  "same_scores": 32,
+  "steps": 32
 }

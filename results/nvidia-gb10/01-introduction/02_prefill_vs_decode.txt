@@ -1,12 +1,12 @@
 prompt of 128 tokens
-  prefill: 29.8 ms, so 4296 tokens/s
-  one decode step: 25.1 ms, so 40 tokens/s
+  prefill: 29.4 ms, so 4357 tokens/s
+  one decode step: 26.4 ms, so 38 tokens/s
 prompt of 512 tokens
-  prefill: 47.4 ms, so 10792 tokens/s
-  one decode step: 25.0 ms, so 40 tokens/s
+  prefill: 47.1 ms, so 10876 tokens/s
+  one decode step: 25.5 ms, so 39 tokens/s
 prompt of 2048 tokens
-  prefill: 170.1 ms, so 12039 tokens/s
-  one decode step: 26.8 ms, so 37 tokens/s
+  prefill: 170.1 ms, so 12041 tokens/s
+  one decode step: 28.4 ms, so 35 tokens/s
 prompt of 8192 tokens
-  prefill: 825.3 ms, so 9927 tokens/s
-  one decode step: 36.2 ms, so 28 tokens/s
+  prefill: 819.5 ms, so 9996 tokens/s
+  one decode step: 37.0 ms, so 27 tokens/s

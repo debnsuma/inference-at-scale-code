@@ -1,13 +1,13 @@
 {
   "model": "Qwen/Qwen3-1.7B",
   "context": 256,
-  "hooked_step_ms": 26.678892850031843,
+  "hooked_step_ms": 27.454235700133722,
   "parts_ms": {
-    "embedding": 0.0146703481732402,
-    "norms": 2.0569967717165127,
-    "attention": 7.616133456758689,
-    "feed-forward": 12.50323143976857,
-    "output layer": 3.439177799737081,
-    "between the parts": 1.0486830338777509
+    "embedding": 0.014248050865717232,
+    "norms": 2.044390568335075,
+    "attention": 7.820411067223176,
+    "feed-forward": 13.025164499413222,
+    "output layer": 3.5469871523673646,
+    "between the parts": 1.003034361929167
   }
 }

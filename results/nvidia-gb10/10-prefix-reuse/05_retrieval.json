@@ -9,7 +9,7 @@
       "hit_rate": 0.44907407407407407,
       "found": 19400,
       "prompt_tokens": 43200,
-      "ttft_ms": 81.47145126909018,
+      "ttft_ms": 81.54783670008183,
       "tree_tokens": 24400,
       "first": [
         {
@@ -73,7 +73,7 @@
       "hit_rate": 0.6527777777777778,
       "found": 28200,
       "prompt_tokens": 43200,
-      "ttft_ms": 60.74436413000027,
+      "ttft_ms": 59.68871780335903,
       "tree_tokens": 15600,
       "first": [
         {
@@ -137,7 +137,7 @@
       "hit_rate": 0.6435185185185185,
       "found": 27800,
       "prompt_tokens": 43200,
-      "ttft_ms": 62.165476029117904,
+      "ttft_ms": 62.89549480080605,
       "tree_tokens": 16000,
       "first": [
         {

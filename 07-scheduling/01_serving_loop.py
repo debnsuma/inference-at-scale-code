@@ -20,8 +20,9 @@ MODEL = "Qwen/Qwen3-1.7B"
 TEXT = ("Inference is the part of machine learning that users actually touch. A model is trained "
         "once, but it answers requests millions of times, one token at a time. ")
 SLOTS = 3
-# (arrives at, in seconds; prompt tokens; answer tokens) for requests A, B, C and D
-PLAN = [(0.00, 48, 9), (0.00, 24, 5), (0.07, 64, 7), (0.12, 32, 6)]
+# (arrives at, in seconds; prompt tokens; answer tokens) for requests A, B, C and D.
+# D arrives just behind C, while B is still writing, so it finds every slot taken.
+PLAN = [(0.00, 48, 9), (0.00, 24, 5), (0.07, 64, 7), (0.08, 32, 6)]
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 tok = AutoTokenizer.from_pretrained(MODEL)

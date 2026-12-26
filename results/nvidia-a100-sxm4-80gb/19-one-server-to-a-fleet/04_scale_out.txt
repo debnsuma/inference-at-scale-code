@@ -1,6 +1,6 @@
-2 replicas, offered 3.5 requests a second
-  goodput: 2.9 a second, p99 first token 480 ms, prefix hits 89 %
+2 replicas, offered 3.6 requests a second
+  goodput: 2.9 a second, p99 first token 468 ms, prefix hits 89 %
 4 replicas, offered 7.1 requests a second
-  goodput: 7.0 a second, p99 first token 710 ms, prefix hits 77 %
-8 replicas, offered 14.1 requests a second
-  goodput: 13.3 a second, p99 first token 822 ms, prefix hits 73 %
+  goodput: 7.1 a second, p99 first token 786 ms, prefix hits 81 %
+8 replicas, offered 14.3 requests a second
+  goodput: 13.4 a second, p99 first token 790 ms, prefix hits 74 %

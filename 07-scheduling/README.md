@@ -23,8 +23,8 @@ Run one script, or all of them, from the repository root:
 
 On a DGX Spark, `02_stall.py` prints lines like these:
 
-    4 sequences decoding on their own: a step takes 22.4 ms
-    a 4096-token prompt joins: 524.6 ms, 23.4 times longer (prompt alone: 534.6 ms)
+    4 sequences decoding on their own: a step takes 22.7 ms
+    a 4096-token prompt joins: 523.8 ms, 23.0 times longer (prompt alone: 523.4 ms)
 
 and `03_one_arrival.py` shows the worst gap between a user's tokens falling from about half a
 second under prefill first to a few hundredths of a second under chunked prefill.

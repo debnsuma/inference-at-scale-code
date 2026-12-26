@@ -5,47 +5,47 @@
   "queue_limit": 1,
   "share": 0.15,
   "cost_tokens": 8036,
-  "quiet_requests": 173,
-  "noisy_requests": 335,
+  "quiet_requests": 177,
+  "noisy_requests": 348,
   "runs": [
     {
       "door": "open door",
       "ordinary": {
-        "requests": 173,
+        "requests": 177,
         "rejected": 0,
-        "ttft_p50_ms": 5008.3725564653005,
-        "ttft_p99_ms": 10372.582833089777,
-        "hit_rate": 0.5317919075144508,
-        "good_share": 0.057803468208092484,
-        "goodput": 0.670939809239156
+        "ttft_p50_ms": 4851.029144248482,
+        "ttft_p99_ms": 10871.287924964385,
+        "hit_rate": 0.559322033898305,
+        "good_share": 0.05084745762711865,
+        "goodput": 0.6024063368481049
       },
       "noisy_refused": 0.0
     },
     {
       "door": "queue limit",
       "ordinary": {
-        "requests": 173,
+        "requests": 177,
         "rejected": 80,
-        "ttft_p50_ms": 257.89396963879517,
-        "ttft_p99_ms": 825.7547658801869,
-        "hit_rate": 0.4946236559139785,
-        "good_share": 0.5375722543352601,
-        "goodput": 6.23974022592415
+        "ttft_p50_ms": 256.97849953338505,
+        "ttft_p99_ms": 847.497889488886,
+        "hit_rate": 0.5567010309278351,
+        "good_share": 0.5480225988700564,
+        "goodput": 6.492601630474019
       },
-      "noisy_refused": 0.4626865671641791
+      "noisy_refused": 0.4885057471264368
     },
     {
       "door": "token allowance",
       "ordinary": {
-        "requests": 173,
+        "requests": 177,
         "rejected": 0,
-        "ttft_p50_ms": 261.0048070432942,
-        "ttft_p99_ms": 814.4799775504819,
-        "hit_rate": 0.6242774566473989,
-        "good_share": 0.9942196531791907,
-        "goodput": 11.540164718913482
+        "ttft_p50_ms": 284.66710082086064,
+        "ttft_p99_ms": 842.3024817822577,
+        "hit_rate": 0.6666666666666666,
+        "good_share": 1.0,
+        "goodput": 11.847324624679395
       },
-      "noisy_refused": 0.8328358208955224
+      "noisy_refused": 0.8362068965517241
     }
   ]
 }

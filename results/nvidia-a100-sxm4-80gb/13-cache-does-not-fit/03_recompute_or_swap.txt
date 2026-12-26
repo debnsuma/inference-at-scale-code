@@ -1,15 +1,15 @@
 context of 512 tokens: a cache of 56 MB
-  recompute (a prefill): 29.9 ms
-  swap, ordinary memory: 7.1 ms out, 8.4 ms in
+  recompute (a prefill): 30.7 ms
+  swap, ordinary memory: 7.4 ms out, 8.7 ms in
   swap, pinned memory: 3.1 ms out, 3.3 ms in, which is 16.7 GB/s
   the cache that came back is identical: True
 context of 2048 tokens: a cache of 224 MB
-  recompute (a prefill): 56.5 ms
-  swap, ordinary memory: 17.9 ms out, 24.8 ms in
-  swap, pinned memory: 9.6 ms out, 10.2 ms in, which is 21.6 GB/s
+  recompute (a prefill): 56.6 ms
+  swap, ordinary memory: 19.0 ms out, 25.8 ms in
+  swap, pinned memory: 9.6 ms out, 10.1 ms in, which is 21.6 GB/s
   the cache that came back is identical: True
 context of 8192 tokens: a cache of 896 MB
-  recompute (a prefill): 230.7 ms
-  swap, ordinary memory: 62.4 ms out, 87.9 ms in
-  swap, pinned memory: 36.3 ms out, 37.9 ms in, which is 23.1 GB/s
+  recompute (a prefill): 231.6 ms
+  swap, ordinary memory: 65.0 ms out, 91.6 ms in
+  swap, pinned memory: 36.4 ms out, 38.1 ms in, which is 23.0 GB/s
   the cache that came back is identical: True

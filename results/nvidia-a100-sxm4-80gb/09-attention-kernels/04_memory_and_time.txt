@@ -1,28 +1,28 @@
 S = 512  one table of scores is 0.01 GB
   kernel: 0.08 ms, 0.018 GB extra
-  tiled:  0.48 ms, 0.032 GB extra, differs from the kernel by at most 0.016
-  plain:  0.23 ms, 0.026 GB extra, differs from the kernel by at most 0.016
+  tiled:  0.49 ms, 0.032 GB extra, differs from the kernel by at most 0.016
+  plain:  0.22 ms, 0.026 GB extra, differs from the kernel by at most 0.016
 S = 1024  one table of scores is 0.03 GB
-  kernel: 0.11 ms, 0.004 GB extra
+  kernel: 0.1 ms, 0.004 GB extra
   tiled:  0.7 ms, 0.103 GB extra, differs from the kernel by at most 0.023
-  plain:  0.45 ms, 0.075 GB extra, differs from the kernel by at most 0.016
+  plain:  0.44 ms, 0.075 GB extra, differs from the kernel by at most 0.016
 S = 2048  one table of scores is 0.12 GB
   kernel: 0.22 ms, 0.008 GB extra
-  tiled:  1.82 ms, 0.138 GB extra, differs from the kernel by at most 0.016
+  tiled:  1.81 ms, 0.138 GB extra, differs from the kernel by at most 0.016
   plain:  1.49 ms, 0.27 GB extra, differs from the kernel by at most 0.016
 S = 4096  one table of scores is 0.5 GB
-  kernel: 0.6 ms, 0.016 GB extra
+  kernel: 0.61 ms, 0.016 GB extra
   tiled:  5.67 ms, 0.146 GB extra, differs from the kernel by at most 0.023
-  plain:  6.18 ms, 1.039 GB extra, differs from the kernel by at most 0.016
+  plain:  6.17 ms, 1.039 GB extra, differs from the kernel by at most 0.016
 S = 8192  one table of scores is 2.0 GB
   kernel: 2.0 ms, 0.032 GB extra
-  tiled:  19.93 ms, 0.161 GB extra, differs from the kernel by at most 0.023
-  plain:  25.19 ms, 4.102 GB extra, differs from the kernel by at most 0.016
+  tiled:  19.85 ms, 0.161 GB extra, differs from the kernel by at most 0.023
+  plain:  23.82 ms, 4.102 GB extra, differs from the kernel by at most 0.016
 S = 16384  one table of scores is 8.0 GB
-  kernel: 5.73 ms, 0.063 GB extra
-  tiled:  67.11 ms, 0.193 GB extra, differs from the kernel by at most 0.016
-  plain:  72.67 ms, 16.32 GB extra, differs from the kernel by at most 0.016
+  kernel: 5.82 ms, 0.063 GB extra
+  tiled:  67.04 ms, 0.193 GB extra, differs from the kernel by at most 0.016
+  plain:  72.5 ms, 16.32 GB extra, differs from the kernel by at most 0.016
 S = 32768  one table of scores is 32.0 GB
-  kernel: 22.63 ms, 0.127 GB extra
-  tiled:  259.83 ms, 0.255 GB extra, differs from the kernel by at most 0.016
+  kernel: 23.18 ms, 0.127 GB extra
+  tiled:  259.12 ms, 0.255 GB extra, differs from the kernel by at most 0.016
   plain:  not run, it would need about 64 GB

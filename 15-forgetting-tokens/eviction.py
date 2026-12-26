@@ -42,7 +42,7 @@ def priorities(rule, position, score, recent=None, first=4):
         p[position < first] = float("inf")  # never drop the opening tokens
     if rule == "heavy hitters + recent":
         p = score.float().clone()  # the rows that later tokens keep looking at
-        p[-recent:] = float("inf")  # a new row has had no time to collect attention
+        p[-recent:] = float("inf")  # a new row has had no time to be looked at
     return p
 
 

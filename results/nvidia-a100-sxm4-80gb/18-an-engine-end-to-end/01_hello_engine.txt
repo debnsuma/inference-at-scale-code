@@ -1,32 +1,29 @@
 40 ms  user 0 'The'
-78 ms  user 0 ' sky'
-135 ms  user 0 ' appears'
-135 ms  user 1 'Three'
-195 ms  user 0 ' blue'
-195 ms  user 1 ' prime'
-195 ms  user 2 'A'
-225 ms  user 0 ' because'
-225 ms  user 1 ' numbers'
-225 ms  user 2 ' cache'
-255 ms  user 1 ' are'
-255 ms  user 2 ' stores'
-285 ms  user 1 ':\n\n'
-285 ms  user 2 ' copies'
-314 ms  user 2 ' of'
+77 ms  user 0 ' sky'
+133 ms  user 0 ' appears'
+133 ms  user 1 'Three'
+191 ms  user 0 ' blue'
+191 ms  user 1 ' prime'
+191 ms  user 2 'A'
+221 ms  user 0 ' because'
+221 ms  user 1 ' numbers'
+221 ms  user 2 ' cache'
+250 ms  user 1 ' are'
+250 ms  user 2 ' stores'
+279 ms  user 1 ':\n\n'
+279 ms  user 2 ' copies'
+308 ms  user 2 ' of'
 
 user 0 asked: In one sentence, why is the sky blue?
-  answer: The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of light, such as blue, more efficiently than longer wavelengths, a phenomenon known as Rayleigh scattering.
+  answer: The sky appears blue because molecules in the Earth's atmosphere scatter shorter
+    wavelengths of light, such as blue, more efficiently than longer wavelengths, a
+    phenomenon known as Rayleigh scattering.
   first token after 40 ms, 36 tokens
 user 1 asked: Name three prime numbers.
-  answer: Three prime numbers are:
-
-1. 2  
-2. 3  
-3. 5  
-
-These are the first three prime numbers in the sequence of prime numbers.
-  first token after 85 ms, 35 tokens
+  answer: Three prime numbers are:  1. 2   2. 3   3. 5    These are the first three prime
+    numbers in the sequence of prime numbers.
+  first token after 83 ms, 35 tokens
 user 2 asked: In one sentence, what does a cache do?
   answer: A cache stores copies of data to speed up access to frequently used information.
-  first token after 95 ms, 16 tokens
+  first token after 91 ms, 16 tokens
 steps of the engine: 37

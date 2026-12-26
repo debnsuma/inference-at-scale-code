@@ -5,18 +5,18 @@
   "batches": [
     {
       "batch": 1,
-      "tokens_per_s": 33.95862394740441,
-      "dollars_per_million": 16.359778194075464
+      "tokens_per_s": 34.51090531317251,
+      "dollars_per_million": 16.09797107650795
     },
     {
       "batch": 8,
-      "tokens_per_s": 253.1701476268673,
-      "dollars_per_million": 2.1943959853211306
+      "tokens_per_s": 250.42278752124167,
+      "dollars_per_million": 2.218470455722531
     },
     {
       "batch": 32,
-      "tokens_per_s": 454.74019429171045,
-      "dollars_per_million": 1.221698812925196
+      "tokens_per_s": 449.95749276456525,
+      "dollars_per_million": 1.2346845301812615
     }
   ],
   "busy": [

@@ -34,8 +34,8 @@ def predict(window, tell_position):
     for t in range(S, S + STEPS):
         if window:
             # Keep the newest rows, leaving room for the one this step adds.
-            for layer in cache.layers:
-                layer.keys = layer.keys[:, :, -(window - 1):]  # (1, H_kv, window - 1, d)
+            for layer in cache.layers:  # K and V become (1, H_kv, window - 1, d)
+                layer.keys = layer.keys[:, :, -(window - 1):]
                 layer.values = layer.values[:, :, -(window - 1):]
         # Left alone, the model takes the number of rows in the cache as the
         # position of the new token. Once rows are dropped that is wrong.

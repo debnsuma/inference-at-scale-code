@@ -1,15 +1,16 @@
 model: Qwen/Qwen3-1.7B  one static batch of 8
-request 0: prompt 22 tokens + 251 padding, writes 94 tokens, done at 2.91 s, then idles 0.0 s
-request 1: prompt 230 tokens + 43 padding, writes 15 tokens, done at 0.49 s, then idles 2.42 s
-request 2: prompt 106 tokens + 167 padding, writes 32 tokens, done at 1.01 s, then idles 1.9 s
-request 3: prompt 172 tokens + 101 padding, writes 82 tokens, done at 2.54 s, then idles 0.37 s
-request 4: prompt 19 tokens + 254 padding, writes 8 tokens, done at 0.28 s, then idles 2.63 s
-request 5: prompt 273 tokens + 0 padding, writes 30 tokens, done at 0.95 s, then idles 1.96 s
-request 6: prompt 229 tokens + 44 padding, writes 8 tokens, done at 0.28 s, then idles 2.63 s
-request 7: prompt 89 tokens + 184 padding, writes 70 tokens, done at 2.18 s, then idles 0.74 s
+request 0: prompt 22 tokens + 251 padding, writes 94 tokens, done at 2.88 s, then idles 0.0 s
+request 1: prompt 230 tokens + 43 padding, writes 15 tokens, done at 0.5 s, then idles 2.38 s
+request 2: prompt 106 tokens + 167 padding, writes 32 tokens, done at 1.01 s, then idles 1.87 s
+request 3: prompt 172 tokens + 101 padding, writes 82 tokens, done at 2.51 s, then idles 0.37 s
+request 4: prompt 19 tokens + 254 padding, writes 8 tokens, done at 0.29 s, then idles 2.59 s
+request 5: prompt 273 tokens + 0 padding, writes 30 tokens, done at 0.95 s, then idles 1.93 s
+request 6: prompt 229 tokens + 44 padding, writes 8 tokens, done at 0.29 s, then idles 2.59 s
+request 7: prompt 89 tokens + 184 padding, writes 70 tokens, done at 2.15 s, then idles 0.73 s
 
 1. padding: prompts padded to 273 tokens, 1044 of 2184 prefill cells are padding (48%)
 2. held slots: 93 decode steps, 413 of 744 slot-steps computed a token for a finished sequence (56%)
-   the batch took 2.91 s; finished sequences held their slots for 12.7 of its 23.3 slot-seconds
+   the batch took 2.88 s; finished sequences held their slots for 12.5 of its 23.0 slot-seconds
    KV cache at the last step: 320 MB, of which 114 MB padding and 193 MB finished sequences
-3. waiting: the request that arrived 0.1 s after the start got its first token after 2.85 s; its own prefill took 34 ms
+3. waiting: the request that arrived 0.1 s after the start got its first token after 2.81 s
+   its own prefill took 34 ms

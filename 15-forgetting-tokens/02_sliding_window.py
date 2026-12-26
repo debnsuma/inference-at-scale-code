@@ -51,13 +51,15 @@ print("full cache:", N, "rows, perplexity", round(perplexity(everything), 2))
 rows = [{"window": W, "kept_fraction": W / N} for W in WINDOWS]
 for name, first in [("window", 0), ("first", FIRST)]:
     print()
-    print("newest rows only" if first == 0 else f"newest rows and the first {first} tokens")
+    print("newest rows only" if first == 0
+          else f"newest rows and the first {first} tokens")
     for row in rows:
         W = row["window"]
-        logits = predict(window_table(N, W, first))  # one pass, band instead of triangle
+        # One pass, with the band in place of the triangle.
+        logits = predict(window_table(N, W, first))
         agreement = (logits.argmax(-1) == best).float().mean().item()
-        print(" ", W, "rows:", round(100 * agreement, 1), "% agree, perplexity",
-              round(perplexity(logits), 2))
+        print(" ", W, "rows:", round(100 * agreement, 1),
+              "% agree, perplexity", round(perplexity(logits), 2))
         row[name + "_agreement"] = agreement
         row[name + "_perplexity"] = perplexity(logits)
 

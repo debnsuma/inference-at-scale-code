@@ -6,30 +6,30 @@
     {
       "batch": 1,
       "vocabulary": 151936,
-      "forward_ms": 25.74987499974668,
+      "forward_ms": 24.9935690080747,
       "samplers": {
-        "greedy": 0.012472504749894142,
-        "temperature, draw": 0.08857800276018679,
-        "top-k 50, draw": 0.19483650248730555,
-        "top-p 0.9, draw": 0.24933299573604017,
-        "repetition penalty, greedy": 0.039960497815627605,
-        "all of them": 0.38416900497395545
+        "greedy": 0.012344011338427663,
+        "temperature, draw": 0.08970398630481213,
+        "top-k 50, draw": 0.19205549324396998,
+        "top-p 0.9, draw": 0.2480080001987517,
+        "repetition penalty, greedy": 0.03978400491178036,
+        "all of them": 0.3823354927590117
       },
-      "top_p_cpu_ms": 12.148273002821952
+      "top_p_cpu_ms": 11.345243023242801
     },
     {
       "batch": 32,
       "vocabulary": 151936,
-      "forward_ms": 32.87646599346772,
+      "forward_ms": 32.167700002901256,
       "samplers": {
-        "greedy": 0.0341929990099743,
-        "temperature, draw": 0.723656004993245,
-        "top-k 50, draw": 1.247668500582222,
-        "top-p 0.9, draw": 5.833450995851308,
-        "repetition penalty, greedy": 0.22798100690124556,
-        "all of them": 7.023877500614617
+        "greedy": 0.027816000510938466,
+        "temperature, draw": 0.7792305113980547,
+        "top-k 50, draw": 1.2701169907813892,
+        "top-p 0.9, draw": 5.721797497244552,
+        "repetition penalty, greedy": 0.22901550983078778,
+        "all of them": 6.671635506791063
       },
-      "top_p_cpu_ms": 94.73769000032917
+      "top_p_cpu_ms": 94.88504001637921
     }
   ]
 }

@@ -13,7 +13,7 @@ round 6 draft guesses [' the', ' food', ' and', ' transfers']
   target keeps 1 and writes ' interior'
 target passes: 64 alone, 23 with the draft
 guesses kept: 43 of 92
-time: 2281 ms alone, 3493 ms with the draft
+time: 2376 ms alone, 3571 ms with the draft
 same tokens as the target alone, in 16-bit numbers: 56 of 64
 token 57 differs: ' refrigerator' alone, ' **' with the draft
 their 32-bit scores: 32.81 and 32.472 | 16-bit numbers of that size come in steps of 0.25

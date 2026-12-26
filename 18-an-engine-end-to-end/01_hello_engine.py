@@ -2,6 +2,7 @@
 and each of them sees their own answer arrive a token at a time."""
 
 import json
+import textwrap
 from pathlib import Path
 
 import torch
@@ -46,7 +47,7 @@ answers = []
 for r, question in zip(requests, QUESTIONS, strict=True):
     answers.append(tok.decode(r.tokens, skip_special_tokens=True))
     print("user", r.rid, "asked:", question)
-    print("  answer:", answers[-1])
+    print(textwrap.fill("  answer: " + answers[-1], 90, subsequent_indent="    "))
     print("  first token after", round((r.times[0] - r.arrival) * 1000), "ms,",
           len(r.tokens), "tokens")
 print("steps of the engine:", len(engine.trace))

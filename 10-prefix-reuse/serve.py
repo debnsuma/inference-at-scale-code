@@ -13,6 +13,12 @@ def now():
     return time.perf_counter() * 1000
 
 
+def run(model, tokens, past=None):
+    """One pass of the model over `tokens`, behind the cached rows in `past`."""
+    ids = torch.tensor([list(tokens)], device=model.device)  # (1, T)
+    return model(ids, cache=past, use_cache=True)
+
+
 @torch.no_grad()
 def serve(model, tree, prompt, answer=()):
     """prompt and answer are lists of token ids. Returns the first token the model chose, how
@@ -22,30 +28,36 @@ def serve(model, tree, prompt, answer=()):
     leaves the same rows in the cache as decoding them one by one and keeps a replay short.
     """
     start = now()
-    # The longest cached prefix. Pin it: nobody may evict it while this request needs it.
+    # The longest cached prefix. Pin it: nobody
+    # may evict it while this request runs.
     path, hit = tree.match(prompt)
     tree.pin(path)
-    # The last token always runs, because its output is the answer.
+    # The last token always runs: its output
+    # is the first token of the answer.
     reuse = min(hit, len(prompt) - 1)
-    rest = torch.tensor([prompt[reuse:]], device=model.device)  # (1, S - reuse)
-    if reuse:
-        past = DynamicCache(tree.gather(path, reuse))  # (1, H_kv, reuse, d)
-        out = model(rest, cache=past, use_cache=True)  # prefill only the rest
-    else:
-        out = model(rest, use_cache=True)  # nothing cached
+    past = None
+    if reuse:  # per layer: (1, H_kv, reuse, d)
+        joined = tree.gather(path, reuse)
+        past = DynamicCache(joined)
+    # Prefill only the rest of the prompt.
+    out = run(model, prompt[reuse:], past)
     first = out.logits[0, -1].argmax().item()
     ttft = now() - start
 
-    # The tokens of the answer leave rows in the cache as well.
-    if answer:
-        ids = torch.tensor([list(answer)], device=model.device)
-        out = model(ids, cache=out.cache, use_cache=True)
-    # Keep the rows the tree does not hold yet: (1, H_kv, S + A, d), from row `hit` on.
-    full = [(layer.keys, layer.values) for layer in out.cache.layers]
+    if answer:  # its tokens leave rows as well
+        out = run(model, answer, out.cache)
+    # Keep the rows the tree does not hold yet:
+    # row `hit` onwards of (1, H_kv, S + A, d).
+    full = [(layer.keys, layer.values)
+            for layer in out.cache.layers]
     new = (list(prompt) + list(answer))[hit:]
     if new:
-        tree.evict(room=len(new))  # least recently used leaves first
-        tree.insert(path, new, rows(full, hit, hit + len(new)))
+        # Least recently used leaves go first.
+        tree.evict(room=len(new))
+        kept = rows(full, hit, hit + len(new))
+        tree.insert(path, new, kept)
     tree.unpin(path)
-    tree.evict()  # a pinned path may have forced the tree over its budget
+    # A pinned path may have pushed the tree
+    # over its budget.
+    tree.evict()
     return first, hit, ttft

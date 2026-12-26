@@ -34,20 +34,20 @@ bash 11-prefill-decode-split/run.sh        # all six, keeping the output in resu
 On a server with A100 GPUs joined by NVLink:
 
 ```
-prefill at a batch of 8 does 1.3 times the tokens per second of a batch of 1
-decode at a batch of 64 does 57.3 times the tokens per second of a batch of 1
+prefill at a batch of 8 does 1.2 times the tokens per second of a batch of 1
+decode at a batch of 64 does 62.4 times the tokens per second of a batch of 1
 
-prefill on GPU 0: 56.7 ms
-cache copied to GPU 1: 224 MB in 4.4 ms
+prefill on GPU 0: 57.1 ms
+cache copied to GPU 1: 224 MB in 3.8 ms
 tokens the same as doing everything on GPU 0: 32 of 32
 
-8192 tokens: 896 MB of cache, prefill 236.0 ms
+8192 tokens: 896 MB of cache, prefill 235.0 ms
   GPU to GPU: 4.72 ms
-  through the host's memory: 172.3 ms, 5.1 GB/s
+  through the host's memory: 158.6 ms, 5.5 GB/s
 
 split
-  time to first token: mean 70 ms, 95th percentile 198 ms
-  met both targets: 48 of 48 requests, 5.8 per second
+  time to first token: mean 68 ms, 95th percentile 196 ms
+  met both targets: 48 of 48 requests, 5.9 per second
 ```
 
 The full explanation is in the book, chapter 11.

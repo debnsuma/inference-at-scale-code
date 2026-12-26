@@ -1,28 +1,42 @@
 
 greedy
-  that it's always... well, there's always a beach. But the best thing about living in the city is that it's always... well, there's always a coffee shop. So, what's the best thing about living in the country? Well, it's always... well, there
+  that it's always... well, there's always a beach. But the best thing about living in the
+  city is that it's always... well, there's always a coffee shop. So, what's the best
+  thing about living in the country? Well, it's always... well, there's always
   tokens to choose from, on average: 1 | repeated three-token runs: 28 % | mean log-probability: -0.63
 
 greedy, repetition penalty 1.3
-  that it's always... well, there are no words. The ocean has a way of making you feel small and insignificant in ways even your most optimistic self can't fathom. But I'm not one to be overly dramatic or sentimental when talking about my lif
+  that it's always... well, there are no words. The ocean has a way of making you feel
+  small and insignificant in ways even your most optimistic self can't fathom. But I'm not
+  one to be overly dramatic or sentimental when talking about my life on this
   tokens to choose from, on average: 1 | repeated three-token runs: 0 % | mean log-probability: -1.91
 
 temperature 1
-  that it's full of mysteries, as every sea shore in the world has one. And because of this, it's always fascinating and full of life. But the real mystery is not in the water itself, but in the people and things that live along the shore....
+  that it's full of mysteries, as every sea shore in the world has one. And because of
+  this, it's always fascinating and full of life. But the real mystery is not in the water
+  itself, but in the people and things that live along the shore.......what ab
   tokens to choose from, on average: 151936 | repeated three-token runs: 0 % | mean log-probability: -2.07
 
 temperature 1.5
-  that it soon bands Little Lettuce The cartoon in question, initially drawing the ire of most of Des Moines. Hero's Contribution But encourage kỷ约_player Community/dev communities.ALIGN_TOP Why são wraps.Title_PY extends的钱 DO ins Conflict Re
+  that it soon bands Little Lettuce The cartoon in question, initially drawing the ire of
+  most of Des Moines. Hero's Contribution But encourage kỷ约_player Community/dev
+  communities.ALIGN_TOP Why são wraps.Title_PY extends的钱 DO ins Conflict Restoration
   tokens to choose from, on average: 151936 | repeated three-token runs: 0 % | mean log-probability: -9.3
 
 temperature 1.5, top-k 50
-  that it is full of mysteries, as every sea shore in the world - both the dry ones like on the African savanna and the more humid tropical jungles - has its hidden beauty and weird wonderland in itself. Does it follow that the argument is in
+  that it is full of mysteries, as every sea shore in the world - both the dry ones like
+  on the African savanna and the more humid tropical jungles - has its hidden beauty and
+  weird wonderland in itself. Does it follow that the argument is in favor of
   tokens to choose from, on average: 51 | repeated three-token runs: 0 % | mean log-probability: -2.38
 
 temperature 1.5, top-p 0.9
-  that it soon gets____ as you go out. The range of natural／and human activities dataused on manually operatedstatutory licensing systems statist parameters and som energy law Community/dev communities特征 needs of são wraps收藏其中 extends 向 insal
+  that it soon gets____ as you go out. The range of natural／and human activities dataused
+  on manually operatedstatutory licensing systems statist parameters and som energy law
+  Community/dev communities特征 needs of são wraps收藏其中 extends 向 insalle orienta
   tokens to choose from, on average: 40823 | repeated three-token runs: 0 % | mean log-probability: -8.52
 
 temperature 0.8, top-p 0.9
-  that it's full of life, and the sea is full of life, and the people who live on the sea are full of life. This is the life that is always alive, always moving, always changing, and always alive. 这句话有语法错误吗？ The best thing about living by the
+  that it's full of life, and the sea is full of life, and the people who live on the sea
+  are full of life. This is the life that is always alive, always moving, always changing,
+  and always alive. 这句话有语法错误吗？ The best thing about living by the sea is th
   tokens to choose from, on average: 8 | repeated three-token runs: 26 % | mean log-probability: -0.82

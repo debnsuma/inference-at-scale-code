@@ -77,8 +77,11 @@ def decode_step(model, batch):
     batch.last = out.logits[:, -1].argmax(-1, keepdim=True)  # (B, 1)
 
 
-def keep_rows(batch, keep):
-    """Sequences leave: keep the listed rows, then drop columns that are padding for all."""
+def keep_rows(batch, keep=None):
+    """Sequences leave: keep the listed rows (by default the unfinished ones), then drop the
+    columns that are padding for everyone who stays."""
+    if keep is None:
+        keep = [i for i, r in enumerate(batch.reqs) if not r.done]
     if not keep:
         return None
     rows = torch.tensor(keep, device=batch.mask.device)
@@ -93,6 +96,8 @@ def keep_rows(batch, keep):
 
 def join(a, b):
     """Sequences join: widen the narrower batch with padding on the left, then stack rows."""
+    if a is None:  # nobody is running yet: the newcomers are the batch
+        return b
     S = max(a.mask.shape[1], b.mask.shape[1])
 
     def widen(t, dim):
@@ -151,58 +156,76 @@ class Clock:
                 r.times.append(now)
 
 
-def run_batch(model, group, clock):
-    """Static batching: these requests enter together and the batch runs until all are done."""
-    batch = prefill(model, group)  # pads to the longest prompt
-    clock.passed("prefill", batch)
-    while not all(r.done for r in group):  # until the longest answer is finished
-        decode_step(model, batch)  # finished rows are still computed
-        clock.passed("decode", batch)
-
-
 def serve_static(model, requests, batch_size, clock, max_wait=float("inf")):
     """Fill a batch, run it to the end, fill the next. batch_size=1 is one request at a time.
 
     With max_wait the batch also starts, part full, once its first member has waited that
     long for company. That variant is called dynamic batching.
     """
-    waiting = deque(sorted(requests, key=lambda r: r.arrival))
+    waiting = deque(sorted(
+        requests, key=lambda r: r.arrival))
     while waiting:
+        # The wait window opens when the server
+        # is free and a request is there.
         clock.wait_until(waiting[0].arrival)
-        close = clock.now() + max_wait  # the window opens when the server is free
+        close = clock.now() + max_wait
         group = []
-        while waiting and len(group) < batch_size and waiting[0].arrival <= close:
+        while (waiting
+               and len(group) < batch_size
+               and waiting[0].arrival <= close):
             group.append(waiting.popleft())
-        full = len(group) == batch_size or not waiting  # nobody else is coming: start
-        clock.wait_until(group[-1].arrival if full else close)  # wait for its last member
-        run_batch(model, group, clock)
+        # A full batch starts when its last
+        # member arrives. So does a batch that
+        # nobody else can join. Any other waits
+        # for the window to close.
+        full = len(group) == batch_size
+        if full or not waiting:
+            close = group[-1].arrival
+        clock.wait_until(close)
+
+        # Prefill: pads to the longest prompt.
+        batch = prefill(model, group)
+        clock.passed("prefill", batch)
+        # Decode until the longest answer is
+        # done. Finished rows are still computed.
+        while not all(r.done for r in group):
+            decode_step(model, batch)
+            clock.passed("decode", batch)
 
 
 def serve_continuous(model, requests, max_batch, clock):
     """Continuous batching: after every decode step, finished sequences leave and new ones join."""
-    waiting = deque(sorted(requests, key=lambda r: r.arrival))
+    waiting = deque(sorted(
+        requests, key=lambda r: r.arrival))
     batch = None
     while waiting or batch:
-        if batch is None:
-            clock.wait_until(waiting[0].arrival)  # nothing to do until someone arrives
+        if batch is None:  # nothing to do yet
+            clock.wait_until(waiting[0].arrival)
 
-        # Admit: every free slot takes a request that has already arrived.
-        free = max_batch - (len(batch.reqs) if batch else 0)
+        # Admit: every free slot takes a request
+        # that has already arrived.
+        free = max_batch
+        if batch:
+            free -= len(batch.reqs)
+        now = clock.now()
         new = []
-        while waiting and len(new) < free and waiting[0].arrival <= clock.now():
+        while (waiting and len(new) < free
+               and waiting[0].arrival <= now):
             new.append(waiting.popleft())
         if new:
-            fresh = prefill(model, new)  # the newcomers' prompts, in a pass of their own
+            # Their prompts go in their own pass.
+            fresh = prefill(model, new)
             clock.passed("prefill", fresh)
-            batch = fresh if batch is None else join(batch, fresh)
+            batch = join(batch, fresh)
 
-        # Decode: one token for everybody who is in.
+        # Decode: one token for everybody.
         decode_step(model, batch)
         clock.passed("decode", batch)
 
-        # Leave: a finished sequence gives up its row before the next step.
+        # Leave: a finished sequence gives up
+        # its row before the next step.
         if any(r.done for r in batch.reqs):
-            batch = keep_rows(batch, [i for i, r in enumerate(batch.reqs) if not r.done])
+            batch = keep_rows(batch)
 
 
 def make_workload(source, n, rate, seed=0, prompt_range=(16, 384), output_range=(8, 128)):

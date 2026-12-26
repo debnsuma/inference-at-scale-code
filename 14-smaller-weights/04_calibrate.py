@@ -53,7 +53,8 @@ def best_clip(W, bits, X=None):
     for clip in CLIPS:
         gap = roundtrip(W, bits, clip=clip) - W  # (out, in)
         if X is not None:
-            gap = gap @ X.float().T  # (out, S): the error each row makes on each input
+            # (out, S): the error each row makes on each input
+            gap = gap @ X.float().T
         error = gap.pow(2).sum(dim=1)
         better = error < best_error
         best_error[better] = error[better]

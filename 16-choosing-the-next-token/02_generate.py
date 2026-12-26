@@ -6,6 +6,7 @@ the model itself found the tokens that were chosen.
 """
 
 import json
+import textwrap
 from pathlib import Path
 
 import torch
@@ -60,7 +61,7 @@ for name, setting in SETTINGS.items():
     repeats = repeated_trigrams(tokens)
     print()
     print(name)
-    print("  " + " ".join(text.split())[:240])
+    print(textwrap.indent(textwrap.fill(" ".join(text.split())[:250], 88), "  "))  # the start
     print("  tokens to choose from, on average:", round(choices),
           "| repeated three-token runs:", round(repeats * 100), "%",
           "| mean log-probability:", round(mean_logp, 2))

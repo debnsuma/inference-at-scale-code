@@ -19,8 +19,8 @@ def pick(waiting, tree, order):
     """Which waiting request to serve next."""
     if order == "first come, first served":
         return 0  # the one that has waited longest
-    # The one with the longest cached prefix. Ties go to the one that has waited longest.
-    return max(range(len(waiting)), key=lambda i: (tree.walk(waiting[i][1])[1], -i))
+    hits = [tree.walk(ids)[1] for _, ids in waiting]  # tokens each would find
+    return hits.index(max(hits))  # the longest; a tie goes to the earliest arrival
 
 
 def replay(order):

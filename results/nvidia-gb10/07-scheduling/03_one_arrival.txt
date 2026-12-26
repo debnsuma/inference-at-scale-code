@@ -1,12 +1,12 @@
 prefill_first
-  newcomer's first token after 521 ms
-  users: usual gap between tokens 21.9 ms, worst gap 516 ms
-  passes that carried the prompt: 1 taking 516 ms in all
+  newcomer's first token after 537 ms
+  users: usual gap between tokens 23.9 ms, worst gap 518 ms
+  passes that carried the prompt: 1 taking 518 ms in all
 decode_first
-  newcomer's first token after 1201 ms
-  users: usual gap between tokens 21.8 ms, worst gap 23 ms
-  passes that carried the prompt: 1 taking 520 ms in all
+  newcomer's first token after 1228 ms
+  users: usual gap between tokens 22.1 ms, worst gap 28 ms
+  passes that carried the prompt: 1 taking 521 ms in all
 chunked
-  newcomer's first token after 474 ms
-  users: usual gap between tokens 30.1 ms, worst gap 63 ms
-  passes that carried the prompt: 9 taking 469 ms in all
+  newcomer's first token after 479 ms
+  users: usual gap between tokens 30.2 ms, worst gap 63 ms
+  passes that carried the prompt: 9 taking 470 ms in all

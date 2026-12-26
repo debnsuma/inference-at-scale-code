@@ -15,7 +15,7 @@ user.
 | `tiny_gpt.py` | A complete decoder-only transformer with an optional KV cache, short enough to read in one sitting. The other scripts import it. | |
 | `01_naive_loop.py` | The generation loop redoing work it has already done | CPU |
 | `02_cache_equivalence.py` | With and without the cache the tokens are identical, for a fraction of the work | CPU |
-| `03_latency_benchmark.py` | Time per token of a real model, with and without the cache, as the context grows | GPU |
+| `03_latency_benchmark.py` | Time per token of a real model, with and without the cache, as the context grows, and whether both wrote the same tokens | GPU |
 | `04_cache_memory.py` | The memory formula, checked byte for byte against the real cache | GPU |
 | `05_serving_capacity.py` | How many conversations fit on this machine at once | GPU |
 
@@ -41,8 +41,10 @@ positions computed without a cache: 1512
 positions computed with a cache: 56
 
 context of 8192 tokens
-  without the cache: 814.0 ms per token
-  with the cache: 36.3 ms per token
+  without the cache: 828.5 ms per token
+  with the cache: 37.0 ms per token
+  speedup: 22.4
+  identical tokens: 32 of 32
 
 Every new token adds 112 KB to the cache of one sequence.
 context of 32768 tokens: 3584 MB per user, 30 users fit

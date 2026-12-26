@@ -1,29 +1,29 @@
-8 replicas ready, the slowest after 11.2 s
+8 replicas ready, the slowest after 11.6 s
 
-135 requests in 20 s, which is 6.9 a second
+443 requests in 60 s, which is 7.3 a second
 round robin
-  prefix hits: 26 % of requests
-  first token: median 257 ms, p99 351 ms
-  goodput: 6.8 requests a second within 1.0 s, which is 100 % of them
+  prefix hits: 33 % of requests
+  first token: median 257 ms, p99 370 ms
+  goodput: 7.4 requests a second within 1.0 s, which is 100 % of them
 least loaded
-  prefix hits: 24 % of requests
-  first token: median 257 ms, p99 343 ms
-  goodput: 6.8 requests a second within 1.0 s, which is 100 % of them
+  prefix hits: 30 % of requests
+  first token: median 257 ms, p99 378 ms
+  goodput: 7.4 requests a second within 1.0 s, which is 100 % of them
 prefix aware
-  prefix hits: 79 % of requests
-  first token: median 63 ms, p99 544 ms
-  goodput: 6.8 requests a second within 1.0 s, which is 100 % of them
+  prefix hits: 90 % of requests
+  first token: median 56 ms, p99 552 ms
+  goodput: 7.4 requests a second within 1.0 s, which is 100 % of them
 
-362 requests in 20 s, which is 18.5 a second
+1132 requests in 60 s, which is 19.5 a second
 round robin
-  prefix hits: 32 % of requests
-  first token: median 1671 ms, p99 3760 ms
-  goodput: 5.0 requests a second within 1.0 s, which is 27 % of them
+  prefix hits: 34 % of requests
+  first token: median 3788 ms, p99 10103 ms
+  goodput: 1.9 requests a second within 1.0 s, which is 10 % of them
 least loaded
-  prefix hits: 32 % of requests
-  first token: median 1860 ms, p99 3492 ms
-  goodput: 4.0 requests a second within 1.0 s, which is 22 % of them
+  prefix hits: 36 % of requests
+  first token: median 4217 ms, p99 8052 ms
+  goodput: 1.5 requests a second within 1.0 s, which is 8 % of them
 prefix aware
-  prefix hits: 66 % of requests
-  first token: median 558 ms, p99 1361 ms
-  goodput: 16.0 requests a second within 1.0 s, which is 88 % of them
+  prefix hits: 75 % of requests
+  first token: median 473 ms, p99 1495 ms
+  goodput: 16.8 requests a second within 1.0 s, which is 89 % of them

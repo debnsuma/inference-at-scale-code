@@ -45,7 +45,8 @@ for name, size in [("one at a time", 1), ("static", BATCH), ("dynamic", BATCH),
         serve_static(model, reqs, size, clock, MAX_WAIT if name == "dynamic" else float("inf"))
     s = summarise(reqs, clock)
     decodes = [e for e in clock.log if e["kind"] == "decode"]
-    # Of all the slot-steps the GPU computed, the share that wrote a token somebody wanted.
+    # Of the slots the policy has, the share that wrote a token somebody wanted, averaged
+    # over the decode passes. The rest held a finished sequence or nobody at all.
     s["slot_use"] = sum(sum(e["live"]) for e in decodes) / (size * len(decodes))
     s["batch_sizes"] = [len(e["rids"]) for e in decodes]  # sequences in each decode pass
     s["policy"] = name
@@ -55,7 +56,8 @@ for name, size in [("one at a time", 1), ("static", BATCH), ("dynamic", BATCH),
           f"99th percentile {round(s['ttft_p99'], 2)} s")
     print(f"  time per output token: mean {round(s['tpot_mean'] * 1000, 1)} ms, "
           f"99th percentile {round(s['tpot_p99'] * 1000, 1)} ms")
-    print(f"  slot-steps that wrote a wanted token: {round(100 * s['slot_use'])}%")
+    print(f"  slots writing a wanted token, averaged over decode passes: "
+          f"{round(100 * s['slot_use'])}%")
 
 result = {"model": MODEL, "requests": REQUESTS, "rate": RATE, "batch": BATCH, "span_s": span,
           "max_wait": MAX_WAIT,

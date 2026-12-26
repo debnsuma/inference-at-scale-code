@@ -7,6 +7,6 @@ batch 64 : visits per GPU [34, 29, 32, 33, 27, 29, 38, 34]
 batch 256 : visits per GPU [116, 119, 126, 128, 121, 137, 141, 136]
    vectors leaving GPU 0 per token: 3.55 and as many coming back
 one expert: 32 MB;  all 64 experts: 2.0 GB;  one GPU's share: 0.25 GB
-batch 1 : all experts on one GPU 3.74 ms,  spread over 8 GPUs 4.0 ms
-batch 64 : all experts on one GPU 12.17 ms,  spread over 8 GPUs 16.23 ms
-batch 256 : all experts on one GPU 12.22 ms,  spread over 8 GPUs 16.2 ms
+batch 1 : all experts on one GPU 3.66 ms,  spread over 8 GPUs 3.96 ms
+batch 64 : all experts on one GPU 11.82 ms,  spread over 8 GPUs 15.82 ms
+batch 256 : all experts on one GPU 11.9 ms,  spread over 8 GPUs 15.74 ms

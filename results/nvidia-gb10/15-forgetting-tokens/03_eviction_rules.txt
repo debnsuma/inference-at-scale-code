@@ -16,4 +16,7 @@ cache of 256 rows per layer, 28.0 MB
   heavy hitters + recent: 67.6 % agree, perplexity 25.13
 
 old tokens still held by layer 14 with 64 rows:
-  'The' | ' harbour' | ' Br' | 'ann' | 'ock' | ' Sound' | '\n\n' | 'Br' | ' Sound' | ' is' | ' inlet' | ' town' | '.' | 'ries' | ' Sound' | '.' | ' oldest' | ' is' | ',' | ' boat' | ' vehicles' | '.' | ' second' | ' fastest' | ' cargo' | ' crane' | ' master' | ' is' | ' buoy' | ' pier' | '.' | ' winter'
+  'The' | ' harbour' | ' Br' | 'ann' | 'ock' | ' Sound' | '\n\n' | 'Br'
+  ' Sound' | ' is' | ' inlet' | ' town' | '.' | 'ries' | ' Sound' | '.'
+  ' oldest' | ' is' | ',' | ' boat' | ' vehicles' | '.' | ' second' | ' fastest'
+  ' cargo' | ' crane' | ' master' | ' is' | ' buoy' | ' pier' | '.' | ' winter'

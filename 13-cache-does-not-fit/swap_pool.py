@@ -42,7 +42,7 @@ class BlockPool:
         return saved_K, saved_V
 
     def swap_in(self, saved):
-        """Copy saved blocks back from host memory, into blocks that are free now."""
+        """Copy saved blocks back, into whichever blocks are free now."""
         saved_K, saved_V = saved
         blocks = self.take(saved_K.shape[1])
         self.K[:, blocks] = saved_K.to(self.K.device)

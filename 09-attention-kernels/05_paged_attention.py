@@ -23,10 +23,12 @@ print("pages of this sequence, in order:", table)
 
 
 def attend_gathered(q):
-    K = pool_K[table].reshape(-1, d)[:S]  # (S, d): copies every page into one tensor
-    V = pool_V[table].reshape(-1, d)[:S]
+    K = pool_K[table]  # (pages, PAGE, d): copies every page of the sequence
+    V = pool_V[table]
+    copied = K.numel() + V.numel()
+    K, V = K.reshape(-1, d)[:S], V.reshape(-1, d)[:S]  # (S, d): one long tensor each
     weights = torch.softmax(K @ q / d**0.5, dim=0)  # (S,)
-    return weights @ V, K.numel() + V.numel()
+    return weights @ V, copied
 
 
 def attend_paged(q):

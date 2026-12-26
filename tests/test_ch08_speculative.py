@@ -14,6 +14,7 @@ from spec import (  # noqa: E402
     expected_speedup,
     expected_tokens,
     greedy_decode,
+    kind_of_work,
     lookup_greedy,
     lookup_guess,
     rollback,
@@ -162,3 +163,13 @@ def test_lookup_output_is_identical_to_target_alone(target, k, ngram):
     spec, rounds = lookup_greedy(target, prompt, 40, k, ngram)
     assert spec == alone
     assert any(r["proposed"] > 0 for r in rounds)
+
+
+def test_kind_of_work_sorts_operation_names():
+    assert kind_of_work("aten::mm") == "matrix multiplications"
+    assert kind_of_work("aten::addmm") == "matrix multiplications"
+    assert kind_of_work("aten::_flash_attention_forward") == "attention"
+    assert kind_of_work("aten::_efficient_attention_forward") == "attention"
+    assert kind_of_work("aten::copy_") == "copying"
+    assert kind_of_work("aten::cat") == "copying"
+    assert kind_of_work("aten::mul") == "everything else"

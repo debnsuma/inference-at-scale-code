@@ -7,7 +7,7 @@ keys 8-bit, values 4-bit: 42.9 KB per token, users [1626, 406, 101, 50]
 4-bit: 28.9 KB per token, users [2415, 603, 150, 75]
 
 reading a 1024-token cache back into floats, all layers:
-8-bit: 3.5 ms
-keys 8-bit, values 4-bit: 5.7 ms
-4-bit: 7.9 ms
-one decode step of the model: 27.4 ms
+8-bit: 3.4 ms
+keys 8-bit, values 4-bit: 5.5 ms
+4-bit: 7.6 ms
+one decode step of the model: 25.9 ms

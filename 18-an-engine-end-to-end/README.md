@@ -2,7 +2,7 @@
 
 Every idea of the book in one small serving engine, and what each adds to the others.
 
-`engine.py` is a complete engine in about two hundred lines of plain PyTorch: a queue, a
+`engine.py` is a complete engine in a little over two hundred lines of plain PyTorch: a queue, a
 scheduler, a pool of cache blocks, a model runner that reads and writes the KV cache at the
 places the pool hands out, a sampler and a streamer. Five settings switch the techniques on
 and off, so the same class is the naive loop at one extreme and a continuous-batching engine
@@ -33,23 +33,23 @@ On a DGX Spark, `03_ladder.py` prints six blocks like these, the first and the l
 
 ```
 64 requests, 8 per second, 18472 prompt tokens, 1984 output tokens
-a request is good if its first token came within 2000 ms and the rest at 100 ms per token or better
+a good request: first token within 2000 ms, then 100 ms per token or better
 
 naive loop
-  throughput: 26 tokens/s, finished in 75.9 s
-  TTFT: mean 37101 ms, p95 64477 ms
-  TPOT: mean 37.9 ms, worst pause 208 ms
+  throughput: 26 tokens/s, finished in 75.2 s
+  TTFT: mean 36732 ms, p95 63854 ms
+  TPOT: mean 37.5 ms, worst pause 208 ms
   good requests: 5 %, goodput 0.04 per second
   most requests in one step: 1  answers equal to the naive loop: 64 of 64
 
 ...
 
 + paged cache
-  throughput: 224 tokens/s, finished in 8.9 s
-  TTFT: mean 181 ms, p95 406 ms
-  TPOT: mean 47.6 ms, worst pause 141 ms
-  good requests: 100 %, goodput 7.23 per second
-  most requests in one step: 20  answers equal to the naive loop: 63 of 64
+  throughput: 224 tokens/s, finished in 8.8 s
+  TTFT: mean 182 ms, p95 403 ms
+  TPOT: mean 47.5 ms, worst pause 166 ms
+  good requests: 100 %, goodput 7.24 per second
+  most requests in one step: 20  answers equal to the naive loop: 61 of 64
 ```
 
 The full explanation is in the book, chapter 18.

@@ -40,9 +40,9 @@ largest difference: 2.7755575615628914e-17
 tile of 16 holds 256 scores at once, largest difference 1.1102230246251565e-15
 
 S = 16384  one table of scores is 8.0 GB
-  kernel: 12.31 ms, 0.063 GB extra
-  tiled:  309.75 ms, 0.193 GB extra, differs from the kernel by at most 0.016
-  plain:  415.91 ms, 16.344 GB extra, differs from the kernel by at most 0.016
+  kernel: 12.32 ms, 0.063 GB extra
+  tiled:  316.91 ms, 0.193 GB extra, differs from the kernel by at most 0.016
+  plain:  419.6 ms, 16.344 GB extra, differs from the kernel by at most 0.016
 ```
 
 The kernel and the Python tiles need almost no working memory. Only the kernel is also

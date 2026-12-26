@@ -1,6 +1,6 @@
 as retrieved | found 45% of 43200 prompt tokens | first token after 81.5 ms
-one fixed order | found 65% of 43200 prompt tokens | first token after 60.7 ms
-most popular first | found 64% of 43200 prompt tokens | first token after 62.2 ms
+one fixed order | found 65% of 43200 prompt tokens | first token after 59.7 ms
+most popular first | found 64% of 43200 prompt tokens | first token after 62.9 ms
 
 document D cached behind X, reused behind Y: relative difference of its values
   layer 0 : 0.0

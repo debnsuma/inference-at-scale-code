@@ -37,18 +37,19 @@ On a server with 8 A100 GPUs joined by NVLink:
 
 ```
 tokens equal to the library's: 32 of 32
-batch 1 : 24.0 ms per step, 42 tokens/s
-batch 1024 : 184.7 ms per step, 5545 tokens/s
+batch 1 : 21.7 ms per step, 46 tokens/s
+batch 1024 : 184.1 ms per step, 5561 tokens/s
 
-8 replicas: 30.8 to 31.1 ms per step, 33023 tokens/s in total
+8 replicas: 30.8 to 31.1 ms per step, 33075 tokens/s in total
 
-copying 4096 bytes between two GPUs: 99 microseconds
-copying 1 GB between two GPUs: 3.9 ms, so 256 GB/s
+copying 4096 bytes between two GPUs: 29 microseconds
+copying 1 GB between two GPUs: 3.9 ms, so 257 GB/s
 
 matrices split across 8 GPUs
-batch 1 : 33.6 ms per step, 30 tokens/s
-batch 1024 : 39.9 ms per step, 25662 tokens/s
-56 all-reduces of one token's vector, nothing else: 2.42 ms
+batch 1 : 32.6 ms per step, 31 tokens/s
+batch 1024 : 40.1 ms per step, 25565 tokens/s
+batch 1 with the all-reduces switched off: 22.6 ms per step
+56 all-reduces of one token's vector, nothing else: 2.32 ms
 ```
 
 Splitting the matrices makes one conversation slower and a heavy batch several times faster.

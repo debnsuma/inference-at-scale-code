@@ -65,8 +65,8 @@ worst = 0.0
 for outcome in product(range(3), repeat=LENGTH):  # every possible sequence
     exact = (P[0, outcome[0]] * P[outcome[0], outcome[1]] * P[outcome[1], outcome[2]]).item()
     worst = max(worst, abs(counts[outcome] / RUNS - exact))
-print("sequences of 3 tokens,", RUNS, "runs: largest gap between measured and exact",
-      "probability over all 27 sequences:", round(worst, 4))
+print("rounds of 3 guesses,", RUNS, "runs, all 27 sequences of 3 tokens:")
+print("  largest gap between measured and exact probability:", round(worst, 4))
 assert worst < 0.01
 
 result = {"draws": N, "p": rounded(p), "cases": cases, "shortcut_freq": shortcut,

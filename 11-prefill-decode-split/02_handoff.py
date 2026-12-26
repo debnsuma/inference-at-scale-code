@@ -43,12 +43,17 @@ def move_cache(cache, device):
     return moved
 
 
+def pick(out):
+    """The likeliest next token, read from the last row of scores: (1, 1)."""
+    return out.logits[:, -1].argmax(-1, keepdim=True)
+
+
 @torch.no_grad()
 def decode(model, token, cache):
     tokens = []
     for _ in range(STEPS):
         out = model(token, cache=cache, use_cache=True)  # 1 position, plus the cache
-        token = out.logits[:, -1].argmax(-1, keepdim=True)
+        token = pick(out)
         tokens.append(token.item())
     return tokens
 
@@ -56,19 +61,20 @@ def decode(model, token, cache):
 @torch.no_grad()
 def together(ids):
     out = gpu0(ids, use_cache=True)
-    return decode(gpu0, out.logits[:, -1].argmax(-1, keepdim=True), out.cache)
+    return decode(gpu0, pick(out), out.cache)
 
 
 @torch.no_grad()
 def apart(ids):
     t0 = now()
-    out = gpu0(ids, use_cache=True)  # prefill on GPU 0
-    first = out.logits[:, -1].argmax(-1, keepdim=True)  # the first token of the answer
-    t1 = now()
+    out = gpu0(ids, use_cache=True)  # prefill
+    first = pick(out)  # the first token
     shape = tuple(out.cache.layers[0].keys.shape)
+    t1 = now()
     moved = move_cache(out.cache, "cuda:1")
     t2 = now()
-    tokens = decode(gpu1, first.to("cuda:1"), out.cache)  # decode on GPU 1
+    first = first.to("cuda:1")
+    tokens = decode(gpu1, first, out.cache)
     t3 = now()
     return tokens, {"shape": shape, "bytes": moved, "prefill_ms": t1 - t0, "move_ms": t2 - t1,
                     "decode_ms": (t3 - t2) / STEPS}

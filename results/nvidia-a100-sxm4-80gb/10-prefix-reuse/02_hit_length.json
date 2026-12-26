@@ -5,47 +5,65 @@
     {
       "cached": 0,
       "computed": 4096,
-      "ttft_ms": 114.80416870117188,
+      "ttft_ms": 116.5204291343689,
       "first": 50
     },
     {
       "cached": 512,
       "computed": 3584,
-      "ttft_ms": 144.52495098114014,
+      "ttft_ms": 144.26064205169678,
       "first": 50
     },
     {
       "cached": 1024,
       "computed": 3072,
-      "ttft_ms": 116.01512384414673,
+      "ttft_ms": 115.7632827758789,
+      "first": 50
+    },
+    {
+      "cached": 1536,
+      "computed": 2560,
+      "ttft_ms": 97.52504682540894,
       "first": 50
     },
     {
       "cached": 2048,
       "computed": 2048,
-      "ttft_ms": 84.31432580947876,
+      "ttft_ms": 84.33524894714355,
+      "first": 50
+    },
+    {
+      "cached": 2560,
+      "computed": 1536,
+      "ttft_ms": 62.95344161987305,
       "first": 50
     },
     {
       "cached": 3072,
       "computed": 1024,
-      "ttft_ms": 51.784818172454834,
+      "ttft_ms": 52.23682403564453,
+      "first": 50
+    },
+    {
+      "cached": 3584,
+      "computed": 512,
+      "ttft_ms": 35.428000926971436,
       "first": 50
     },
     {
       "cached": 4096,
       "computed": 1,
-      "ttft_ms": 29.847198963165283,
+      "ttft_ms": 31.429357528686523,
       "first": 50
     }
   ],
-  "find_ms": 1.3570451736450195,
+  "find_ms": 1.3613567352294922,
   "same_first_token": true,
   "bytes_per_token": 114688.0,
   "layers": 28,
   "kernel": {
     "rows": 3072,
-    "whole_ms": 0.5341572761535645,
-    "rest_ms": 1.535031795501709
+    "whole_ms": 0.5338330268859863,
+    "rest_ms": 1.5345988273620605
   }
 }

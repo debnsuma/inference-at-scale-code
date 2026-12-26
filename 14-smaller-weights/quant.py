@@ -21,20 +21,27 @@ def quantise(w, bits, per_channel=True, symmetric=True, clip=1.0):
     clip: cover only this fraction of the range. A number, or one value per row (out, 1).
     """
     w = w.float()
-    dims = 1 if per_channel else (0, 1)  # along each row, or over the whole matrix
+    # each row, or the whole matrix
+    dims = 1 if per_channel else (0, 1)
     if symmetric:
         top = 2 ** (bits - 1) - 1  # 127 or 7
-        peak = w.abs().amax(dims, True) * clip  # (out, 1) or (1, 1)
-        step = (peak / top).clamp_min(1e-12)
+        # largest weight: (out, 1) or (1, 1)
+        peak = w.abs().amax(dims, True)
+        step = peak * clip / top
+        step = step.clamp_min(1e-12)
         zero = torch.zeros_like(step)
-        q = torch.round(w / step).clamp(-top, top)  # levels -top .. top
+        q = torch.round(w / step)
+        q = q.clamp(-top, top)  # -top .. top
     else:
         top = 2**bits - 1  # 255 or 15
         low = w.amin(dims, True) * clip
         high = w.amax(dims, True) * clip
-        step = ((high - low) / top).clamp_min(1e-12)
-        zero = torch.round(-low / step)  # the integer that stands for 0.0
-        q = (torch.round(w / step) + zero).clamp(0, top)  # levels 0 .. top
+        step = (high - low) / top
+        step = step.clamp_min(1e-12)
+        # the integer that stands for 0.0
+        zero = torch.round(-low / step)
+        q = torch.round(w / step) + zero
+        q = q.clamp(0, top)  # 0 .. top
     return q, step, zero
 
 
@@ -81,7 +88,8 @@ class QuantLinear(nn.Module):
     """A linear layer that keeps its weight as small integers and one step per row.
 
     The integers are turned back into floats inside every call and thrown away after it,
-    so the memory the layer holds between calls is the integers and the steps.
+    so the memory the layer holds between calls is the integers and the steps. The
+    matrices of this model's blocks have no bias, so none is kept.
     """
 
     def __init__(self, linear, bits):
@@ -89,12 +97,14 @@ class QuantLinear(nn.Module):
         q, step, _ = quantise(linear.weight.data, bits)  # per row, symmetric
         q = q.to(torch.int8)
         self.bits = bits
-        self.register_buffer("q", pack4(q) if bits == 4 else q)  # 1 or 0.5 bytes per weight
+        # one byte per weight, or half a byte when two are packed into one
+        self.register_buffer("q", pack4(q) if bits == 4 else q)
         self.register_buffer("step", step.to(linear.weight.dtype))  # (out, 1)
 
     def weight(self):
         q = unpack4(self.q) if self.bits == 4 else self.q
-        return q.to(self.step.dtype) * self.step  # (out, in) floats, for this call only
+        # (out, in) floats, for this call only
+        return q.to(self.step.dtype) * self.step
 
     def forward(self, x):
         return F.linear(x, self.weight())

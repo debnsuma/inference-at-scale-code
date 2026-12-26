@@ -40,24 +40,24 @@ On a server with A100 GPUs:
 7 decode passes, 1 preemptions, 0 token rows computed again, 32768 bytes moved
 
 context of 8192 tokens: a cache of 896 MB
-  recompute (a prefill): 230.7 ms
-  swap, ordinary memory: 62.4 ms out, 87.9 ms in
-  swap, pinned memory: 36.3 ms out, 37.9 ms in, which is 23.1 GB/s
+  recompute (a prefill): 231.6 ms
+  swap, ordinary memory: 65.0 ms out, 91.6 ms in
+  swap, pinned memory: 36.4 ms out, 38.1 ms in, which is 23.0 GB/s
 
-reserve: 9.5 seconds for the whole queue, 3544 tokens/s, 18.1 sequences in a pass
-recompute: 5.4 seconds for the whole queue, 6215 tokens/s, 38.9 sequences in a pass
-swap: 5.3 seconds for the whole queue, 6326 tokens/s, 38.9 sequences in a pass
+reserve: 8.7 seconds for the whole queue, 3870 tokens/s, 18.9 sequences in a pass
+recompute: 5.2 seconds for the whole queue, 6518 tokens/s, 38.9 sequences in a pass
+swap: 5.1 seconds for the whole queue, 6647 tokens/s, 38.9 sequences in a pass
 every answer identical under all three: True
 
 headroom of 0 % of the pool
-  recompute: 320 preemptions, 1418 ms bringing them back, 39.5 in a pass, 5118 tokens/s
-  swap: 320 preemptions, 409 ms bringing them back, 39.5 in a pass, 6041 tokens/s
+  recompute: 320 preemptions, 1416 ms bringing them back, 39.5 in a pass, 5130 tokens/s
+  swap: 320 preemptions, 407 ms bringing them back, 39.5 in a pass, 6050 tokens/s
 headroom of 5 % of the pool
-  recompute: 46 preemptions, 203 ms bringing them back, 38.9 in a pass, 6228 tokens/s
-  swap: 46 preemptions, 83 ms bringing them back, 38.9 in a pass, 6368 tokens/s
+  recompute: 46 preemptions, 204 ms bringing them back, 38.9 in a pass, 6257 tokens/s
+  swap: 46 preemptions, 81 ms bringing them back, 38.9 in a pass, 6398 tokens/s
 
-0 of 28 layers in host memory: 28.0 ms per token, 0 MB crossing on every step
-28 of 28 layers in host memory: 66.3 ms per token, 896 MB crossing on every step
+0 of 28 layers in host memory: 27.0 ms per token, 0 MB crossing on every step
+28 of 28 layers in host memory: 64.7 ms per token, 896 MB crossing on every step
 ```
 
 A copy restores the cache exactly. A recompute restores it to within rounding. On a machine

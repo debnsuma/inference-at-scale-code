@@ -57,14 +57,20 @@ def step_time(layers, shared, B):
     return sorted(times)[STEPS // 2]
 
 
-def copy_ms(nbytes):
+def copy_ms(nbytes, repeats=9):
+    """The middle time of several copies of nbytes from GPU 0 to GPU 1."""
     data = torch.empty(nbytes, dtype=torch.uint8, device="cuda:0")
     data.to("cuda:1")  # warm up
-    torch.cuda.synchronize(0)
-    start = time.perf_counter()
-    data.to("cuda:1")
-    torch.cuda.synchronize(1)
-    return (time.perf_counter() - start) * 1000
+    times = []
+    for _ in range(repeats):
+        torch.cuda.synchronize(0)
+        torch.cuda.synchronize(1)
+        start = time.perf_counter()
+        data.to("cuda:1")
+        torch.cuda.synchronize(0)
+        torch.cuda.synchronize(1)
+        times.append((time.perf_counter() - start) * 1000)
+    return sorted(times)[repeats // 2]
 
 
 # The link itself: one token's vector, and then a large block, from GPU 0 to GPU 1.

@@ -2,6 +2,10 @@
 
 Without the cache every step reprocesses the whole context, so a token costs more the
 longer the context is. With it, a step processes one position.
+
+The script also counts how many tokens the two loops agree on. In exact arithmetic they
+agree on all of them. This model computes in 16-bit numbers, where the same sum done in a
+different order can round differently, so at a near tie between two tokens they may part.
 """
 
 import json
@@ -33,19 +37,20 @@ def decode_without_cache(ids):
         times.append(now() - start)
         next_id = out.logits[:, -1].argmax(-1, keepdim=True)
         ids = torch.cat([ids, next_id], dim=1)  # the context grows by one
-    return sum(times) / len(times)
+    return sum(times) / len(times), ids[0, -STEPS:].tolist()
 
 
 @torch.no_grad()
 def decode_with_cache(ids):
     out = model(ids, use_cache=True)  # the prompt, once
-    times = []
+    times, tokens = [], []
     for _ in range(STEPS):
         next_id = out.logits[:, -1].argmax(-1, keepdim=True)
+        tokens.append(next_id.item())
         start = now()
         out = model(next_id, cache=out.cache, use_cache=True)  # 1 position
         times.append(now() - start)
-    return sum(times) / len(times)
+    return sum(times) / len(times), tokens
 
 
 warm = tok(TEXT, return_tensors="pt").input_ids.to("cuda")
@@ -55,13 +60,18 @@ decode_with_cache(warm)
 rows = []
 for S in [256, 1024, 2048, 4096, 8192]:
     ids = tok(TEXT * 1000, return_tensors="pt").input_ids[:, :S].to("cuda")  # (1, S)
-    slow = decode_without_cache(ids)
-    fast = decode_with_cache(ids)
+    slow, slow_tokens = decode_without_cache(ids)
+    fast, fast_tokens = decode_with_cache(ids)
+    same = 0  # tokens the two loops agree on before they first differ
+    while same < STEPS and slow_tokens[same] == fast_tokens[same]:
+        same += 1
     print("context of", S, "tokens")
     print("  without the cache:", round(slow, 1), "ms per token")
     print("  with the cache:", round(fast, 1), "ms per token")
     print("  speedup:", round(slow / fast, 1))
+    print("  identical tokens:", same, "of", STEPS)
     rows.append({"context": S, "no_cache_mean_ms": slow, "cache_mean_ms": fast,
-                 "speedup": slow / fast})
+                 "speedup": slow / fast, "same_tokens": same})
 
-Path(__file__).with_suffix(".json").write_text(json.dumps({"model": MODEL, "rows": rows}, indent=2))
+result = {"model": MODEL, "steps": STEPS, "rows": rows}
+Path(__file__).with_suffix(".json").write_text(json.dumps(result, indent=2))

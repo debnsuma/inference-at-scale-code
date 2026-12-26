@@ -1,63 +1,63 @@
 {
-  "bandwidth_bytes_per_s": 225407549750.38474,
-  "compute_flops_per_s": 93213199465684.61,
+  "bandwidth_bytes_per_s": 225141835121.83582,
+  "compute_flops_per_s": 99360429042407.55,
   "weights_bytes": 2147483648,
   "rows": [
     {
       "batch": 1,
       "intensity": 1.0,
-      "ms": 8.719196994206868,
-      "flops_per_s": 246293741204.243,
-      "roofline_flops_per_s": 225407549750.38474,
-      "bytes_per_s": 246293741204.243
+      "ms": 9.044971986440942,
+      "flops_per_s": 237422918635.8157,
+      "roofline_flops_per_s": 225141835121.83582,
+      "bytes_per_s": 237422918635.8157
     },
     {
       "batch": 4,
       "intensity": 4.0,
-      "ms": 8.755068993195891,
-      "flops_per_s": 981138423772.0768,
-      "roofline_flops_per_s": 901630199001.539,
-      "bytes_per_s": 245284605943.0192
+      "ms": 9.036556002683938,
+      "flops_per_s": 950576147533.2762,
+      "roofline_flops_per_s": 900567340487.3433,
+      "bytes_per_s": 237644036883.31906
     },
     {
       "batch": 16,
       "intensity": 16.0,
-      "ms": 9.45789999968838,
-      "flops_per_s": 3632914110863.0977,
-      "roofline_flops_per_s": 3606520796006.156,
-      "bytes_per_s": 227057131928.9436
+      "ms": 9.014556009788066,
+      "flops_per_s": 3811584101390.2363,
+      "roofline_flops_per_s": 3602269361949.373,
+      "bytes_per_s": 238224006336.88977
     },
     {
       "batch": 64,
       "intensity": 64.0,
-      "ms": 8.825708995573223,
-      "flops_per_s": 15572567998892.36,
-      "roofline_flops_per_s": 14426083184024.623,
-      "bytes_per_s": 243321374982.6931
+      "ms": 9.74921599845402,
+      "flops_per_s": 14097436500924.215,
+      "roofline_flops_per_s": 14409077447797.492,
+      "bytes_per_s": 220272445326.94086
     },
     {
       "batch": 256,
       "intensity": 256.0,
-      "ms": 11.468839002191089,
-      "flops_per_s": 47934739844457.73,
-      "roofline_flops_per_s": 57704332736098.49,
-      "bytes_per_s": 187245077517.413
+      "ms": 11.867594002978876,
+      "flops_per_s": 46324117066189.336,
+      "roofline_flops_per_s": 57636309791189.97,
+      "bytes_per_s": 180953582289.8021
     },
     {
       "batch": 1024,
       "intensity": 1024.0,
-      "ms": 27.01613400131464,
-      "flops_per_s": 81396666726815.64,
-      "roofline_flops_per_s": 93213199465684.61,
-      "bytes_per_s": 79488932350.4059
+      "ms": 26.372610009275377,
+      "flops_per_s": 83382845110081.73,
+      "roofline_flops_per_s": 99360429042407.55,
+      "bytes_per_s": 81428559677.8142
     },
     {
       "batch": 4096,
       "intensity": 4096.0,
-      "ms": 95.53934501309413,
-      "flops_per_s": 92067755132740.89,
-      "roofline_flops_per_s": 93213199465684.61,
-      "bytes_per_s": 22477479280.45432
+      "ms": 96.98671600199305,
+      "flops_per_s": 90693791735635.66,
+      "roofline_flops_per_s": 99360429042407.55,
+      "bytes_per_s": 22142038997.957924
     }
   ]
 }

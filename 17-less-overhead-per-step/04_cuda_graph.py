@@ -8,6 +8,7 @@ every step: new inputs are copied into the tensors the recording already points 
 
 import json
 import statistics
+import textwrap
 import time
 from pathlib import Path
 
@@ -38,12 +39,14 @@ def now():
 
 
 # The reference: 32 tokens with the plain step, timing each one.
-token, eager_tokens, eager_ms = first.clone(), [], []
+token, eager_tokens, eager_ms, eager_scores = first.clone(), [], [], []
 for step in range(STEPS):
     pos = torch.tensor([CONTEXT + step], device=device)
     start = now()
-    token = decode_step(model, token, pos, K, V, cos, sin).argmax(-1)
+    scores = decode_step(model, token, pos, K, V, cos, sin)  # (1, V)
+    token = scores.argmax(-1)
     eager_ms.append((now() - start) * 1000)
+    eager_scores.append(scores)
     eager_tokens.append(token.item())
 
 # Record. The inputs live in two tensors that stay where they are.
@@ -59,7 +62,7 @@ capture_ms = (now() - start) * 1000
 
 # Replay. Each step puts the new inputs in place and launches
 # the whole recording with one call.
-graph_tokens, graph_ms, queued_ms = [], [], []
+graph_tokens, graph_ms, queued_ms, same_scores = [], [], [], 0
 for step in range(STEPS):
     start = now()
     pos.fill_(CONTEXT + step)
@@ -69,6 +72,7 @@ for step in range(STEPS):
     token.copy_(next_token)
     graph_ms.append((now() - start) * 1000)
     graph_tokens.append(next_token.item())
+    same_scores += int(torch.equal(logits, eager_scores[step]))  # every score, bit for bit
 
 eager, replay = statistics.median(eager_ms[3:]), statistics.median(graph_ms[3:])
 print("plain step:", round(eager, 1), "ms per token")
@@ -77,10 +81,12 @@ print("replaying the recording:", round(replay, 1), "ms per token, and Python wa
       round(statistics.median(queued_ms[3:]), 2), "ms of it")
 print("speedup:", round(eager / replay, 1))
 print("same tokens:", graph_tokens == eager_tokens)
-print(tok.decode(graph_tokens))
+print("scores identical bit for bit on", same_scores, "of", STEPS, "steps")
+print(textwrap.fill(tok.decode(graph_tokens).strip(), 88))
 
 result = {"model": MODEL, "context": CONTEXT, "s_max": S_MAX, "eager_ms": eager,
           "capture_ms": capture_ms, "replay_ms": replay,
           "queued_ms": statistics.median(queued_ms[3:]),
-          "same_tokens": graph_tokens == eager_tokens}
+          "same_tokens": graph_tokens == eager_tokens, "same_scores": same_scores,
+          "steps": STEPS}
 Path(__file__).with_suffix(".json").write_text(json.dumps(result, indent=2))

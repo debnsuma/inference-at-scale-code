@@ -11,7 +11,7 @@ import torch
 from fleet import least_loaded, make_trace, prefix_aware, replay, round_robin, start, summarise
 
 TENANTS = 24  # each with its own prefix; a replica keeps only 6
-SECONDS = 20  # length of the replayed traffic
+SECONDS = 60  # length of the replayed traffic: long enough for a steady 99th percentile
 SLO = 1.0  # seconds a user will wait for the first token
 LOADS = [0.3, 0.8]  # arrival rate, as a share of what the fleet could do if every request hit
 POLICIES = {"round robin": round_robin, "least loaded": least_loaded,

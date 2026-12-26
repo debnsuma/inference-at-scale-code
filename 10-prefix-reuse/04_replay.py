@@ -44,16 +44,18 @@ def pick(waiting, tree, order, step):
         return 0  # the one that has waited longest
     if order == "longest prefix, patient" and step - waiting[0][3] >= PATIENCE:
         return 0  # somebody has been passed over for long enough
-    # The one with the longest cached prefix. Ties go to the one that has waited longest.
-    return max(range(len(waiting)), key=lambda i: (tree.walk(waiting[i][0])[1], -i))
+    hits = [tree.walk(prompt)[1] for prompt, *_ in waiting]  # what each would find
+    return hits.index(max(hits))  # the longest; a tie goes to the earliest arrival
 
 
 def replay(chains, order, budget):
     tree = RadixCache(budget)
-    waiting = [(c[0][0], c[0][1], c[1:], 0) for c in chains]  # every chain's first link
+    # Every chain's first link is waiting: (prompt, answer, later links, since).
+    waiting = [(c[0][0], c[0][1], c[1:], 0) for c in chains]
     found, total, step, ttfts, waits = 0, 0, 0, [], []
     while waiting:
-        prompt, answer, later, since = waiting.pop(pick(waiting, tree, order, step))
+        i = pick(waiting, tree, order, step)
+        prompt, answer, later, since = waiting.pop(i)
         _, hit, ttft = serve(model, tree, prompt, answer)
         found, total = found + hit, total + len(prompt)
         ttfts.append(ttft)
@@ -62,9 +64,9 @@ def replay(chains, order, budget):
         if later:  # the user reads the answer and sends the next turn
             (new, next_answer), later = later[0], later[1:]
             waiting.append((prompt + answer + new, next_answer, later, step))
-    return {"order": order, "budget": budget, "requests": step, "prompt_tokens": total,
-            "found": found, "hit_rate": found / total, "ttft_ms": statistics.mean(ttfts),
-            "longest_wait": max(waits)}
+    return {"order": order, "budget": budget, "requests": step,
+            "prompt_tokens": total, "found": found, "hit_rate": found / total,
+            "ttft_ms": statistics.mean(ttfts), "longest_wait": max(waits)}
 
 
 replay(chat[:2], "arrival order", 10**9)  # warm up

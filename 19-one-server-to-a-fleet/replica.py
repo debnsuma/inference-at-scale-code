@@ -37,6 +37,7 @@ class Replica:
     def __init__(self, model):
         self.model = model
         self.device = model.device
+        self.slots = SLOTS  # how many prefixes it may keep
         self.prefixes = {}  # tenant -> KV cache of its prefix, least recently used first
 
     def now(self):
@@ -48,14 +49,15 @@ class Replica:
     def serve(self, tenant, request):
         """Answer one request of one tenant, start to finish."""
         vocab = self.model.config.vocab_size
-        question = random_ids(QUESTION, 10_000 + request, vocab).to(self.device)  # (1, QUESTION)
+        question = random_ids(QUESTION, 10_000 + request, vocab).to(self.device)
         start = self.now()
         hit = tenant in self.prefixes
         if hit:
-            cache = self.prefixes.pop(tenant)  # the prefix was read before: reuse its K and V
+            cache = self.prefixes.pop(tenant)  # read before: reuse its K and V
         else:
-            if len(self.prefixes) == SLOTS:
-                self.prefixes.pop(next(iter(self.prefixes)))  # make room: drop the oldest
+            if len(self.prefixes) >= self.slots:
+                oldest = next(iter(self.prefixes))
+                self.prefixes.pop(oldest)  # make room
             prefix = random_ids(PREFIX, tenant, vocab).to(self.device)  # (1, PREFIX)
             cache = self.model(prefix, use_cache=True).cache  # read all of it
         out = self.model(question, cache=cache, use_cache=True)
@@ -68,4 +70,5 @@ class Replica:
         done = self.now()
         out.cache.crop(-(QUESTION + ANSWER - 1))  # drop what this request added
         self.prefixes[tenant] = out.cache  # most recently used goes last
-        return {"ttft": first - start, "total": done - start, "hit": hit, "tokens": tokens}
+        ttft, total = first - start, done - start
+        return {"ttft": ttft, "total": total, "hit": hit, "tokens": tokens}

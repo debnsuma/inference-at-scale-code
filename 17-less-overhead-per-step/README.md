@@ -23,7 +23,10 @@ for Qwen3 with a KV cache of fixed slots. Read `static_step.py` first.
 | `07_cache_layout.py` | A trap: one stacked cache tensor makes the compiled step copy it |
 
 Everything needs a GPU. The scripts that use `torch.compile` also need a C compiler and
-the Python development headers (`python3-dev` on Ubuntu), and say so if they are missing.
+the header files of the Python they run under. A Python that `uv` installs itself ships
+with them, and this repository asks for one (`python-preference` in `pyproject.toml`).
+Under a system Python the headers are a separate package (`python3-dev` on Ubuntu). The
+scripts say so in one sentence if the compiler does not work.
 
 ## Run
 
@@ -37,18 +40,19 @@ bash 17-less-overhead-per-step/run.sh        # all seven, keeping the output in 
 On a DGX Spark, where the GPU is busy for the whole step and the gain is small:
 
 ```
-norm_eager | 8 kernels | 41 microseconds
-norm_compiled | 1 kernels | 10 microseconds
+norm_eager | 8 kernels | 40 microseconds
+norm_compiled | 1 kernels | 9 microseconds
 
-library step: 1617 kernels, 25.1 ms, of which Python was busy for 8.6 ms
-static step: 1694 kernels, 25.9 ms, of which Python was busy for 10.4 ms
+library step: 1617 kernels, 25.0 ms, of which Python was busy for 8.1 ms
+static step: 1694 kernels, 25.8 ms, of which Python was busy for 10.1 ms
 
 torch.compile(decode_step, mode="default")
-  first three calls: [13.05, 0.02, 0.02] seconds
-  after that: 23.4 ms per token, speedup 1.1
+  first three calls: [12.46, 0.02, 0.02] seconds
+  after that: 23.3 ms per token, speedup 1.1
 
-replaying the recording: 23.0 ms per token, and Python was busy for 0.12 ms of it
+replaying the recording: 22.9 ms per token, and Python was busy for 0.11 ms of it
 same tokens: True
+scores identical bit for bit on 32 of 32 steps
 ```
 
 On a server with a slower processor the GPU waits for Python between kernels, and the

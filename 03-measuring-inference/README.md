@@ -1,4 +1,4 @@
-# Chapter 3: Measuring inference
+# 3. Measuring inference
 
 What limits a language model server, and how to find out. The scripts measure the numbers
 a server is judged by, the two speed limits of a GPU (memory bandwidth and compute rate),
@@ -24,14 +24,14 @@ Run one script, or all of them (about three minutes on one GPU):
 
 The model is downloaded on first use. On a DGX Spark, `06_batch_decode.py` prints lines like
 
-    B = 1: one step 23.8 ms, 42 tokens/s from the GPU, 42.0 tokens/s for each sequence
-    B = 64: one step 27.8 ms, 2299 tokens/s from the GPU, 35.9 tokens/s for each sequence
-    B = 256: one step 58.1 ms, 4405 tokens/s from the GPU, 17.2 tokens/s for each sequence
+    B = 1: one step 24.7 ms, 40 tokens/s from the GPU, 40.5 tokens/s for each sequence
+    B = 64: one step 28.4 ms, 2251 tokens/s from the GPU, 35.2 tokens/s for each sequence
+    B = 256: one step 59.2 ms, 4321 tokens/s from the GPU, 16.9 tokens/s for each sequence
 
 and `04_decode_overhead.py` shows how much of a step is the cost of asking for it:
 
-    the whole step: 24.4 ms
-    Python had queued all of it after: 8.4 ms
-    the same step in the tiny twin: 8.4 ms (1190 times fewer weights)
+    the whole step: 25.0 ms
+    Python had queued all of it after: 8.1 ms
+    the same step in the tiny twin: 8.1 ms (1190 times fewer weights)
 
-The full explanation is in the book, chapter 3.
+The full explanation is in the book, [chapter 3](https://debnsuma.github.io/inference-at-scale/03-measuring-inference.html).

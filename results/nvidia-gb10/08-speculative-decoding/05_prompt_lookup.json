@@ -11,9 +11,9 @@
       "matched_rounds": 5,
       "kept": 34,
       "tokens_per_pass": 1.5483870967741935,
-      "speedup": 1.5639235578544746,
+      "speedup": 1.5207447318170377,
       "draft_rounds": 18,
-      "draft_speedup": 2.029950322071766,
+      "draft_speedup": 2.0614066385174947,
       "same_tokens": 96
     },
     {
@@ -22,9 +22,9 @@
       "matched_rounds": 12,
       "kept": 32,
       "tokens_per_pass": 1.5,
-      "speedup": 1.5280921660324072,
+      "speedup": 1.4685067468696493,
       "draft_rounds": 20,
-      "draft_speedup": 1.728456344733499,
+      "draft_speedup": 1.6930131539236155,
       "same_tokens": 96
     },
     {
@@ -33,9 +33,9 @@
       "matched_rounds": 1,
       "kept": 0,
       "tokens_per_pass": 1.0,
-      "speedup": 0.9983658494161073,
+      "speedup": 1.0045146614886526,
       "draft_rounds": 40,
-      "draft_speedup": 0.8849709711050373,
+      "draft_speedup": 0.9083948624277534,
       "same_tokens": 96
     }
   ]

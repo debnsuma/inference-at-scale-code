@@ -13,6 +13,6 @@ round 6 draft guesses [' the', ' food', ' and', ' transfers']
   target keeps 1 and writes ' interior'
 target passes: 64 alone, 21 with the draft
 guesses kept: 44 of 84
-time: 3139 ms alone, 1876 ms with the draft
+time: 3242 ms alone, 1918 ms with the draft
 same tokens as the target alone, in 16-bit numbers: 64 of 64
 same tokens as the target alone, in 32-bit numbers: 64 of 64

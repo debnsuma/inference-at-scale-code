@@ -1,24 +1,24 @@
-copy | target alone: 2366 ms
-  1 guesses | kept 1.0 | tokens/pass 2.0 | speed-up 1.0 | formula 0.99 | same 64
-  2 guesses | kept 0.98 | tokens/pass 2.95 | speed-up 1.06 | formula 1.05 | same 64
+copy | target alone: 2172 ms
+  1 guesses | kept 1.0 | tokens/pass 2.0 | speed-up 0.98 | formula 0.98 | same 64
+  2 guesses | kept 0.98 | tokens/pass 2.95 | speed-up 1.06 | formula 1.04 | same 64
   4 guesses | kept 1.0 | tokens/pass 5.0 | speed-up 1.15 | formula 1.15 | same 64
-  8 guesses | kept 0.98 | tokens/pass 8.5 | speed-up 1.16 | formula 1.15 | same 64
-  16 guesses | kept 0.98 | tokens/pass 16.75 | speed-up 1.26 | formula 1.12 | same 64
-code | target alone: 2374 ms
+  8 guesses | kept 0.98 | tokens/pass 8.5 | speed-up 1.16 | formula 1.14 | same 64
+  16 guesses | kept 0.98 | tokens/pass 16.75 | speed-up 1.25 | formula 1.12 | same 64
+code | target alone: 2152 ms
   1 guesses | kept 0.88 | tokens/pass 1.88 | speed-up 0.93 | formula 0.93 | same 64
-  2 guesses | kept 0.87 | tokens/pass 2.64 | speed-up 0.93 | formula 0.93 | same 64
-  4 guesses | kept 0.91 | tokens/pass 4.19 | speed-up 0.99 | formula 0.98 | same 27
-  8 guesses | kept 0.9 | tokens/pass 6.6 | speed-up 0.93 | formula 0.87 | same 27
+  2 guesses | kept 0.87 | tokens/pass 2.64 | speed-up 0.95 | formula 0.95 | same 64
+  4 guesses | kept 0.91 | tokens/pass 4.19 | speed-up 0.97 | formula 0.97 | same 27
+  8 guesses | kept 0.9 | tokens/pass 6.6 | speed-up 0.91 | formula 0.85 | same 27
   16 guesses | kept 0.89 | tokens/pass 8.22 | speed-up 0.62 | formula 0.59 | same 64
-explain | target alone: 2422 ms
-  1 guesses | kept 0.71 | tokens/pass 1.71 | speed-up 0.82 | formula 0.8 | same 64
-  2 guesses | kept 0.79 | tokens/pass 2.37 | speed-up 0.87 | formula 0.87 | same 64
-  4 guesses | kept 0.73 | tokens/pass 2.87 | speed-up 0.71 | formula 0.7 | same 56
-  8 guesses | kept 0.76 | tokens/pass 4.0 | speed-up 0.58 | formula 0.54 | same 64
-  16 guesses | kept 0.75 | tokens/pass 4.06 | speed-up 0.32 | formula 0.31 | same 64
-story | target alone: 2345 ms
-  1 guesses | kept 0.56 | tokens/pass 1.56 | speed-up 0.78 | formula 0.78 | same 43
-  2 guesses | kept 0.63 | tokens/pass 2.0 | speed-up 0.73 | formula 0.74 | same 43
-  4 guesses | kept 0.56 | tokens/pass 2.16 | speed-up 0.52 | formula 0.51 | same 64
+explain | target alone: 2154 ms
+  1 guesses | kept 0.71 | tokens/pass 1.71 | speed-up 0.85 | formula 0.85 | same 64
+  2 guesses | kept 0.79 | tokens/pass 2.37 | speed-up 0.85 | formula 0.86 | same 64
+  4 guesses | kept 0.73 | tokens/pass 2.87 | speed-up 0.67 | formula 0.69 | same 56
+  8 guesses | kept 0.76 | tokens/pass 4.0 | speed-up 0.55 | formula 0.53 | same 64
+  16 guesses | kept 0.75 | tokens/pass 4.06 | speed-up 0.31 | formula 0.3 | same 64
+story | target alone: 2174 ms
+  1 guesses | kept 0.56 | tokens/pass 1.56 | speed-up 0.79 | formula 0.79 | same 43
+  2 guesses | kept 0.63 | tokens/pass 2.0 | speed-up 0.74 | formula 0.75 | same 43
+  4 guesses | kept 0.56 | tokens/pass 2.16 | speed-up 0.52 | formula 0.52 | same 64
   8 guesses | kept 0.58 | tokens/pass 2.37 | speed-up 0.33 | formula 0.33 | same 43
   16 guesses | kept 0.58 | tokens/pass 2.37 | speed-up 0.18 | formula 0.18 | same 43

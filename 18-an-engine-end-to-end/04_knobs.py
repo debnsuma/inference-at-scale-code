@@ -29,7 +29,8 @@ plan = make_plan(REQUESTS, RATE)
 
 
 def replay(settings):
-    engine = Engine(model, blocks=PLACES // settings["block"], **settings)
+    blocks = PLACES // settings["block"]
+    engine = Engine(model, blocks=blocks, **settings)
     engine.forward([Request(-1, 0, source[:8], 1, addr=engine.every)], 8)  # warm up
     requests = [Request(i, at, source[11 * i:11 * i + n], out)
                 for i, (at, n, out) in enumerate(plan)]
@@ -39,6 +40,8 @@ def replay(settings):
     s = summarise(requests)
     s["peak_running"] = max(len(t["decode"]) + len(t["prefill"]) for t in engine.trace)
     s["step_p95_ms"] = sorted(t["ms"] for t in engine.trace)[int(0.95 * len(engine.trace))]
+    # How full the pool ever was: the share of its blocks that were handed out.
+    s["pool_peak"] = 1 - min(t["free_blocks"] for t in engine.trace) / blocks
     return s
 
 
@@ -54,12 +57,11 @@ for knob, values in SWEEPS.items():
         key = str(settings)
         done[key] = s = done.get(key) or replay(settings)  # the base setting is run once
         rows.append({"value": str(value)} | s)
-        print(" ", value, " throughput:", round(s["tokens_per_s"]), "tokens/s",
-              " TTFT p95:", round(s["ttft_p95_ms"]), "ms",
-              " TPOT:", round(s["tpot_mean_ms"], 1), "ms",
-              " worst pause:", round(s["worst_pause_ms"]), "ms",
-              " good:", round(100 * s["good_share"]), "%",
-              " most at once:", s["peak_running"])
+        print(" ", value, " throughput:", round(s["tokens_per_s"]), "tokens/s, good:",
+              round(100 * s["good_share"]), "%, pool at its fullest:",
+              round(100 * s["pool_peak"]), "%, most at once:", s["peak_running"])
+        print("      TTFT p95:", round(s["ttft_p95_ms"]), "ms, TPOT:", round(s["tpot_mean_ms"], 1),
+              "ms, worst pause:", round(s["worst_pause_ms"]), "ms")
     result[knob] = rows
 
 Path(__file__).with_suffix(".json").write_text(json.dumps(result, indent=2))

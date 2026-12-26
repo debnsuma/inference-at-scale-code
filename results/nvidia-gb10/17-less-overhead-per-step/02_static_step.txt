@@ -1,4 +1,4 @@
 same token on 32 of 32 steps, largest difference in a score: 1.125
 the library's keys are now (1, 8, 288, 128) and ours are still (1, 8, 512, 128)
-library step: 1617 kernels, 25.1 ms, of which Python was busy for 8.6 ms
-static step: 1694 kernels, 25.9 ms, of which Python was busy for 10.4 ms
+library step: 1617 kernels, 25.0 ms, of which Python was busy for 8.1 ms
+static step: 1694 kernels, 25.8 ms, of which Python was busy for 10.1 ms

@@ -1,0 +1,31 @@
+{
+  "target": "Qwen/Qwen3-4B",
+  "context": 512,
+  "busy_batch": 16,
+  "rows": [
+    {
+      "new_tokens": 1,
+      "total_ms": 18.749942999999945,
+      "everything else": 4.325436999999915,
+      "copying": 6.1727890000000265,
+      "matrix multiplications": 6.850092000000007,
+      "attention": 1.401624999999995
+    },
+    {
+      "new_tokens": 2,
+      "total_ms": 27.78890099999987,
+      "everything else": 5.07628900000007,
+      "copying": 10.349995999999843,
+      "matrix multiplications": 6.6664679999999645,
+      "attention": 5.696147999999995
+    },
+    {
+      "new_tokens": 16,
+      "total_ms": 35.796252000000194,
+      "everything else": 6.866681000000082,
+      "copying": 11.007109000000018,
+      "matrix multiplications": 12.00869200000009,
+      "attention": 5.913770000000004
+    }
+  ]
+}

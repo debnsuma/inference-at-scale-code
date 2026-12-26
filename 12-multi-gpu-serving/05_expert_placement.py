@@ -12,7 +12,7 @@ from pathlib import Path
 import torch
 from moe import make_layer, moe_layer, route
 
-D, HIDDEN, EXPERTS, K = 2048, 4096, 64, 4
+D, HIDDEN, EXPERTS, TOP = 2048, 4096, 64, 4  # each token visits its TOP experts
 GPUS = 8  # the placement being studied: expert e lives on GPU e * GPUS // EXPERTS
 device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -22,8 +22,8 @@ tokens = torch.randn(256, D, generator=torch.Generator().manual_seed(1)).to(devi
 
 rows = []
 for B in [1, 8, 64, 256]:  # one decode step of B sequences is B token vectors
-    chosen, _ = route(tokens[:B], router, K)  # (B, K)
-    gpu_of_visit = chosen * GPUS // EXPERTS  # (B, K): the GPU each visit goes to
+    chosen, _ = route(tokens[:B], router, TOP)  # (B, TOP)
+    gpu_of_visit = chosen * GPUS // EXPERTS  # (B, TOP): the GPU each visit goes to
     load = torch.bincount(gpu_of_visit.flatten(), minlength=GPUS).tolist()  # visits per GPU
     away = int((gpu_of_visit != 0).sum())  # visits that leave GPU 0, where the tokens live
     print("batch", B, ": visits per GPU", load)
@@ -35,7 +35,7 @@ expert_bytes = sum(t.numel() * 2 for t in experts[0].values())
 print("one expert:", round(expert_bytes / 2**20), "MB;  all", EXPERTS, "experts:",
       round(EXPERTS * expert_bytes / 2**30, 2), "GB;  one GPU's share:",
       round(EXPERTS // GPUS * expert_bytes / 2**30, 2), "GB")
-result = {"D": D, "experts": EXPERTS, "k": K, "gpus": GPUS, "rows": rows,
+result = {"D": D, "experts": EXPERTS, "k": TOP, "gpus": GPUS, "rows": rows,
           "expert_bytes": expert_bytes}
 
 
@@ -46,7 +46,7 @@ def layer_ms(placed, B):
         for g in range(torch.cuda.device_count()):
             torch.cuda.synchronize(g)
         start = time.perf_counter()
-        moe_layer(tokens[:B], router, placed, K)
+        moe_layer(tokens[:B], router, placed, TOP)
         for g in range(torch.cuda.device_count()):
             torch.cuda.synchronize(g)
         times.append((time.perf_counter() - start) * 1000)

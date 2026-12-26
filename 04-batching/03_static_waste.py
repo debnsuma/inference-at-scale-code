@@ -65,7 +65,8 @@ print(f"   the batch took {round(batch_s, 2)} s; finished sequences held their s
 print(f"   KV cache at the last step: {round(end['cache_bytes'] / MB)} MB, of which "
       f"{round(pad_bytes / MB)} MB padding and {round(dead_bytes / MB)} MB finished sequences")
 print(f"3. waiting: the request that arrived {LATE_S} s after the start got its first token "
-      f"after {round(late_wait, 2)} s; its own prefill took {round(late_prefill * 1000)} ms")
+      f"after {round(late_wait, 2)} s")
+print(f"   its own prefill took {round(late_prefill * 1000)} ms")
 
 result = {
     "model": MODEL, "batch": BATCH, "width": width, "batch_s": batch_s,

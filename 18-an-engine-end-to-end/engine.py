@@ -54,8 +54,10 @@ def sample(scores, temperature=0.0, top_p=1.0):
     """Pick one token per row of scores. temperature 0 takes the likeliest (greedy)."""
     if temperature == 0:
         return scores.argmax(-1)
-    probs, order = F.softmax(scores.float() / temperature, dim=-1).sort(-1, descending=True)
-    probs[probs.cumsum(-1) - probs > top_p] = 0  # keep the smallest set that covers top_p
+    probs = F.softmax(scores.float() / temperature, dim=-1)
+    probs, order = probs.sort(-1, descending=True)
+    # Keep the smallest set of likely tokens whose probabilities cover top_p.
+    probs[probs.cumsum(-1) - probs > top_p] = 0
     return order.gather(-1, torch.multinomial(probs, 1))[:, 0]
 
 
@@ -122,11 +124,12 @@ class Engine:
         Returns the scores for the token that follows each, shape (B, V)."""
         B, H, Hkv, d = len(rows), self.H, self.Hkv, self.d
         G = H // Hkv  # query heads that share one key head
+        # 1. The new tokens of each row, and the position of each in its own sequence.
         ids = torch.stack([r.ids[r.cached:r.cached + n] for r in rows])  # (B, n)
         start = torch.tensor([r.cached for r in rows], device=self.dev)
         pos = start[:, None] + self.every[:n]  # (B, n)
-        # Places: where the new K and V go, and everything these rows may read,
-        # laid end to end. T is the number of tokens of all the rows together.
+        # 2. Places: where the new K and V go, and everything these rows may read,
+        #    laid end to end. T is the number of tokens of all the rows together.
         write = torch.stack([r.addr[r.cached:r.cached + n] for r in rows])
         ends = [r.cached + n for r in rows]
         read = torch.cat([r.addr[:e] for r, e in zip(rows, ends, strict=True)])
@@ -148,9 +151,10 @@ class Engine:
             k = att.k_norm(att.k_proj(h).view(B, n, Hkv, d))
             v = att.v_proj(h).view(B, n, Hkv, d)
             q, k = rotate(q, cos, sin), rotate(k, cos, sin)
-            # New keys and values go to their places.
+            # 3. New keys and values go to their places.
             K[:, write] = k.permute(2, 0, 1, 3)  # (H_kv, B, n, d)
             V[:, write] = v.permute(2, 0, 1, 3)
+            # 4. Read the keys these rows may see as one run, and attend.
             keys, values = K[:, read], V[:, read]  # (H_kv, T, d)
             # Every query of the batch in one row per key head.
             q = q.view(B, n, Hkv, G, d).permute(2, 3, 0, 1, 4)
@@ -161,6 +165,7 @@ class Engine:
             x = x + layer.mlp(layer.post_attention_layernorm(x))
         for r in rows:
             r.cached += n
+        # 5. Scores for the token that follows the last new one of each row.
         return self.head(self.body.norm(x[:, -1]))  # (B, V)
 
     # one step of the engine

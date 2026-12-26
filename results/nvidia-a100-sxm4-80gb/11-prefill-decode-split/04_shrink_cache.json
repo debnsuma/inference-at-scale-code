@@ -9,7 +9,7 @@
       "bits": 16,
       "bytes": 454623232,
       "shrink_ms": 0,
-      "copy_ms": 2.9665894508361816,
+      "copy_ms": 2.9430618286132812,
       "restore_ms": 0,
       "same": 64,
       "score_change": 0,
@@ -19,23 +19,23 @@
     {
       "bits": 8,
       "bytes": 230863360,
-      "shrink_ms": 7.20080041885376,
-      "copy_ms": 3.262960433959961,
-      "restore_ms": 3.1634726524353027,
+      "shrink_ms": 7.309659957885742,
+      "copy_ms": 3.2746424674987793,
+      "restore_ms": 2.753582000732422,
       "same": 64,
       "score_change": 0.17042221128940582,
-      "pays_below_gb_per_s": 20.106824535910356,
+      "pays_below_gb_per_s": 20.7082986719009,
       "right": true
     },
     {
       "bits": 4,
       "bytes": 117207552,
-      "shrink_ms": 10.047804832458496,
-      "copy_ms": 2.857740879058838,
-      "restore_ms": 5.950685501098633,
+      "shrink_ms": 8.30932903289795,
+      "copy_ms": 2.7898001670837402,
+      "restore_ms": 5.92149019241333,
       "same": 54,
       "score_change": 2.1722538471221924,
-      "pays_below_gb_per_s": 19.64203079549964,
+      "pays_below_gb_per_s": 22.0818517077578,
       "right": false
     }
   ]

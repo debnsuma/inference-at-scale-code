@@ -13,6 +13,7 @@ from gqa import Config, GroupedAttention, TinyGQA, cache_bytes, generate, plain_
 
 HEADS, TOKENS = 8, 64
 rows = []
+print("H =", HEADS, "query heads,", TOKENS, "tokens in the cache")
 for kv_heads in [8, 4, 2, 1]:
     torch.manual_seed(0)
     cfg = Config(heads=HEADS, kv_heads=kv_heads)
@@ -32,8 +33,8 @@ for kv_heads in [8, 4, 2, 1]:
     same = torch.equal(slow, fast)
 
     kv_weights = model.blocks[0].attn.W_k.weight.numel() + model.blocks[0].attn.W_v.weight.numel()
-    print(f"H = {HEADS}, H_kv = {kv_heads}: K is {tuple(K.shape)}, cache {measured} bytes, "
-          f"formula {formula} bytes, K and V weights {kv_weights}, same tokens: {same}")
+    print(f"H_kv = {kv_heads}: K is {tuple(K.shape)}, cache {measured} bytes, formula {formula}, "
+          f"K and V weights {kv_weights}, same tokens: {same}")
     rows.append({"kv_heads": kv_heads, "k_shape": list(K.shape), "cache_bytes": measured,
                  "formula_bytes": formula, "kv_weights": kv_weights, "same_tokens": same})
 

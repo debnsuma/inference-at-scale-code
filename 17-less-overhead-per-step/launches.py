@@ -22,5 +22,6 @@ def compiler_works():
         return True
     except Exception as error:
         print("torch.compile does not work on this machine:", type(error).__name__)
-        print("It needs a C compiler and the Python development headers (python3-dev).")
+        print("It needs a C compiler and the header files of this Python. `uv sync` in this")
+        print("repository installs a Python that has them; a system Python needs python3-dev.")
         return False

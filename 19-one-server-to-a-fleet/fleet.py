@@ -16,23 +16,6 @@ from replica import Replica, load_model
 SPILL = 1  # prefix_aware leaves a favourite that is this far behind the least busy replica
 
 
-# The three routing policies. `busy[r]` is how many requests replica r has been sent and
-# has not finished yet, which is all the router knows about its replicas.
-
-turn = itertools.count()
-
-
-def round_robin(tenant, busy):
-    # each replica in turn, whatever it is doing
-    return next(turn) % len(busy)
-
-
-def least_loaded(tenant, busy):
-    # the fewest unfinished requests; a tie is broken at random
-    emptiest = min(busy)
-    return random.choice([r for r in range(len(busy)) if busy[r] == emptiest])
-
-
 def favourites(tenant, n):
     """The replicas in this tenant's own order of preference. The order is a fixed
     scramble of (tenant, replica), so every router computes the same one."""
@@ -41,10 +24,30 @@ def favourites(tenant, n):
     return sorted(range(n), key=score, reverse=True)
 
 
-def prefix_aware(tenant, busy):
-    # go where this tenant's prefix probably is, unless that replica has fallen behind
+# The three routing policies. `busy[r]` is how many requests replica r has been sent and
+# has not finished yet, which is all the router knows about its replicas.
+
+turn = itertools.count()
+
+
+def round_robin(tenant, busy):
+    # each replica in turn
+    return next(turn) % len(busy)
+
+
+def least_loaded(tenant, busy):
+    # fewest unfinished requests,
+    # and a tie is broken at random
+    order = list(range(len(busy)))
+    random.shuffle(order)
+    return min(order, key=lambda r: busy[r])
+
+
+def prefix_aware(tenant, busy, spill=SPILL):
+    # this tenant's favourite,
+    # unless it has fallen behind
     for r in favourites(tenant, len(busy)):
-        if busy[r] <= min(busy) + SPILL:
+        if busy[r] <= min(busy) + spill:
             return r
 
 
@@ -92,6 +95,9 @@ def worker(gpu, born, inbox, outbox):
             return
         if job == "forget":
             replica.prefixes.clear()
+            continue
+        if job[0] == "slots":  # an experiment asks for a smaller or larger prefix cache
+            replica.slots = job[1]
             continue
         request, tenant = job
         started = time.time()

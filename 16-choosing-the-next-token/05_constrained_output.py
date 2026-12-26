@@ -92,7 +92,7 @@ def valid_json(text):
     try:
         person = json.loads(text)
         return (set(person) == {"name", "age"} and isinstance(person["name"], str)
-                and isinstance(person["age"], int))
+                and type(person["age"]) is int)  # not true or false, which Python counts as int
     except (ValueError, TypeError):
         return False
 

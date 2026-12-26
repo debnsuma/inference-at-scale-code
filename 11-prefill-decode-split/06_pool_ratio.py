@@ -48,9 +48,11 @@ for mix, sizes in MIXES.items():
         s = summarise(requests, TTFT_TARGET, GAP_TARGET)
         # Seconds of prefill work that arrive each second. Above p, the prefill GPUs fall behind.
         s["prefill_demand"] = sum(h["prefill_ms"] + h["ms"] for h in handoffs) / 1000 / rows[-1][0]
-        print(f"  {p} prefill + {d} decode: first token {round(s['ttft_mean_ms'])} ms mean,",
-              f"{round(s['ttft_p95_ms'])} ms 95th percentile; {round(s['tpot_mean_ms'], 1)} ms per",
-              f"token; {s['good']} of {REQUESTS} met both targets")
+        print(" ", p, "prefill +", d, "decode")
+        print("    time to first token: mean", round(s["ttft_mean_ms"]), "ms, 95th percentile",
+              round(s["ttft_p95_ms"]), "ms")
+        print("    time per output token:", round(s["tpot_mean_ms"], 1), "ms; met both targets:",
+              s["good"], "of", REQUESTS, "requests")
         result["mixes"][mix][f"{p}+{d}"] = s
     print("  prefill work arriving:", round(s["prefill_demand"], 2), "GPU-seconds every second")
 

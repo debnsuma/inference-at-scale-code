@@ -62,11 +62,12 @@ def move_cache(src, src_slot, dst, dst_slot):
     S = src.length[src_slot]
     moved = 0
     for layer in range(len(src.K)):
-        for here, there in ((src.K[layer], dst.K[layer]), (src.V[layer], dst.V[layer])):
+        pairs = ((src.K[layer], dst.K[layer]), (src.V[layer], dst.V[layer]))
+        for here, there in pairs:
             piece = here[src_slot, :, :S]  # (H_kv, S, d), on the prefill GPU
             there[dst_slot, :, :S] = piece  # the copy that crosses the link
             moved += piece.numel() * piece.element_size()
-    dst.length[dst_slot] = S  # the decode GPU now holds S tokens for this conversation
+    dst.length[dst_slot] = S  # the decode GPU's slot now holds S tokens
     return moved
 
 
@@ -124,6 +125,10 @@ def serve_split(prefillers, decoders, requests):
     active = [[] for _ in decoders]
     free = [list(range(e.slots))[::-1] for e in decoders]
     handoffs, unfinished = [], len(requests)
+
+    def load(i):  # conversations a decode GPU holds or is about to receive
+        return len(active[i]) + len(landing[i])
+
     while unfinished:
         # Which GPU acts next? The one whose next pass starts earliest.
         p = min(range(len(prefillers)), key=lambda i: p_clock[i])
@@ -134,34 +139,47 @@ def serve_split(prefillers, decoders, requests):
             d_start.append(d_clock[i] if active[i] else max(d_clock[i], soonest))
         d = min(range(len(decoders)), key=lambda i: d_start[i])
 
-        if p_start <= d_start[d]:  # a prefill pass: one whole prompt, with the GPU to itself
+        if p_start <= d_start[d]:
+            # A prefill pass: one whole prompt,
+            # with the GPU to itself.
             r, src = pending.pop(0), prefillers[p]
-            ms, picked = timed_pass(src, [(0, r.prompt.to(src.dev))])
+            work = [(0, r.prompt.to(src.dev))]
+            ms, picked = timed_pass(src, work)
             r.fed = len(r.prompt)
             done = p_start + ms / 1000
-            r.give(picked[0], done)  # the first token comes straight from prefill
-            # Routing: send the cache to the decode GPU with the fewest conversations.
-            to = min(range(len(decoders)), key=lambda i: len(active[i]) + len(landing[i]))
+            # The first token comes from prefill.
+            r.give(picked[0], done)
+            # Routing: the decode GPU that holds
+            # the fewest conversations.
+            to = min(range(len(decoders)), key=load)
+            dst = decoders[to]
             r.slot = free[to].pop()
-            move_ms, moved = timed_move(src, 0, decoders[to], r.slot)
+            # The handoff. The prefill GPU is busy
+            # until the copy has landed.
+            move = timed_move(src, 0, dst, r.slot)
+            move_ms, moved = move
             src.release(0)
-            r.last = r.last.to(decoders[to].dev)
-            landing[to].append((done + move_ms / 1000, r))
-            p_clock[p] = done + move_ms / 1000  # the prefill GPU is busy until the copy ends
+            r.last = r.last.to(dst.dev)
+            landed = done + move_ms / 1000
+            landing[to].append((landed, r))
+            p_clock[p] = landed
             handoffs.append({"rid": r.rid, "tokens": len(r.prompt), "bytes": moved,
                              "ms": move_ms, "prefill_ms": ms, "decoder": to})
-        else:  # a decode pass: one token for every conversation this GPU holds
+        else:
+            # A decode pass: one token for every conversation this GPU holds.
             start = d_start[d]
-            for item in [x for x in landing[d] if x[0] <= start]:  # caches that have landed
-                landing[d].remove(item)
-                active[d].append(item[1])
-            ms, picked = timed_pass(decoders[d], [(r.slot, r.last) for r in active[d]])
+            here, gpu = active[d], decoders[d]
+            for item in list(landing[d]):
+                if item[0] <= start:  # this cache has landed: its conversation joins
+                    landing[d].remove(item)
+                    here.append(item[1])
+            ms, picked = timed_pass(gpu, [(r.slot, r.last) for r in here])
             d_clock[d] = start + ms / 1000
-            for token, r in zip(picked, list(active[d]), strict=True):
+            for token, r in zip(picked, list(here), strict=True):
                 r.give(token, d_clock[d])
-                if len(r.tokens) == r.max_new:
-                    active[d].remove(r)
-                    decoders[d].release(r.slot)
+                if len(r.tokens) == r.max_new:  # finished: the slot is free again
+                    here.remove(r)
+                    gpu.release(r.slot)
                     free[d].append(r.slot)
                     unfinished -= 1
     return handoffs

@@ -1,22 +1,22 @@
 pool: 8192 token rows. 300 requests that will need 56868 rows between them.
 
-reserve: 14.1 seconds for the whole queue, 2374 tokens/s, 18.1 sequences in a pass
+reserve: 13.8 seconds for the whole queue, 2424 tokens/s, 18.9 sequences in a pass
 reserve: 0 preemptions, 0 token rows computed again, 0 MB moved
 reserve: 0 ms spent bringing sequences back, 0.0 % of the run
-reserve: first token after 7.08 s for the median request
-reserve: longest pause inside an answer: 24 ms for the median request, 130 ms at worst
+reserve: first token after 6.76 s for the median request
+reserve: longest pause inside an answer: 24 ms for the median request, 135 ms at worst
 
-recompute: 13.0 seconds for the whole queue, 2581 tokens/s, 38.9 sequences in a pass
+recompute: 12.9 seconds for the whole queue, 2604 tokens/s, 38.9 sequences in a pass
 recompute: 46 preemptions, 3871 token rows computed again, 0 MB moved
-recompute: 247 ms spent bringing sequences back, 1.9 % of the run
-recompute: first token after 5.66 s for the median request
-recompute: longest pause inside an answer: 101 ms for the median request, 2361 ms at worst
+recompute: 242 ms spent bringing sequences back, 1.9 % of the run
+recompute: first token after 5.62 s for the median request
+recompute: longest pause inside an answer: 101 ms for the median request, 2334 ms at worst
 
-swap: 13.4 seconds for the whole queue, 2501 tokens/s, 38.9 sequences in a pass
+swap: 13.3 seconds for the whole queue, 2527 tokens/s, 38.9 sequences in a pass
 swap: 46 preemptions, 0 token rows computed again, 196 MB moved
-swap: 673 ms spent bringing sequences back, 5.0 % of the run
-swap: first token after 5.96 s for the median request
-swap: longest pause inside an answer: 107 ms for the median request, 2570 ms at worst
+swap: 625 ms spent bringing sequences back, 4.7 % of the run
+swap: first token after 5.85 s for the median request
+swap: longest pause inside an answer: 100 ms for the median request, 2519 ms at worst
 
 every answer identical under all three: True
 recomputed sequences that came back to a different token: 0

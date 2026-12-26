@@ -4,35 +4,35 @@
     {
       "tokens": 512,
       "bytes": 58720256,
-      "recompute_ms": 29.927243944257498,
+      "recompute_ms": 30.700682196766138,
       "exact": true,
-      "out_plain_ms": 7.138672284781933,
-      "in_plain_ms": 8.396795950829983,
-      "out_pinned_ms": 3.1192507594823837,
-      "in_pinned_ms": 3.279592841863632,
-      "in_pinned_gb_s": 16.675088231051195
+      "out_plain_ms": 7.4119046330451965,
+      "in_plain_ms": 8.696254342794418,
+      "out_pinned_ms": 3.1410320661962032,
+      "in_pinned_ms": 3.27253807336092,
+      "in_pinned_gb_s": 16.71103552474045
     },
     {
       "tokens": 2048,
       "bytes": 234881024,
-      "recompute_ms": 56.484374683350325,
+      "recompute_ms": 56.62924004718661,
       "exact": true,
-      "out_plain_ms": 17.94711919501424,
-      "in_plain_ms": 24.751288816332817,
-      "out_pinned_ms": 9.567861910909414,
-      "in_pinned_ms": 10.150651913136244,
-      "in_pinned_gb_s": 21.55034000495175
+      "out_plain_ms": 19.000033382326365,
+      "in_plain_ms": 25.821256916970015,
+      "out_pinned_ms": 9.556652046740055,
+      "in_pinned_ms": 10.134229902178049,
+      "in_pinned_gb_s": 21.585261249400535
     },
     {
       "tokens": 8192,
       "bytes": 939524096,
-      "recompute_ms": 230.74722196906805,
+      "recompute_ms": 231.60052113234997,
       "exact": true,
-      "out_plain_ms": 62.43745516985655,
-      "in_plain_ms": 87.925816886127,
-      "out_pinned_ms": 36.344912368804216,
-      "in_pinned_ms": 37.88672108203173,
-      "in_pinned_gb_s": 23.095163028372497
+      "out_plain_ms": 64.99884277582169,
+      "in_plain_ms": 91.62805322557688,
+      "out_pinned_ms": 36.379775032401085,
+      "in_pinned_ms": 38.0849689245224,
+      "in_pinned_gb_s": 22.974943257380453
     }
   ]
 }

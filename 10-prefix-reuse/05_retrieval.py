@@ -72,10 +72,13 @@ with torch.no_grad():
     gap = []  # per layer: how far D's values behind X are from D's values behind Y
     spliced = []
     for bx, by in zip(behind_x.layers, behind_y.layers, strict=True):
-        vx, vy = bx.values[:, :, cut:].float(), by.values[:, :, cut:].float()  # (1, H_kv, DOC, d)
+        vx = bx.values[:, :, cut:].float()  # (1, H_kv, DOC, d): D's values behind X
+        vy = by.values[:, :, cut:].float()  # and behind Y
         gap.append(((vx - vy).norm() / vy.norm()).item())
-        spliced.append((torch.cat([by.keys[:, :, :cut], bx.keys[:, :, cut:]], dim=2),
-                        torch.cat([by.values[:, :, :cut], bx.values[:, :, cut:]], dim=2)))
+        # Y's rows for everything before D, then D's rows as computed behind X.
+        keys = torch.cat([by.keys[:, :, :cut], bx.keys[:, :, cut:]], dim=2)
+        values = torch.cat([by.values[:, :, :cut], bx.values[:, :, cut:]], dim=2)
+        spliced.append((keys, values))
     q = torch.tensor([question], device="cuda")
     honest = model(q, cache=behind_y, use_cache=True).logits[0]  # (QUESTION, V)
     wrong = model(q, cache=DynamicCache(spliced), use_cache=True).logits[0]

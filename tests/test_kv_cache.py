@@ -58,5 +58,5 @@ def test_formula_matches_measured_bytes(model, batch, seq):
 
 
 def test_formula_known_value():
-    # Llama 3 70B, 4096 tokens, 16-bit values: 2 x 80 x 8 x 128 x 4096 x 2 bytes
+    # Llama 3 70B, 4096 tokens, 16-bit values: 2 * 80 * 8 * 128 * 4096 * 2 bytes
     assert formula_bytes(80, 8, 128, 4096, 2) == 1_342_177_280

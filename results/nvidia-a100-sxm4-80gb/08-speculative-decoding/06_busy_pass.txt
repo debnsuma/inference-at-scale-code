@@ -1,0 +1,6 @@
+16 conversations, 1 new tokens each: 18.7 ms on the GPU
+  matrix multiplications 6.9 ms | attention 1.4 ms | copying 6.2 ms | other 4.3 ms
+16 conversations, 2 new tokens each: 27.8 ms on the GPU
+  matrix multiplications 6.7 ms | attention 5.7 ms | copying 10.3 ms | other 5.1 ms
+16 conversations, 16 new tokens each: 35.8 ms on the GPU
+  matrix multiplications 12.0 ms | attention 5.9 ms | copying 11.0 ms | other 6.9 ms

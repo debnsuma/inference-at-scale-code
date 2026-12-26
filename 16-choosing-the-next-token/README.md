@@ -38,17 +38,17 @@ top-p with p = 0.9 keeps 1191 tokens holding 0.9
 temperature 1.5
   tokens to choose from, on average: 151936 | repeated three-token runs: 0 % | mean log-probability: -9.3
 
-batch of 32 | V = 151936 | forward pass: 32.88 ms
-  all of them: 7.024 ms, 21.4 % of the forward pass
-  top-p 0.9 on the CPU: 94.7 ms, 288 % of the forward pass
+batch of 32 | V = 151936 | forward pass: 32.17 ms
+  all of them: 6.672 ms, 20.7 % of the forward pass
+  top-p 0.9 on the CPU: 94.9 ms, 295 % of the forward pass
 
-context 2048 | 1 beams | step 27.5 ms | reorder 0.0 ms | cache 227 MB | 130 blocks, or 130 if shared
-context 2048 | 8 beams | step 45.1 ms | reorder 14.69 ms | cache 1813 MB | 1040 blocks, or 137 if shared
+context 2048 | 1 beams | step 27.3 ms | reorder 0.0 ms | cache 227 MB | 130 blocks, or 130 if shared
+context 2048 | 8 beams | step 44.8 ms | reorder 14.71 ms | cache 1813 MB | 1040 blocks, or 137 if shared
 
   parse as the object asked for: 14 of 16 | match the grammar exactly: 5 of 16
   parse as the object asked for: 16 of 16 | match the grammar exactly: 16 of 16
-  mask worked out on the spot: 24.3 ms per step
-  mask looked up in the table: 0.038 ms per step
+  mask worked out on the spot: 22.1 ms per step
+  mask looked up in the table: 0.062 ms per step
 ```
 
 The full explanation is in the book, chapter 16.

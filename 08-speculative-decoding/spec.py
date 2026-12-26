@@ -62,8 +62,10 @@ def speculative_greedy(target, draft, ids, new_tokens, k):
         S = tokens.shape[1]
         t0 = now()
 
-        # Draft: k cheap passes, each feeding its own guess back in.
-        guess = tokens[:, d_len:]  # what the draft has not read yet
+        # Draft: k cheap passes, each fed
+        # its own guess. It starts from
+        # what it has not read yet.
+        guess = tokens[:, d_len:]
         proposal = []
         for _ in range(k):
             out = draft(guess, cache=d_cache, use_cache=True)
@@ -72,21 +74,26 @@ def speculative_greedy(target, draft, ids, new_tokens, k):
         proposal = torch.cat(proposal, dim=1)  # (1, k)
         t1 = now()
 
-        # Target: one pass over the newest token and all k guesses.
+        # Target: one pass over the
+        # newest token and all k guesses.
         inputs = torch.cat([tokens[:, -1:], proposal], dim=1)
         out = target(inputs, cache=t_cache, use_cache=True)
-        choice = out.logits[0].argmax(-1)  # the target's own tokens
-        # Keep guesses up to the first one the target disagrees with.
+        choice = out.logits[0].argmax(-1)
+        # Keep guesses up to the first
+        # one the target disagrees with.
         agree = (choice[:k] == proposal[0]).long()
         n = int(agree.cumprod(0).sum())
         t2 = now()
 
-        # Commit the n kept guesses and one token from the target:
-        # its correction, or the token after the last guess.
+        # Commit the n kept guesses and
+        # one token from the target:
+        # its correction, or the token
+        # after the last guess.
         own = choice[n:n + 1].unsqueeze(0)
         tokens = torch.cat([tokens, proposal[:, :n], own], dim=1)
 
-        # Roll back: drop the cache rows of the discarded guesses.
+        # Roll back: drop the cache rows
+        # of the discarded guesses.
         rollback(t_cache, S + n)
         d_len = min(S + k - 1, S + n)
         rollback(d_cache, d_len)
@@ -198,3 +205,14 @@ def lookup_greedy(target, ids, new_tokens, k, ngram=3):
         rounds.append({"proposed": m, "accepted": n, "ms": now() - t0})
 
     return tokens[0, prompt_len:goal].tolist(), rounds
+
+
+def kind_of_work(op):
+    """Sort a PyTorch operation, by its name, into one of four kinds of work in a pass."""
+    if "attention" in op:
+        return "attention"
+    if op in ("aten::mm", "aten::addmm", "aten::bmm"):
+        return "matrix multiplications"
+    if op in ("aten::copy_", "aten::cat"):
+        return "copying"
+    return "everything else"

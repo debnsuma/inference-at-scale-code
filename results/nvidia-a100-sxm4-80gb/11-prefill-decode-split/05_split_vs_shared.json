@@ -10,42 +10,42 @@
   "same_answers": 48,
   "ways": {
     "shared, whole prompts": {
-      "ttft_mean_ms": 77.90629364252997,
-      "ttft_p95_ms": 157.73305079432288,
-      "tpot_mean_ms": 33.73791651094596,
-      "second_token_ms": 33.732973815252386,
-      "worst_gap_ms": 144.99413687735796,
-      "tokens_per_s": 283.0714420373387,
-      "good": 16,
-      "goodput_per_s": 1.9438382285825833,
-      "seconds": 8.231137635186315
+      "ttft_mean_ms": 75.25394006451567,
+      "ttft_p95_ms": 157.43562547953883,
+      "tpot_mean_ms": 31.672855939576284,
+      "second_token_ms": 31.575934515179444,
+      "worst_gap_ms": 140.61408024281263,
+      "tokens_per_s": 286.28591106249814,
+      "good": 17,
+      "goodput_per_s": 2.0887813253486986,
+      "seconds": 8.138716960791498
     },
     "shared, chunked": {
-      "ttft_mean_ms": 127.43950889691996,
-      "ttft_p95_ms": 315.3995249677828,
-      "tpot_mean_ms": 32.18410609253473,
-      "second_token_ms": 31.66011837311089,
-      "worst_gap_ms": 43.930415995419025,
-      "tokens_per_s": 279.81621543666955,
-      "good": 41,
-      "goodput_per_s": 4.9238046493147865,
-      "seconds": 8.326894123572856
+      "ttft_mean_ms": 117.9460805950777,
+      "ttft_p95_ms": 284.8370966175393,
+      "tpot_mean_ms": 30.190772402637748,
+      "second_token_ms": 30.02177650341764,
+      "worst_gap_ms": 38.822744973003864,
+      "tokens_per_s": 284.7187431997271,
+      "good": 42,
+      "goodput_per_s": 5.132269190724695,
+      "seconds": 8.183514628559351
     },
     "split": {
-      "ttft_mean_ms": 70.00693044427372,
-      "ttft_p95_ms": 198.4432543048107,
-      "tpot_mean_ms": 32.12332991131745,
-      "second_token_ms": 47.23900267576329,
-      "worst_gap_ms": 63.23637866033005,
-      "tokens_per_s": 279.53823265244756,
+      "ttft_mean_ms": 68.31824768740277,
+      "ttft_p95_ms": 196.00047668231957,
+      "tpot_mean_ms": 30.20835458062862,
+      "second_token_ms": 47.63659561529593,
+      "worst_gap_ms": 61.12097582935449,
+      "tokens_per_s": 284.56261225950584,
       "good": 48,
-      "goodput_per_s": 5.758727539621237,
-      "seconds": 8.335174683947116,
-      "handoff_mean_ms": 1.939276543756326,
-      "handoff_max_ms": 3.1017540022730827,
+      "goodput_per_s": 5.862234072298833,
+      "seconds": 8.188004676718265,
+      "handoff_mean_ms": 1.8832276303631563,
+      "handoff_max_ms": 3.6785840056836605,
       "handoff_max_bytes": 438796288,
       "handoff_bytes": 5673730048,
-      "prefill_busy": 0.30685223229161274
+      "prefill_busy": 0.3043688248833356
     }
   }
 }

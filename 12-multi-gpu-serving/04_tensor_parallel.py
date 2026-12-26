@@ -97,6 +97,14 @@ for B in [1, 16, 256, 1024]:
     if rank == 0:
         print("batch", B, ":", round(ms, 1), "ms per step,", round(B * 1000 / ms), "tokens/s")
 
+# The same step at batch 1 with the all-reduces switched off. With more than one GPU the
+# tokens it picks are wrong. Only its time is of interest: what the rest of a step costs.
+real_all_reduce, dist.all_reduce = dist.all_reduce, lambda part: None
+alone_ms, _ = decode(1)
+dist.all_reduce = real_all_reduce
+if rank == 0:
+    print("batch 1 with the all-reduces switched off:", round(alone_ms, 1), "ms per step")
+
 for _ in range(2):  # the first pass at a new size is slow, so time the second
     start = clock()
     forward_split(ids[:, :LONG], [None] * L, torch.arange(LONG, device=device))
@@ -117,6 +125,7 @@ if rank == 0:
           round(cache_bytes / 1024), "KB per token")
     result = {"model": MODEL, "gpus": n, "rows": rows, "prefill_ms": prefill_ms,
               "prefill_tokens": LONG, "floor_ms": floor_ms, "all_reduces": 2 * L, "gap": gap,
+              "no_reduce_ms": alone_ms,
               "same": same, "layer_weights_bytes": weights, "cache_bytes_per_token": cache_bytes}
     Path(__file__).with_suffix(".json").write_text(json.dumps(result, indent=2))
 dist.destroy_process_group()

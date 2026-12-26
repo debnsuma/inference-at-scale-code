@@ -1,19 +1,19 @@
 chat: 40 requests, 35000 prompt tokens
-  1000 rows | arrival order | found 0% | first token 65.8 ms | longest wait 9
+  1000 rows | arrival order | found 0% | first token 65.4 ms | longest wait 9
   1000 rows | longest prefix | found 87% | first token 32.2 ms | longest wait 36
-  2000 rows | arrival order | found 65% | first token 40.0 ms | longest wait 9
+  2000 rows | arrival order | found 65% | first token 40.1 ms | longest wait 9
   2000 rows | longest prefix | found 91% | first token 30.1 ms | longest wait 36
-  4000 rows | arrival order | found 69% | first token 39.3 ms | longest wait 9
-  4000 rows | longest prefix | found 91% | first token 30.2 ms | longest wait 36
-  8000 rows | arrival order | found 91% | first token 31.7 ms | longest wait 9
-  8000 rows | longest prefix | found 91% | first token 30.4 ms | longest wait 36
-  1000 rows | longest prefix, patient | found 57% | first token 43.1 ms | longest wait 18
+  4000 rows | arrival order | found 69% | first token 39.1 ms | longest wait 9
+  4000 rows | longest prefix | found 91% | first token 30.3 ms | longest wait 36
+  8000 rows | arrival order | found 91% | first token 31.1 ms | longest wait 9
+  8000 rows | longest prefix | found 91% | first token 31.7 ms | longest wait 36
+  1000 rows | longest prefix, patient | found 57% | first token 43.5 ms | longest wait 18
 few_shot: 40 requests, 50400 prompt tokens
-  1000 rows | arrival order | found 0% | first token 96.9 ms | longest wait 39
-  1000 rows | longest prefix | found 0% | first token 96.9 ms | longest wait 39
-  2000 rows | arrival order | found 19% | first token 84.5 ms | longest wait 39
-  2000 rows | longest prefix | found 86% | first token 38.2 ms | longest wait 39
-  4000 rows | arrival order | found 60% | first token 57.1 ms | longest wait 39
-  4000 rows | longest prefix | found 86% | first token 38.5 ms | longest wait 39
-  8000 rows | arrival order | found 86% | first token 38.1 ms | longest wait 39
-  8000 rows | longest prefix | found 86% | first token 38.4 ms | longest wait 39
+  1000 rows | arrival order | found 0% | first token 97.0 ms | longest wait 39
+  1000 rows | longest prefix | found 0% | first token 97.1 ms | longest wait 39
+  2000 rows | arrival order | found 19% | first token 84.0 ms | longest wait 39
+  2000 rows | longest prefix | found 86% | first token 38.6 ms | longest wait 39
+  4000 rows | arrival order | found 60% | first token 56.7 ms | longest wait 39
+  4000 rows | longest prefix | found 86% | first token 38.4 ms | longest wait 39
+  8000 rows | arrival order | found 86% | first token 38.3 ms | longest wait 39
+  8000 rows | longest prefix | found 86% | first token 38.2 ms | longest wait 39

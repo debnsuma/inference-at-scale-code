@@ -1,15 +1,27 @@
 Part one: the likeliest continuation found, by number of beams
-1 beams | log-probability -27.47 | that it's always a little bit of a mystery. The sea is a place of endless possibilities, and it's always
-2 beams | log-probability -20.77 | that you can always find something to do. The sea is a great teacher. It teaches us to be patient and to
-4 beams | log-probability -16.31 | that you can always find a place to sit and relax. The best thing about living by the sea is that you
-8 beams | log-probability -13.47 | that you get to see the ocean every day. The best thing about living by the sea is that you get to
+1 beams
+  that it's always a little bit of a mystery. The sea is a place of endless possibilities,
+  and it's always
+  log-probability of this text: -27.47
+2 beams
+  that you can always find something to do. The sea is a great teacher. It teaches us to
+  be patient and to
+  log-probability of this text: -20.77
+4 beams
+  that you can always find a place to sit and relax. The best thing about living by the
+  sea is that you
+  log-probability of this text: -16.31
+8 beams
+  that you get to see the ocean every day. The best thing about living by the sea is that
+  you get to
+  log-probability of this text: -13.47
 
 Part two: what each step costs
-context 256 | 1 beams | step 28.0 ms | reorder 0.0 ms | cache 31 MB | 18 blocks, or 18 if shared
-context 256 | 2 beams | step 29.1 ms | reorder 0.65 ms | cache 61 MB | 36 blocks, or 19 if shared
-context 256 | 4 beams | step 29.1 ms | reorder 0.66 ms | cache 122 MB | 72 blocks, or 21 if shared
-context 256 | 8 beams | step 29.0 ms | reorder 0.67 ms | cache 245 MB | 144 blocks, or 25 if shared
-context 2048 | 1 beams | step 27.9 ms | reorder 0.0 ms | cache 227 MB | 130 blocks, or 130 if shared
-context 2048 | 2 beams | step 29.2 ms | reorder 0.78 ms | cache 453 MB | 260 blocks, or 131 if shared
-context 2048 | 4 beams | step 29.2 ms | reorder 1.28 ms | cache 906 MB | 520 blocks, or 133 if shared
-context 2048 | 8 beams | step 29.1 ms | reorder 2.26 ms | cache 1813 MB | 1040 blocks, or 138 if shared
+context 256 | 1 beams | step 25.9 ms | reorder 0.0 ms | cache 31 MB | 18 blocks, or 18 if shared
+context 256 | 2 beams | step 27.0 ms | reorder 0.6 ms | cache 61 MB | 36 blocks, or 19 if shared
+context 256 | 4 beams | step 26.9 ms | reorder 0.61 ms | cache 122 MB | 72 blocks, or 21 if shared
+context 256 | 8 beams | step 27.1 ms | reorder 0.62 ms | cache 245 MB | 144 blocks, or 25 if shared
+context 2048 | 1 beams | step 26.2 ms | reorder 0.0 ms | cache 227 MB | 130 blocks, or 130 if shared
+context 2048 | 2 beams | step 27.3 ms | reorder 0.78 ms | cache 453 MB | 260 blocks, or 131 if shared
+context 2048 | 4 beams | step 27.1 ms | reorder 1.27 ms | cache 906 MB | 520 blocks, or 133 if shared
+context 2048 | 8 beams | step 27.2 ms | reorder 2.25 ms | cache 1813 MB | 1040 blocks, or 138 if shared

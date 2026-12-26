@@ -1,22 +1,22 @@
 model: Qwen/Qwen3-1.7B
 workload: 40 requests over 11.5 s, 2009 tokens to write
 
-one at a time: done in 58.8 s, 34 tokens/s
-  time to first token: mean 23.0 s, 99th percentile 46.21 s
-  time per output token: mean 29.2 ms, 99th percentile 30.7 ms
-  slot-steps that wrote a wanted token: 100%
+one at a time: done in 54.2 s, 37 tokens/s
+  time to first token: mean 20.8 s, 99th percentile 41.78 s
+  time per output token: mean 26.9 ms, 99th percentile 30.3 ms
+  slots writing a wanted token, averaged over decode passes: 100%
 
-static: done in 20.3 s, 99 tokens/s
-  time to first token: mean 4.44 s, 99th percentile 7.86 s
-  time per output token: mean 32.9 ms, 99th percentile 33.8 ms
-  slot-steps that wrote a wanted token: 44%
+static: done in 18.9 s, 107 tokens/s
+  time to first token: mean 3.8 s, 99th percentile 6.81 s
+  time per output token: mean 30.3 ms, 99th percentile 31.8 ms
+  slots writing a wanted token, averaged over decode passes: 44%
 
-dynamic: done in 22.1 s, 91 tokens/s
-  time to first token: mean 4.71 s, 99th percentile 9.57 s
-  time per output token: mean 32.9 ms, 99th percentile 33.9 ms
-  slot-steps that wrote a wanted token: 38%
+dynamic: done in 20.3 s, 99 tokens/s
+  time to first token: mean 3.9 s, 99th percentile 7.83 s
+  time per output token: mean 30.0 ms, 99th percentile 31.4 ms
+  slots writing a wanted token, averaged over decode passes: 38%
 
-continuous: done in 13.2 s, 153 tokens/s
-  time to first token: mean 0.08 s, 99th percentile 0.42 s
-  time per output token: mean 36.8 ms, 99th percentile 68.2 ms
-  slot-steps that wrote a wanted token: 69%
+continuous: done in 13.0 s, 155 tokens/s
+  time to first token: mean 0.05 s, 99th percentile 0.18 s
+  time per output token: mean 33.6 ms, 99th percentile 62.6 ms
+  slots writing a wanted token, averaged over decode passes: 64%

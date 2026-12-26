@@ -1,6 +1,6 @@
 The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of light, such as blue, more efficiently than longer wavelengths. This scattering, known as Rayleigh scattering, makes the sky appear blue to our eyes.
 
 prompt tokens: 22
-time to first token: 23.7 ms
-time per output token: 24.6 ms, or 41 tokens per second
-whole answer: 1129 ms for 45 tokens
+time to first token: 25.1 ms
+time per output token: 25.1 ms, or 40 tokens per second
+whole answer: 1156 ms for 45 tokens

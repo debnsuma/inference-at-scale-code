@@ -40,7 +40,8 @@ class Student(nn.Module):
             w = layer.weight
             if bits:
                 rounded = roundtrip(w, bits)  # (out, in), a step per row
-                w = w + (rounded - w).detach()  # forward: the rounded weight. backward: as if w
+                # Forward: the rounded weight. Backward: as if it were w.
+                w = w + (rounded - w).detach()
             x = F.linear(x, w, layer.bias)
             if i < len(self.layers) - 1:
                 x = torch.relu(x)

@@ -1,4 +1,4 @@
-grammar: 39 states * 151936 tokens, compiled in 3.4 s
+grammar: 39 states * 151936 tokens, compiled in 3.1 s
 
 free sampling, T = 1
   first sample: '{"name": "Elara Voss", "age": 27}'
@@ -20,9 +20,9 @@ asked for a poem, held to the grammar
   first sample: '{"name": "The Sea", "age": 400}'
   parse as the object asked for: 1 of 1 | match the grammar exactly: 1 of 1
 
-one decode step, 1 sequence: 27.3 ms
-  mask worked out on the spot: 43.9 ms per step
-  mask looked up in the table: 0.094 ms per step
-one decode step, 16 sequences: 28.3 ms
-  mask looked up in the table: 0.098 ms per step
+one decode step, 1 sequence: 25.5 ms
+  mask worked out on the spot: 41.7 ms per step
+  mask looked up in the table: 0.089 ms per step
+one decode step, 16 sequences: 26.3 ms
+  mask looked up in the table: 0.095 ms per step
 steps where the grammar left at most 3 tokens to choose from: 7 of 16

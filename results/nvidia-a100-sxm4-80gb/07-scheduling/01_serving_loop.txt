@@ -1,12 +1,12 @@
-pass 1 at 0 ms, took 31.0 ms: A reads 48 | B reads 24 | empty
-pass 2 at 31 ms, took 29.1 ms: A writes | B writes | empty
-pass 3 at 60 ms, took 29.0 ms: A writes | B writes | empty
-pass 4 at 89 ms, took 32.9 ms: A writes | B writes | C reads 64
-pass 5 at 122 ms, took 29.1 ms: A writes | B writes | C writes
-pass 6 at 151 ms, took 32.8 ms: A writes | D reads 32 | C writes
-pass 7 at 184 ms, took 29.1 ms: A writes | D writes | C writes
-pass 8 at 213 ms, took 29.1 ms: A writes | D writes | C writes
-pass 9 at 242 ms, took 29.4 ms: A writes | D writes | C writes
-pass 10 at 272 ms, took 29.2 ms: empty | D writes | C writes
-pass 11 at 301 ms, took 28.4 ms: empty | D writes | empty
+pass 1 at 0 ms, took 30.0 ms: A reads 48 | B reads 24 | empty
+pass 2 at 30 ms, took 28.3 ms: A writes | B writes | empty
+pass 3 at 58 ms, took 30.2 ms: A writes | B writes | empty
+pass 4 at 89 ms, took 31.6 ms: A writes | B writes | C reads 64
+pass 5 at 120 ms, took 28.3 ms: A writes | B writes | C writes
+pass 6 at 148 ms, took 31.8 ms: A writes | D reads 32 | C writes
+pass 7 at 180 ms, took 28.1 ms: A writes | D writes | C writes
+pass 8 at 208 ms, took 28.1 ms: A writes | D writes | C writes
+pass 9 at 236 ms, took 28.2 ms: A writes | D writes | C writes
+pass 10 at 265 ms, took 28.0 ms: empty | D writes | C writes
+pass 11 at 293 ms, took 27.3 ms: empty | D writes | empty
 answers identical to generating alone: 3 of 4

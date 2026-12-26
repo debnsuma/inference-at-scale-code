@@ -48,25 +48,33 @@ def run(budget):
     half = budget // 2  # the newest rows that the third rule never drops
     logits = []
     for t in range(budget, N - 1):
-        # Make room: each layer drops one row per rule.
+        # Make room: each layer drops a row.
         for i, layer in enumerate(cache.layers):
             priority = torch.stack([
-                priorities(rule, pos[i][b], score[i][b], half)
+                priorities(rule, pos[i][b],
+                           score[i][b], half)
                 for b, rule in enumerate(RULES)])
-            keep = all_but_lowest(priority)  # (B, budget - 1)
+            # (B, budget - 1) rows that stay
+            keep = all_but_lowest(priority)
             keep_rows(layer, keep)
             pos[i] = pos[i].gather(1, keep)
             score[i] = score[i].gather(1, keep)
         # Decode token t at its true position.
-        where = torch.full((B, 1), t, device=device)
-        out = model(batch[:, t:t + 1], cache=cache,
-                    position_ids=where, use_cache=True,
+        where = torch.full((B, 1), t,
+                           device=device)
+        out = model(batch[:, t:t + 1],
+                    cache=cache,
+                    position_ids=where,
+                    use_cache=True,
                     output_attentions=True)
-        # Add the attention each row just received.
+        # Add the attention each row received.
         for i, a in enumerate(out.attentions):
-            paid = a.float().sum(dim=(1, 2))  # (B, budget)
-            score[i] = F.pad(score[i], (0, 1)) + paid
-            pos[i] = torch.cat([pos[i], where], dim=1)
+            # a: (B, H, 1, budget)
+            paid = a.float().sum(dim=(1, 2))
+            score[i] = F.pad(score[i], (0, 1))
+            score[i] = score[i] + paid
+            pos[i] = torch.cat([pos[i], where],
+                               dim=1)
         if t >= N - SCORED - 1:
             logits.append(out.logits[:, -1].float())
     return torch.stack(logits, dim=1), cache, pos  # (B, SCORED, V)
@@ -98,7 +106,9 @@ middle = len(kept[BUDGETS[0]]) // 2
 old = kept[BUDGETS[0]][middle][:BUDGETS[0] // 2]
 print()
 print("old tokens still held by layer", middle, "with", BUDGETS[0], "rows:")
-print(" ", " | ".join(repr(tok.decode(ids[0, p])) for p in old))
+words = [repr(tok.decode(ids[0, p])) for p in old]
+for k in range(0, len(words), 8):  # eight to a line
+    print(" ", " | ".join(words[k:k + 8]))
 
 result = {"model": MODEL, "tokens": N, "scored": SCORED, "full_perplexity": full_perplexity,
           "rules": RULES, "rows": rows, "kept": kept, "middle_layer": middle,

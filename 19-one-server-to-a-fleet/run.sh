@@ -7,6 +7,7 @@ source lib.sh
 
 run 01_one_replica uv run python 19-one-server-to-a-fleet/01_one_replica.py
 run 02_routing uv run python 19-one-server-to-a-fleet/02_routing.py
+run 02b_routing_settings uv run python 19-one-server-to-a-fleet/02b_routing_settings.py
 run 03_admission uv run python 19-one-server-to-a-fleet/03_admission.py
 run 04_scale_out uv run python 19-one-server-to-a-fleet/04_scale_out.py
 run 05_autoscale uv run python 19-one-server-to-a-fleet/05_autoscale.py

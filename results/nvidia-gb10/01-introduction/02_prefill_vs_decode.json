@@ -3,23 +3,23 @@
   "rows": [
     {
       "prompt_tokens": 128,
-      "prefill_ms": 29.792918995022774,
-      "decode_ms": 25.05888375081122
+      "prefill_ms": 29.375555008649826,
+      "decode_ms": 26.413616500794888
     },
     {
       "prompt_tokens": 512,
-      "prefill_ms": 47.440602004528046,
-      "decode_ms": 24.970614566467702
+      "prefill_ms": 47.07795599102974,
+      "decode_ms": 25.47213343717158
     },
     {
       "prompt_tokens": 2048,
-      "prefill_ms": 170.1169579923153,
-      "decode_ms": 26.834119940176606
+      "prefill_ms": 170.088416993618,
+      "decode_ms": 28.387933691963553
     },
     {
       "prompt_tokens": 8192,
-      "prefill_ms": 825.2586030066013,
-      "decode_ms": 36.17034093942493
+      "prefill_ms": 819.4911489784718,
+      "decode_ms": 36.971090495586395
     }
   ]
 }

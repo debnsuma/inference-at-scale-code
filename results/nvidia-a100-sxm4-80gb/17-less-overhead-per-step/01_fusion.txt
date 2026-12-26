@@ -1,5 +1,5 @@
-norm_eager | 8 kernels | 99 microseconds
-norm_compiled | 1 kernels | 27 microseconds
-attention_by_hand | 6 kernels | 193 microseconds
-attention_fused | 4 kernels | 83 microseconds
+norm_eager | 8 kernels | 97 microseconds
+norm_compiled | 1 kernels | 24 microseconds
+attention_by_hand | 6 kernels | 185 microseconds
+attention_fused | 4 kernels | 82 microseconds
 same results: True

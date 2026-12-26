@@ -19,6 +19,7 @@ from numbers measured on a real replica, and say so in their output.
 | `simulate.py` | A fleet as bookkeeping: who waits for whom, with cold starts and retries | |
 | `01_one_replica.py` | A cold start stage by stage, and a request with and without its prefix | 1 GPU |
 | `02_routing.py` | Round robin, least loaded and prefix aware on the same traffic | 2+ GPUs |
+| `02b_routing_settings.py` | The same comparison at five loads and with other slots and spill allowances | 2+ GPUs |
 | `03_admission.py` | A noisy tenant, met with an open door, a queue limit, a token allowance | 2+ GPUs |
 | `04_scale_out.py` | 2, 4 and 8 replicas: does goodput grow with the fleet? | 2+ GPUs |
 | `05_autoscale.py` | Simulated: a surge, and how long a cold start leaves users waiting | 1 GPU |
@@ -26,12 +27,14 @@ from numbers measured on a real replica, and say so in their output.
 
 Start with `Replica.serve` in `replica.py`, then the three policies at the top of `fleet.py`.
 On a machine with one GPU, scripts 02 to 04 print one sentence and stop.
+The two routing scripts take the longest: between them they replay two dozen stretches of
+traffic of half a minute to a minute each.
 
 ## Run
 
 ```bash
 uv run python 19-one-server-to-a-fleet/01_one_replica.py
-bash 19-one-server-to-a-fleet/run.sh      # all six, keeping the output in results/
+bash 19-one-server-to-a-fleet/run.sh      # all seven, keeping the output in results/
 ```
 
 ## What you should see
@@ -41,24 +44,32 @@ On a server with eight A100 GPUs:
 ```
 a request: 8000 prefix tokens, 24 new tokens, 12 generated
 prefix not on this replica (miss)
-  first token after 257 ms, done after 561 ms
+  first token after 257 ms, done after 548 ms
 prefix kept from an earlier request (hit)
-  first token after 32 ms, done after 337 ms
+  first token after 30 ms, done after 321 ms
 
-362 requests in 20 s, which is 18.5 a second
+1132 requests in 60 s, which is 19.5 a second
 round robin
-  prefix hits: 32 % of requests
-  first token: median 1671 ms, p99 3760 ms
+  prefix hits: 34 % of requests
+  first token: median 3788 ms, p99 10103 ms
 prefix aware
-  prefix hits: 66 % of requests
-  first token: median 558 ms, p99 1361 ms
+  prefix hits: 75 % of requests
+  first token: median 473 ms, p99 1495 ms
+  goodput: 16.8 requests a second within 1.0 s, which is 89 % of them
+
+80 % load, 19.3 requests a second
+  round robin: hits 33 %, median 1893 ms, p99 4866 ms, within 1 s 21 %, within 0.5 s 10 %
+  prefix aware: hits 77 %, median 336 ms, p99 1272 ms, within 1 s 96 %, within 0.5 s 67 %
+3 slots, spill 2 at 30 % load
+  round robin: hits 12 %, median 258 ms, p99 375 ms, within 1 s 100 %, within 0.5 s 100 %
+  prefix aware: hits 73 %, median 256 ms, p99 1184 ms, within 1 s 98 %, within 0.5 s 79 %
 
 token allowance
-  ordinary tenants: p99 first token 814 ms, 99 % answered within 1.0 s, 0 refused
-  noisy tenant: 83 % of its requests refused
+  ordinary tenants: p99 first token 842 ms, 100 % answered within 1.0 s, 0 refused
+  noisy tenant: 84 % of its requests refused
 
-8 replicas, offered 14.1 requests a second
-  goodput: 13.3 a second, p99 first token 822 ms, prefix hits 73 %
+8 replicas, offered 14.3 requests a second
+  goodput: 13.4 a second, p99 first token 790 ms, prefix hits 74 %
 ```
 
 The full explanation is in the book, chapter 19.

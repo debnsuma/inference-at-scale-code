@@ -1,12 +1,12 @@
 prefill: 2048 tokens per prompt
-  1 in one pass: 166 ms, 12327 tokens/s
-  2 in one pass: 379 ms, 10819 tokens/s
-  4 in one pass: 761 ms, 10763 tokens/s
-  8 in one pass: 1528 ms, 10722 tokens/s
+  1 in one pass: 168 ms, 12211 tokens/s
+  2 in one pass: 373 ms, 10985 tokens/s
+  4 in one pass: 745 ms, 10992 tokens/s
+  8 in one pass: 1499 ms, 10933 tokens/s
 decode: one new token each, 512 tokens of context
-  1 in one pass: 25.9 ms, 39 tokens/s, 0.05 GB of cache held
-  4 in one pass: 24.3 ms, 165 tokens/s, 0.22 GB of cache held
-  16 in one pass: 33.6 ms, 476 tokens/s, 0.88 GB of cache held
-  64 in one pass: 76.0 ms, 842 tokens/s, 3.5 GB of cache held
+  1 in one pass: 25.6 ms, 39 tokens/s, 0.05 GB of cache held
+  4 in one pass: 23.9 ms, 167 tokens/s, 0.22 GB of cache held
+  16 in one pass: 35.1 ms, 456 tokens/s, 0.88 GB of cache held
+  64 in one pass: 72.4 ms, 884 tokens/s, 3.5 GB of cache held
 prefill at a batch of 8 does 0.9 times the tokens per second of a batch of 1
-decode at a batch of 64 does 21.8 times the tokens per second of a batch of 1
+decode at a batch of 64 does 22.6 times the tokens per second of a batch of 1

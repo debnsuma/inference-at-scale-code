@@ -1,10 +1,10 @@
 {
   "model": "Qwen/Qwen3-1.7B",
   "context": 256,
-  "step_ms": 24.43001399660716,
-  "queued_ms": 8.400799008086324,
-  "twin_step_ms": 8.367023001483176,
-  "twin_queued_ms": 8.360286999959499,
+  "step_ms": 25.0319599872455,
+  "queued_ms": 8.124988511553966,
+  "twin_step_ms": 8.099980492261238,
+  "twin_queued_ms": 8.093844502582215,
   "kernels": 1617,
   "parameters": 1720574976,
   "twin_parameters": 1446336

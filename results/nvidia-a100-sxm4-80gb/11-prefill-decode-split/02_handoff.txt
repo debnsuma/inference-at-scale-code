@@ -1,6 +1,6 @@
 prompt of 2048 tokens; the keys of one layer are (1, 8, 2048, 128)
-prefill on GPU 0: 56.7 ms
-cache copied to GPU 1: 224 MB in 4.4 ms
-decode on GPU 1: 29.6 ms per token
+prefill on GPU 0: 57.1 ms
+cache copied to GPU 1: 224 MB in 3.8 ms
+decode on GPU 1: 27.3 ms per token
 tokens the same as doing everything on GPU 0: 32 of 32
 the answer begins: ' that users actually touch. Inference is the part of machine'

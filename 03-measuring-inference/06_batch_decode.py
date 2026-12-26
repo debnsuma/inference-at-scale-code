@@ -30,7 +30,7 @@ def time_decode(batch):
     # here, which changes nothing about the time: the work depends on shapes.
     ids = prompt.repeat(batch, 1)  # (B, S)
     out = model(ids, use_cache=True)  # prefill fills B caches
-    nxt = out.logits[:, -1:].argmax(-1)  # (B, 1): one new token for each sequence
+    nxt = out.logits[:, -1:].argmax(-1)  # (B, 1): a token for each
     for _ in range(3):  # warm up at this shape
         out = model(nxt, cache=out.cache, use_cache=True)
     times = []
@@ -41,10 +41,10 @@ def time_decode(batch):
         torch.cuda.synchronize()
         times.append((time.perf_counter() - start) * 1000)
     step_ms = statistics.median(times)
+    tokens_per_s = batch * 1000 / step_ms  # all sequences together
     cache_bytes = sum(t.numel() * t.element_size()
                       for layer in out.cache.layers for t in (layer.keys, layer.values))
-    return {"batch": batch, "step_ms": step_ms,
-            "tokens_per_s": batch * 1000 / step_ms,  # all sequences together
+    return {"batch": batch, "step_ms": step_ms, "tokens_per_s": tokens_per_s,
             "cache_bytes": cache_bytes}
 
 

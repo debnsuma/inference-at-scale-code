@@ -61,6 +61,8 @@ def serve(requests, model, pool, policy, headroom=0.0, watch=None):
     assert max(s.prompt + s.limit for s in requests) <= pool.num_blocks * size
     waiting, running, done = deque(requests), [], []
     spare = math.ceil(headroom * pool.num_blocks)  # blocks kept back for sequences that grow
+    if policy == "reserve":
+        spare = 0  # a reserved sequence already holds every block it can grow into
     ms = dict.fromkeys(["prefill", "decode", "recompute", "swap_out", "swap_in"], 0.0)
     count = dict.fromkeys(["passes", "preempted", "recomputed_tokens", "bytes_moved",
                            "came_back_different"], 0)
@@ -106,10 +108,11 @@ def serve(requests, model, pool, policy, headroom=0.0, watch=None):
             running.append(seq)
             events.append(("in", seq.rid))
 
-        # 2. Every running sequence is about to store
-        #    one more token. Those whose last block is
-        #    full need a new one. If the pool cannot
-        #    supply them all, somebody must leave.
+        # 2. Every running sequence is about to
+        #    store one more token. Those whose
+        #    last block is full need a new one.
+        #    If the pool cannot supply them all,
+        #    somebody must leave.
         full = [s for s in running
                 if s.length == len(s.blocks) * size]
         while len(full) > len(pool.free):

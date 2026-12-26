@@ -88,6 +88,8 @@ def score(model, ids):
     that really came next? Average the logarithms and undo the logarithm. A model that
     always spread its guess evenly over n tokens would score n.
     """
-    logits = model(ids).logits[0, :-1].float()  # (S - 1, V): a guess for tokens 1 .. S-1
+    # (S - 1, V): a guess for each of the tokens 1 .. S - 1
+    logits = model(ids).logits[0, :-1].float()
     loss = F.cross_entropy(logits, ids[0, 1:])
-    return loss.exp().item(), logits.argmax(-1)  # (S - 1,) the token it would have picked
+    # the perplexity, and (S - 1,) the token the model would have picked
+    return loss.exp().item(), logits.argmax(-1)

@@ -49,8 +49,8 @@ def draw(scores):
 
 
 def filter_scores(scores, seen=None, penalty=1.0, T=1.0, k=0, p=1.0):
-    """Every edit, in the order servers apply them. Each one can be switched off."""
-    scores = scores.float()  # the model writes 16-bit scores; edit them in 32 bits
+    """Every edit, in the order servers apply them."""
+    scores = scores.float()  # edit in 32 bits
     if penalty != 1.0:
         scores = penalise_repeats(scores, seen, penalty)
     if T > 0:
@@ -63,6 +63,6 @@ def filter_scores(scores, seen=None, penalty=1.0, T=1.0, k=0, p=1.0):
 
 
 def sample(scores, T=1.0, **settings):
-    """Edit the scores, then choose. T = 0 means greedy: no draw at all."""
+    """Edit the scores, then choose. T = 0 is greedy."""
     scores = filter_scores(scores, T=T, **settings)
     return greedy(scores) if T == 0 else draw(scores)

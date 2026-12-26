@@ -18,7 +18,7 @@
       7
     ],
     [
-      0.12,
+      0.08,
       32,
       6
     ]
@@ -52,11 +52,6 @@
     ],
     [
       "A writes",
-      "empty",
-      "C writes"
-    ],
-    [
-      "A writes",
       "D reads 32",
       "C writes"
     ],
@@ -71,7 +66,7 @@
       "C writes"
     ],
     [
-      "empty",
+      "A writes",
       "D writes",
       "C writes"
     ],
@@ -83,7 +78,7 @@
     [
       "empty",
       "D writes",
-      "empty"
+      "C writes"
     ]
   ]
 }

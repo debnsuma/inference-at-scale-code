@@ -1,7 +1,7 @@
 tokens a second from one GPU, and what a million of them cost at $2.0 an hour
-  batch of 1 : 33 tokens a second, $16.9 per million
-  batch of 8 : 273 tokens a second, $2.03 per million
-  batch of 32 : 1159 tokens a second, $0.48 per million
+  batch of 1: 33 tokens a second, $16.89 per million
+  batch of 8: 272 tokens a second, $2.04 per million
+  batch of 32: 1155 tokens a second, $0.48 per million
 
 how busy the replicas are kept, and the wait that 1 request in 100 exceeds
   busy 50 % of the time: cost * 2.0

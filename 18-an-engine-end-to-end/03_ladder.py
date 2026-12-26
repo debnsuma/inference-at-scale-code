@@ -17,8 +17,9 @@ REQUESTS, RATE = 64, 8  # requests, and how many arrive per second on average
 MAX_LEN = 4096  # the longest sequence a cache slot must be ready for
 PLACES = 32768  # tokens of cache memory: the same on every rung
 
-SLOTS = {"blocks": PLACES // MAX_LEN, "block": MAX_LEN}  # 8 slots, one request each
-PAGED = {"blocks": PLACES // 16, "block": 16}  # the same memory in blocks of 16 tokens
+# The same memory cut two ways: 8 slots of 4,096 tokens, or 2,048 blocks of 16.
+SLOTS = {"blocks": PLACES // MAX_LEN, "block": MAX_LEN}
+PAGED = {"blocks": PLACES // 16, "block": 16}
 RUNGS = [
     ("naive loop", SLOTS | {"use_cache": False, "max_running": 1}),
     ("+ KV cache", SLOTS | {"max_running": 1}),
@@ -36,8 +37,8 @@ plan = make_plan(REQUESTS, RATE)
 
 print(REQUESTS, "requests,", RATE, "per second,", sum(p for _, p, _ in plan), "prompt tokens,",
       sum(o for _, _, o in plan), "output tokens")
-print("a request is good if its first token came within", SLO_TTFT_MS, "ms and the rest at",
-      SLO_TPOT_MS, "ms per token or better")
+print("a good request: first token within", SLO_TTFT_MS, "ms, then", SLO_TPOT_MS,
+      "ms per token or better")
 
 rows, reference = [], None
 for name, settings in RUNGS:

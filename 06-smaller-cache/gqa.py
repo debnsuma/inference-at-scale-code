@@ -47,27 +47,39 @@ class GroupedAttention(nn.Module):
         """x: (B, T, D), the positions that are new this call. Returns the output for those
         positions and the K, V to keep, each (B, H_kv, S, d)."""
         B, T, _ = x.shape
-        g = self.H // self.H_kv  # query heads per key/value head
-        q = self.W_q(x).view(B, T, self.H, self.d).transpose(1, 2)  # (B, H, T, d)
-        k = self.W_k(x).view(B, T, self.H_kv, self.d).transpose(1, 2)  # (B, H_kv, T, d)
-        v = self.W_v(x).view(B, T, self.H_kv, self.d).transpose(1, 2)  # (B, H_kv, T, d)
+        H, H_kv, d = self.H, self.H_kv, self.d
+        g = H // H_kv  # query heads per K, V head
+        q = self.W_q(x).view(B, T, H, d)
+        k = self.W_k(x).view(B, T, H_kv, d)
+        v = self.W_v(x).view(B, T, H_kv, d)
+        q = q.transpose(1, 2)  # (B, H, T, d)
+        k = k.transpose(1, 2)  # (B, H_kv, T, d)
+        v = v.transpose(1, 2)  # (B, H_kv, T, d)
 
-        if cache is not None:  # the cache holds H_kv heads, not H
-            k = torch.cat([cache[0], k], dim=2)  # (B, H_kv, S, d)
-            v = torch.cat([cache[1], v], dim=2)  # (B, H_kv, S, d)
-        S = k.shape[2]
+        # The cache holds H_kv heads, not H.
+        if cache is not None:
+            k = torch.cat([cache[0], k], dim=2)
+            v = torch.cat([cache[1], v], dim=2)
+        S = k.shape[2]  # k and v: (B, H_kv, S, d)
 
-        # Query heads 0..g-1 read key/value head 0, the next g read head 1, and so on.
-        q = q.reshape(B, self.H_kv, g, T, self.d)  # (B, H_kv, g, T, d)
-        keys = k.unsqueeze(2)  # (B, H_kv, 1, S, d): one copy, seen by all g
-        values = v.unsqueeze(2)  # (B, H_kv, 1, S, d)
+        # Query heads 0..g-1 read K, V head 0, the
+        # next g read head 1, and so on. The axis
+        # of length 1 is one copy, seen by all g.
+        q = q.reshape(B, H_kv, g, T, d)
+        keys = k.unsqueeze(2)  # (B, H_kv, 1, S, d)
+        values = v.unsqueeze(2)
 
-        scores = q @ keys.transpose(-2, -1) / self.d**0.5  # (B, H_kv, g, T, S)
-        future = torch.ones(T, S, dtype=torch.bool, device=x.device).triu(S - T + 1)
-        weights = F.softmax(scores.masked_fill(future, float("-inf")), dim=-1)
-        out = weights @ values  # (B, H_kv, g, T, d): every query head still has its own output
+        # Scores are (B, H_kv, g, T, S).
+        scores = q @ keys.transpose(-2, -1) / d**0.5
+        future = torch.ones(T, S, device=x.device)
+        future = future.triu(S - T + 1).bool()
+        scores.masked_fill_(future, -torch.inf)
+        weights = F.softmax(scores, dim=-1)
+        # Every query head has its own output.
+        out = weights @ values  # (B, H_kv, g, T, d)
 
-        out = out.reshape(B, self.H, T, self.d).transpose(1, 2).reshape(B, T, -1)  # (B, T, D)
+        out = out.flatten(1, 2).transpose(1, 2)
+        out = out.reshape(B, T, H * d)  # (B, T, D)
         return self.W_o(out), (k, v)
 
 

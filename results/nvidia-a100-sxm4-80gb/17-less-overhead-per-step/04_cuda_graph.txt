@@ -1,6 +1,8 @@
-plain step: 23.6 ms per token
-recording the step once: 35 ms
-replaying the recording: 6.9 ms per token, and Python was busy for 0.07 ms of it
+plain step: 23.7 ms per token
+recording the step once: 34 ms
+replaying the recording: 7.0 ms per token, and Python was busy for 0.08 ms of it
 speedup: 3.4
 same tokens: True
- actually touch. Inference is the part of machine learning that users actually touch. Inference is the part of machine learning that users actually touch. Inference is
+scores identical bit for bit on 32 of 32 steps
+actually touch. Inference is the part of machine learning that users actually touch.
+Inference is the part of machine learning that users actually touch. Inference is

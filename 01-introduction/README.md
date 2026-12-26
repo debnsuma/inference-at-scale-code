@@ -31,15 +31,15 @@ On a DGX Spark:
 
 ```
 prompt tokens: 22
-time to first token: 23.7 ms
-time per output token: 24.6 ms, or 41 tokens per second
+time to first token: 25.1 ms
+time per output token: 25.1 ms, or 40 tokens per second
 
 prompt of 128 tokens
-  prefill: 29.8 ms, so 4296 tokens/s
-  one decode step: 25.1 ms, so 40 tokens/s
+  prefill: 29.4 ms, so 4357 tokens/s
+  one decode step: 26.4 ms, so 38 tokens/s
 prompt of 8192 tokens
-  prefill: 825.3 ms, so 9927 tokens/s
-  one decode step: 36.2 ms, so 28 tokens/s
+  prefill: 819.5 ms, so 9996 tokens/s
+  one decode step: 37.0 ms, so 27 tokens/s
 ```
 
 Prefill reads thousands of tokens per second. Decode writes tens. Same model, same GPU.

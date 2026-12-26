@@ -17,7 +17,7 @@ from transformers import AutoModelForCausalLM
 
 MODEL = "Qwen/Qwen3-1.7B"
 S = 4096
-SHARES = [0, 0.125, 0.25, 0.5, 0.75, 1.0]  # part of the prompt that is already cached
+SHARES = [0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1.0]  # part already cached
 REPEATS = 5
 
 model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.bfloat16).to("cuda").eval()

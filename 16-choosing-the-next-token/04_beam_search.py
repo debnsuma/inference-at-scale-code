@@ -7,6 +7,7 @@ step the cache rows are copied into the order of the surviving beams.
 
 import json
 import statistics
+import textwrap
 import time
 from pathlib import Path
 
@@ -65,8 +66,9 @@ print("Part one: the likeliest continuation found, by number of beams")
 ids = tok(PROMPT, return_tensors="pt").input_ids.to(device)
 quality = [beam_search(ids, W) for W in WIDTHS]
 for r in quality:
-    print(r["width"], "beams | log-probability", round(r["total_logp"], 2), "|",
-          " ".join(r["text"].split()))
+    print(r["width"], "beams")
+    print(textwrap.indent(textwrap.fill(" ".join(r["text"].split()), 88), "  "))
+    print("  log-probability of this text:", round(r["total_logp"], 2))
 small = beam_search(ids, 3, steps=6)  # a small one, to draw step by step
 
 print()

@@ -1,6 +1,6 @@
-0 of 28 layers in host memory: 28.0 ms per token, 0 MB crossing on every step
-7 of 28 layers in host memory: 37.4 ms per token, 224 MB crossing on every step
-14 of 28 layers in host memory: 47.4 ms per token, 448 MB crossing on every step
-21 of 28 layers in host memory: 56.6 ms per token, 672 MB crossing on every step
-28 of 28 layers in host memory: 66.3 ms per token, 896 MB crossing on every step
+0 of 28 layers in host memory: 27.0 ms per token, 0 MB crossing on every step
+7 of 28 layers in host memory: 36.4 ms per token, 224 MB crossing on every step
+14 of 28 layers in host memory: 45.7 ms per token, 448 MB crossing on every step
+21 of 28 layers in host memory: 55.2 ms per token, 672 MB crossing on every step
+28 of 28 layers in host memory: 64.7 ms per token, 896 MB crossing on every step
 the next token is the same wherever the cache lives: True

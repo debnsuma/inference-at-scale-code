@@ -73,6 +73,13 @@ def test_the_least_recently_used_prefix_is_dropped(small):
     assert small.serve(2, 1)["hit"] is False
 
 
+def test_a_replica_keeps_only_as_many_prefixes_as_it_has_slots(small):
+    small.slots = 1
+    small.serve(1, 0)
+    small.serve(2, 0)
+    assert list(small.prefixes) == [2]
+
+
 def test_round_robin_takes_each_replica_in_turn():
     picks = [fleet.round_robin(0, [0, 0, 0]) for _ in range(6)]
     assert sorted(picks[:3]) == [0, 1, 2] and picks[:3] == picks[3:]
@@ -100,6 +107,7 @@ def test_prefix_aware_spills_only_when_the_favourite_is_behind():
     assert fleet.prefix_aware(5, busy) == order[0]  # still within the allowance
     busy[order[0]] = fleet.SPILL + 1
     assert fleet.prefix_aware(5, busy) == order[1]  # too far behind: the second choice
+    assert fleet.prefix_aware(5, busy, spill=fleet.SPILL + 1) == order[0]  # a larger allowance
 
 
 def test_token_bucket_refills_at_its_rate():

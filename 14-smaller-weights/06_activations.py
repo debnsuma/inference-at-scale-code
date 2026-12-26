@@ -102,10 +102,14 @@ for label, (low, high) in ranges.items():
 # 3. The whole multiplication in integers: 8-bit weights (a step per row, symmetric) times
 # 8-bit activations (one range, asymmetric). Done on the CPU, where integers can be multiplied.
 qW, step_W, _ = quantise(W, 8)  # (D, 3 * D) in -127 .. 127, step_W is (D, 1)
-qa, step_a, zero_a = quantise(a, 8, per_channel=False, symmetric=False)  # 0 .. 255
-qW, qa = qW.to("cpu", torch.int32), (qa - zero_a).to("cpu", torch.int32)  # zero point removed
+# (S, 3 * D) in 0 .. 255, with one step and one zero point for the whole tensor
+qa, step_a, zero_a = quantise(a, 8, per_channel=False, symmetric=False)
+# Integers on the CPU, with the zero point taken off the activations.
+qW = qW.to("cpu", torch.int32)
+qa = (qa - zero_a).to("cpu", torch.int32)
 total = qa @ qW.T  # (S, D) whole numbers, exact
-y_int = total.to(device).float() * step_a * step_W.T  # two multiplications back to floats
+# Two multiplications bring the totals back to floats.
+y_int = total.to(device).float() * step_a * step_W.T
 a2, W2 = dequantise(qa.to(device).float(), step_a, 0), dequantise(qW.to(device).float(), step_W, 0)
 y_float = a2 @ W2.T  # the same rounded numbers, multiplied as floats
 print()

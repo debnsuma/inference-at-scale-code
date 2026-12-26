@@ -1,8 +1,8 @@
-cache of 512 slots: first call 19.01 s, then 22.6 ms per step, right token: True
-cache of 513 slots: first call 20.38 s, then 23.2 ms per step, right token: True
+cache of 512 slots: first call 18.06 s, then 22.5 ms per step, right token: True
+cache of 513 slots: first call 19.38 s, then 23.1 ms per step, right token: True
 cache of 514 slots: first call 0.02 s, then 23.0 ms per step, right token: True
 cache of 1024 slots: first call 0.02 s, then 23.7 ms per step, right token: True
-cache of 512 slots: first call 0.03 s, then 23.1 ms per step, right token: True
+cache of 512 slots: first call 0.02 s, then 23.0 ms per step, right token: True
 
 A recording made on 512 slots, replayed after its inputs were replaced by new tensors:
   its scores changed by 0.0

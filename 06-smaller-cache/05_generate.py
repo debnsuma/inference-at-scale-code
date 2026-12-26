@@ -60,7 +60,9 @@ for question in PROMPTS:
 
 # The reference: the same loop with a store that keeps the 16-bit rows untouched.
 reference = [decode(ids, QuantisedCache(L, 16, 16)) for ids in prompts]
-print("reference text:", tok.decode(reference[0][:12]), "...")
+# The first words of the first text, without the marks the model uses for bold type.
+words = tok.decode(reference[0][:16]).replace("*", "").split()[:9]
+print("reference text:", " ".join(words), "...")
 
 rows = []
 for label, (key_bits, value_bits, rotate) in SETTINGS.items():

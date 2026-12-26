@@ -4,30 +4,31 @@
   "rows": [
     {
       "batch": 1,
-      "step_ms": 30.42929983139038,
-      "tokens_per_s": 32.863063085283876
+      "step_ms": 29.256031036376953,
+      "tokens_per_s": 34.180986435125114
     },
     {
       "batch": 16,
-      "step_ms": 30.757977962493896,
-      "tokens_per_s": 520.1902420084411
+      "step_ms": 29.336713314056396,
+      "tokens_per_s": 545.3917018145914
     },
     {
       "batch": 256,
-      "step_ms": 52.02653694152832,
-      "tokens_per_s": 4920.565831389349
+      "step_ms": 52.17426776885986,
+      "tokens_per_s": 4906.633306942033
     },
     {
       "batch": 1024,
-      "step_ms": 184.66127395629883,
-      "tokens_per_s": 5545.288289532409
+      "step_ms": 184.93775272369385,
+      "tokens_per_s": 5536.998178678567
     }
   ],
-  "prefill_ms": 214.4600830078125,
+  "prefill_ms": 213.77241277694702,
   "prefill_tokens": 8192,
-  "floor_ms": 1.2250961780548095,
+  "floor_ms": 1.1653056621551514,
   "all_reduces": 56,
   "gap": 0.0,
+  "no_reduce_ms": 23.737985134124756,
   "same": true,
   "layer_weights_bytes": 2818816000,
   "cache_bytes_per_token": 114688.0

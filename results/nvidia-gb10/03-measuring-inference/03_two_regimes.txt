@@ -1,9 +1,9 @@
 Qwen/Qwen3-1.7B: 3.44 GB of weights, 3.44 billion operations per token
-this machine: 100.0 TFLOP/s, 235 GB/s
+this machine: 98.4 TFLOP/s, 226 GB/s
 
-decode step, 1 token: 24.7 ms, 0.14 TFLOP/s (0.14% of compute), 140 GB/s (59.5% of bandwidth)
-prefill, 16 tokens: 22.8 ms, 2.42 TFLOP/s (2.42% of compute), 151 GB/s (64.4% of bandwidth)
-prefill, 128 tokens: 24.4 ms, 18.22 TFLOP/s (18.21% of compute), 141 GB/s (60.1% of bandwidth)
-prefill, 512 tokens: 39.3 ms, 46.38 TFLOP/s (46.36% of compute), 88 GB/s (37.3% of bandwidth)
-prefill, 2048 tokens: 164.9 ms, 48.57 TFLOP/s (48.55% of compute), 21 GB/s (8.9% of bandwidth)
-prefill, 8192 tokens: 797.7 ms, 54.63 TFLOP/s (54.61% of compute), 4 GB/s (1.8% of bandwidth)
+decode step, 1 token: 25.4 ms, 0.14 TFLOP/s (0.14% of compute), 135 GB/s (59.9% of bandwidth)
+prefill, 16 tokens: 23.2 ms, 2.38 TFLOP/s (2.42% of compute), 149 GB/s (65.8% of bandwidth)
+prefill, 128 tokens: 24.6 ms, 18.03 TFLOP/s (18.32% of compute), 140 GB/s (61.8% of bandwidth)
+prefill, 512 tokens: 39.0 ms, 46.68 TFLOP/s (47.42% of compute), 88 GB/s (39.0% of bandwidth)
+prefill, 2048 tokens: 162.8 ms, 49.19 TFLOP/s (49.98% of compute), 21 GB/s (9.4% of bandwidth)
+prefill, 8192 tokens: 818.8 ms, 53.23 TFLOP/s (54.08% of compute), 4 GB/s (1.9% of bandwidth)

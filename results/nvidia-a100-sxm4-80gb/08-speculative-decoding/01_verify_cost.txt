@@ -1,10 +1,10 @@
 target Qwen/Qwen3-4B | draft Qwen/Qwen3-0.6B | 512 tokens already in the cache
-1 new tokens: target 36.0 ms | target with a batch of 16 takes 37.0 ms | draft 27.4 ms
-2 new tokens: target 40.5 ms | target with a batch of 16 takes 40.8 ms | draft 31.3 ms
-4 new tokens: target 41.3 ms | target with a batch of 16 takes 40.9 ms | draft 31.5 ms
-8 new tokens: target 40.2 ms | target with a batch of 16 takes 40.2 ms | draft 30.8 ms
-16 new tokens: target 40.1 ms | target with a batch of 16 takes 40.4 ms | draft 30.8 ms
-32 new tokens: target 40.2 ms | target with a batch of 16 takes 51.1 ms | draft 31.5 ms
+1 new tokens: target 36.3 ms | target with a batch of 16 takes 37.1 ms | draft 27.6 ms
+2 new tokens: target 41.5 ms | target with a batch of 16 takes 41.7 ms | draft 31.7 ms
+4 new tokens: target 42.0 ms | target with a batch of 16 takes 41.6 ms | draft 31.8 ms
+8 new tokens: target 40.7 ms | target with a batch of 16 takes 40.6 ms | draft 30.9 ms
+16 new tokens: target 40.5 ms | target with a batch of 16 takes 40.5 ms | draft 30.9 ms
+32 new tokens: target 40.7 ms | target with a batch of 16 takes 51.5 ms | draft 31.8 ms
 one conversation: 16 tokens cost 1.11 times 1 token
 a batch of 16 conversations: 16 tokens each cost 1.09 times 1 token each
 one draft pass costs 0.76 of one target pass

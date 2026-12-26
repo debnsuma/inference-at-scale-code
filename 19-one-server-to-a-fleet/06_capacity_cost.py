@@ -39,8 +39,7 @@ for B in [1, 8, 32]:
         torch.cuda.synchronize()
     rate = B * STEPS / (time.perf_counter() - start)
     dollars = DOLLARS_PER_GPU_HOUR / 3600 / rate * 1e6
-    print("  batch of", B, ":", round(rate), "tokens a second, $" + str(round(dollars, 2)),
-          "per million")
+    print(f"  batch of {B}: {round(rate)} tokens a second, ${dollars:.2f} per million")
     batches.append({"batch": B, "tokens_per_s": rate, "dollars_per_million": dollars})
 
 # A GPU costs the same busy or idle, so the bill per token grows as replicas sit idle.

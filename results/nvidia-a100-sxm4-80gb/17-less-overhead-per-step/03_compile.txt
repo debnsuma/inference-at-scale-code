@@ -1,15 +1,15 @@
-plain step: 23.9 ms per token, 1694 kernels
+plain step: 23.1 ms per token, 1694 kernels
 
 torch.compile(decode_step, mode="default")
-  first three calls: [27.88, 0.01, 0.01] seconds
-  after that: 11.0 ms per token, speedup 2.2
+  first three calls: [25.0, 0.01, 0.01] seconds
+  after that: 10.3 ms per token, speedup 2.2
   same token as the plain step on 32 of 32 steps
   kernels launched from Python: 450
 
 torch.compile(decode_step, mode="reduce-overhead")
-  first three calls: [26.66, 0.01, 0.01] seconds
-  after that: 8.1 ms per token, speedup 3.0
+  first three calls: [23.85, 0.01, 0.01] seconds
+  after that: 7.9 ms per token, speedup 2.9
   same token as the plain step on 32 of 32 steps
   kernels launched from Python: 450
 
-compiling again with the work already on disk: 2.7 s
+compiling again with the work already on disk: 2.5 s

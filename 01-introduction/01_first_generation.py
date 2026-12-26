@@ -25,26 +25,27 @@ def now():
     return time.perf_counter() * 1000
 
 
-text = tok.apply_chat_template([{"role": "user", "content": QUESTION}], tokenize=False,
-                               add_generation_prompt=True, enable_thinking=False)
+chat = [{"role": "user", "content": QUESTION}]
+text = tok.apply_chat_template(
+    chat, tokenize=False, add_generation_prompt=True, enable_thinking=False)
 ids = tok(text, return_tensors="pt").input_ids.to("cuda")
 
 times, pieces = [], []
 with torch.no_grad():
-    model(ids[:, :4])  # warm up, so one-time setup is not counted
+    model(ids[:, :4])  # warm up: one-time setup
 
-    # Prefill: the whole prompt goes through the model in one pass.
+    # Prefill: the whole prompt in one pass.
     start = now()
     out = model(ids, use_cache=True)
     for _ in range(MAX_NEW_TOKENS):
         times.append(now() - start)
-        next_id = out.logits[:, -1].argmax(-1, keepdim=True)  # greedy: take the likeliest
+        next_id = out.logits[:, -1].argmax(-1, keepdim=True)  # greedy
         if next_id.item() == tok.eos_token_id:
             break
         piece = tok.decode(next_id[0])
         pieces.append(piece)
         print(piece, end="", flush=True)
-        # Decode: one new token in, the rest comes from the cache.
+        # Decode: one new token, the rest is cached.
         start = now()
         out = model(next_id, cache=out.cache, use_cache=True)
 

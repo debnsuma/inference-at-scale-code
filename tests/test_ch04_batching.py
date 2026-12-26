@@ -124,6 +124,14 @@ def test_join_and_leave_keep_the_rectangle_consistent(model):
     assert keep_rows(rest, []) is None
 
 
+def test_finished_sequences_leave_and_the_first_newcomers_are_the_batch(model):
+    batch = prefill(model, [Request(0, random_prompt(5), 1), Request(1, random_prompt(7), 3)])
+    steps().passed("prefill", batch)  # hands out the first tokens: request 0 is now done
+    rest = keep_rows(batch)  # no list given: whoever has finished leaves
+    assert [r.rid for r in rest.reqs] == [1] and rest.mask.shape == (1, 7)
+    assert join(None, rest) is rest  # nobody was running, so the newcomers are the batch
+
+
 def test_continuous_needs_fewer_slot_steps_than_static(model):
     static, cont = workload(), workload()
     cs, cc = steps(), steps()

@@ -10,39 +10,50 @@ import torch
 def plain_attention(Q, K, V):
     S, d = Q.shape[-2:]
     scores = Q @ K.transpose(-1, -2) / d**0.5  # (S, S), written to memory
+    # A token may not look ahead: the future half of the table is struck out.
     future = torch.ones(S, S, dtype=torch.bool, device=Q.device).triu(1)
-    scores = scores.masked_fill(future, float("-inf"))  # a token may not look ahead
-    weights = torch.softmax(scores, dim=-1)  # (S, S), written to memory again
+    scores = scores.masked_fill(future, float("-inf"))  # (S, S), written again
+    weights = torch.softmax(scores, dim=-1)  # (S, S), and a third time
     return weights @ V  # (S, d)
 
 
 def tiled_attention(Q, K, V, tile):
     S, d = Q.shape[-2:]
-    pos = torch.arange(S, device=Q.device)  # the position of every token
+    pos = torch.arange(S, device=Q.device)  # positions
     out = torch.empty_like(Q)
     for i in range(0, S, tile):
-        # One tile of queries, and three running values for each of its rows.
-        q = Q[..., i:i + tile, :]  # (T, d)
+        # One tile of queries, (T, d),
+        # and three running values
+        # for each of its rows.
+        q = Q[..., i:i + tile, :]
         T = q.shape[-2]
-        m = torch.full_like(q[..., :1], float("-inf"))  # largest score so far
-        total = torch.zeros_like(m)  # sum of exp(score - m)
-        acc = torch.zeros_like(q)  # weighted sum of values, (T, d)
-        # Tiles of keys and values. From i + T on they are all in the future.
+        # largest score so far
+        m = torch.full_like(q[..., :1], -torch.inf)
+        # sum of exp(score - m)
+        total = torch.zeros_like(m)
+        # blend of values, (T, d)
+        acc = torch.zeros_like(q)
+        # Tiles of keys and values.
+        # From i + T on they are all
+        # in the future.
         for j in range(0, i + T, tile):
             k = K[..., j:j + tile, :]
             v = V[..., j:j + tile, :]
-            # (T, T): all the scores that exist at this moment.
+            # (T, T): all the scores
+            # there are right now.
             scores = q @ k.transpose(-1, -2) / d**0.5
             ahead = pos[None, j:j + tile] > pos[i:i + T, None]
-            scores = scores.masked_fill(ahead, float("-inf"))
+            scores = scores.masked_fill(ahead, -torch.inf)
 
             m_new = torch.maximum(m, scores.amax(-1, keepdim=True))
-            shrink = torch.exp(m - m_new)  # old sums, at the new maximum
+            # old sums, at the new max
+            shrink = torch.exp(m - m_new)
             p = torch.exp(scores - m_new)
             total = total * shrink + p.sum(-1, keepdim=True)
             acc = acc * shrink + p @ v
             m = m_new
-        out[..., i:i + T, :] = acc / total  # divide once, at the end
+        # divide once, at the end
+        out[..., i:i + T, :] = acc / total
     return out
 
 

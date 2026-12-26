@@ -1,0 +1,38 @@
+8 replicas. If every request missed, the fleet would be full at 60 % load.
+
+the load, with 6 slots and a spill allowance of 1
+30 % load, 7.2 requests a second
+  round robin: hits 31 %, median 257 ms, p99 376 ms, within 1 s 100 %, within 0.5 s 100 %
+  prefix aware: hits 84 %, median 55 ms, p99 544 ms, within 1 s 100 %, within 0.5 s 98 %
+50 % load, 12.1 requests a second
+  round robin: hits 32 %, median 257 ms, p99 658 ms, within 1 s 100 %, within 0.5 s 95 %
+  prefix aware: hits 85 %, median 157 ms, p99 659 ms, within 1 s 100 %, within 0.5 s 93 %
+65 % load, 15.7 requests a second
+  round robin: hits 32 %, median 332 ms, p99 1147 ms, within 1 s 96 %, within 0.5 s 70 %
+  prefix aware: hits 83 %, median 239 ms, p99 814 ms, within 1 s 100 %, within 0.5 s 88 %
+80 % load, 19.3 requests a second
+  round robin: hits 33 %, median 1893 ms, p99 4866 ms, within 1 s 21 %, within 0.5 s 10 %
+  prefix aware: hits 77 %, median 336 ms, p99 1272 ms, within 1 s 96 %, within 0.5 s 67 %
+95 % load, 22.9 requests a second
+  round robin: hits 33 %, median 4916 ms, p99 10710 ms, within 1 s 7 %, within 0.5 s 2 %
+  prefix aware: hits 74 %, median 1414 ms, p99 2739 ms, within 1 s 20 %, within 0.5 s 4 %
+
+other slots and spill allowances, at a light and a heavy load
+3 slots, spill 1 at 30 % load
+  round robin: hits 12 %, median 258 ms, p99 375 ms, within 1 s 100 %, within 0.5 s 100 %
+  prefix aware: hits 68 %, median 176 ms, p99 713 ms, within 1 s 100 %, within 0.5 s 93 %
+3 slots, spill 1 at 80 % load
+  round robin: hits 17 %, median 3178 ms, p99 6775 ms, within 1 s 11 %, within 0.5 s 5 %
+  prefix aware: hits 48 %, median 1036 ms, p99 2192 ms, within 1 s 48 %, within 0.5 s 14 %
+6 slots, spill 2 at 30 % load
+  round robin: hits 31 %, median 257 ms, p99 376 ms, within 1 s 100 %, within 0.5 s 100 %
+  prefix aware: hits 86 %, median 128 ms, p99 705 ms, within 1 s 100 %, within 0.5 s 88 %
+6 slots, spill 2 at 80 % load
+  round robin: hits 33 %, median 1893 ms, p99 4866 ms, within 1 s 21 %, within 0.5 s 10 %
+  prefix aware: hits 84 %, median 461 ms, p99 1559 ms, within 1 s 89 %, within 0.5 s 54 %
+3 slots, spill 2 at 30 % load
+  round robin: hits 12 %, median 258 ms, p99 375 ms, within 1 s 100 %, within 0.5 s 100 %
+  prefix aware: hits 73 %, median 256 ms, p99 1184 ms, within 1 s 98 %, within 0.5 s 79 %
+3 slots, spill 2 at 80 % load
+  round robin: hits 17 %, median 3178 ms, p99 6775 ms, within 1 s 11 %, within 0.5 s 5 %
+  prefix aware: hits 54 %, median 980 ms, p99 2227 ms, within 1 s 51 %, within 0.5 s 22 %

@@ -5,6 +5,7 @@ does the same division with the cache measured in each of this chapter's storage
 """
 
 import json
+import statistics
 import time
 from pathlib import Path
 
@@ -29,12 +30,16 @@ R = random_rotation(model.config.head_dim).to(device)
 
 
 def timed(fn):
-    """Milliseconds for fn(), waiting for the GPU to finish before reading the clock."""
-    torch.cuda.synchronize()
-    start = time.perf_counter()
-    fn()
-    torch.cuda.synchronize()
-    return (time.perf_counter() - start) * 1000
+    """Milliseconds for fn(), the median of five calls. A GPU call returns before the work
+    is done, so wait for the GPU before each reading of the clock."""
+    samples = []
+    for _ in range(5):
+        torch.cuda.synchronize()
+        start = time.perf_counter()
+        fn()
+        torch.cuda.synchronize()
+        samples.append((time.perf_counter() - start) * 1000)
+    return statistics.median(samples)
 
 
 ids = tok(TEXT * 160, return_tensors="pt").input_ids[:, :S + 1].to(device)

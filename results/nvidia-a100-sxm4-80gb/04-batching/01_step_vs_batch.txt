@@ -1,9 +1,9 @@
 model: Qwen/Qwen3-1.7B  context: 256 tokens per sequence
-batch 1: one step 27.4 ms, 27.39 ms per token, 37 tokens/s, KV cache 30 MB
-batch 2: one step 28.4 ms, 14.19 ms per token, 70 tokens/s, KV cache 60 MB
-batch 4: one step 28.3 ms, 7.06 ms per token, 142 tokens/s, KV cache 119 MB
-batch 8: one step 28.2 ms, 3.52 ms per token, 284 tokens/s, KV cache 239 MB
-batch 16: one step 28.3 ms, 1.77 ms per token, 566 tokens/s, KV cache 478 MB
-batch 32: one step 28.1 ms, 0.88 ms per token, 1139 tokens/s, KV cache 956 MB
-batch 64: one step 28.4 ms, 0.44 ms per token, 2256 tokens/s, KV cache 1911 MB
+batch 1: one step 26.8 ms, 26.78 ms per token, 37 tokens/s, KV cache 30 MB
+batch 2: one step 28.0 ms, 14.0 ms per token, 71 tokens/s, KV cache 60 MB
+batch 4: one step 28.1 ms, 7.02 ms per token, 142 tokens/s, KV cache 119 MB
+batch 8: one step 28.0 ms, 3.5 ms per token, 286 tokens/s, KV cache 239 MB
+batch 16: one step 27.8 ms, 1.74 ms per token, 575 tokens/s, KV cache 478 MB
+batch 32: one step 27.5 ms, 0.86 ms per token, 1162 tokens/s, KV cache 956 MB
+batch 64: one step 28.1 ms, 0.44 ms per token, 2280 tokens/s, KV cache 1911 MB
 one layer alone: 36 microseconds for 1 row, 35 for 2 rows

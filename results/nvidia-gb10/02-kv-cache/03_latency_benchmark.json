@@ -1,35 +1,41 @@
 {
   "model": "Qwen/Qwen3-1.7B",
+  "steps": 32,
   "rows": [
     {
       "context": 256,
-      "no_cache_mean_ms": 28.731505561619997,
-      "cache_mean_ms": 24.570845749694854,
-      "speedup": 1.1693331948891834
+      "no_cache_mean_ms": 29.167246188037097,
+      "cache_mean_ms": 25.741982626728714,
+      "speedup": 1.1330613733594794,
+      "same_tokens": 24
     },
     {
       "context": 1024,
-      "no_cache_mean_ms": 76.46591359376907,
-      "cache_mean_ms": 25.791964968666434,
-      "speedup": 2.964718418571996
+      "no_cache_mean_ms": 76.75947893317789,
+      "cache_mean_ms": 26.459456438198686,
+      "speedup": 2.9010225176947566,
+      "same_tokens": 32
     },
     {
       "context": 2048,
-      "no_cache_mean_ms": 166.8018716890365,
-      "cache_mean_ms": 27.11553775286302,
-      "speedup": 6.151523647043458
+      "no_cache_mean_ms": 169.482864940539,
+      "cache_mean_ms": 27.469360035844147,
+      "speedup": 6.169887639150844,
+      "same_tokens": 32
     },
     {
       "context": 4096,
-      "no_cache_mean_ms": 379.37320675188676,
-      "cache_mean_ms": 29.52578875143081,
-      "speedup": 12.84887628051943
+      "no_cache_mean_ms": 386.50121812615544,
+      "cache_mean_ms": 30.11462640669197,
+      "speedup": 12.834335478930878,
+      "same_tokens": 32
     },
     {
       "context": 8192,
-      "no_cache_mean_ms": 813.8981084967963,
-      "cache_mean_ms": 36.197566468734294,
-      "speedup": 22.48488470073816
+      "no_cache_mean_ms": 828.4772400017828,
+      "cache_mean_ms": 37.03203222062439,
+      "speedup": 22.37190859702201,
+      "same_tokens": 32
     }
   ]
 }

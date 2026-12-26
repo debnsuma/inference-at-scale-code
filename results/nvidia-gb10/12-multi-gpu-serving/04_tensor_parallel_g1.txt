@@ -1,10 +1,11 @@
 matrices split across 1 GPUs
 largest score: 32.8  largest difference from the unsplit model: 0.0
 same next token: True
-batch 1 : 25.4 ms per step, 39 tokens/s
-batch 16 : 35.0 ms per step, 457 tokens/s
-batch 256 : 276.6 ms per step, 926 tokens/s
-batch 1024 : 1067.5 ms per step, 959 tokens/s
-prefill of 8192 tokens: 779.6 ms
-56 all-reduces of one token's vector, nothing else: 0.38 ms
+batch 1 : 25.3 ms per step, 40 tokens/s
+batch 16 : 34.8 ms per step, 460 tokens/s
+batch 256 : 278.5 ms per step, 919 tokens/s
+batch 1024 : 1075.7 ms per step, 952 tokens/s
+batch 1 with the all-reduces switched off: 25.5 ms per step
+prefill of 8192 tokens: 771.2 ms
+56 all-reduces of one token's vector, nothing else: 0.37 ms
 layer weights on this GPU: 2.63 GB,  cache on this GPU: 112 KB per token
