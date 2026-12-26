@@ -1,0 +1,42 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 3964,
+  "steps": 64,
+  "items": 270,
+  "shelf": 5258,
+  "rows": [
+    {
+      "bits": 16,
+      "bytes": 454623232,
+      "shrink_ms": 0,
+      "copy_ms": 2.9665894508361816,
+      "restore_ms": 0,
+      "same": 64,
+      "score_change": 0,
+      "pays_below_gb_per_s": null,
+      "right": true
+    },
+    {
+      "bits": 8,
+      "bytes": 230863360,
+      "shrink_ms": 7.20080041885376,
+      "copy_ms": 3.262960433959961,
+      "restore_ms": 3.1634726524353027,
+      "same": 64,
+      "score_change": 0.17042221128940582,
+      "pays_below_gb_per_s": 20.106824535910356,
+      "right": true
+    },
+    {
+      "bits": 4,
+      "bytes": 117207552,
+      "shrink_ms": 10.047804832458496,
+      "copy_ms": 2.857740879058838,
+      "restore_ms": 5.950685501098633,
+      "same": 54,
+      "score_change": 2.1722538471221924,
+      "pays_below_gb_per_s": 19.64203079549964,
+      "right": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+256 tokens: 28 MB of cache, prefill 31.5 ms
+  GPU to GPU: 1.56 ms
+  GPU to GPU as one tensor: 0.14 ms, 194 GB/s
+  through the host's memory: 10.8 ms, 2.5 GB/s
+  the copy is 4.9 % of the prefill it carries
+1024 tokens: 112 MB of cache, prefill 37.8 ms
+  GPU to GPU: 1.8 ms
+  GPU to GPU as one tensor: 0.46 ms, 236 GB/s
+  through the host's memory: 28.8 ms, 3.8 GB/s
+  the copy is 4.8 % of the prefill it carries
+2048 tokens: 224 MB of cache, prefill 57.3 ms
+  GPU to GPU: 2.02 ms
+  GPU to GPU as one tensor: 0.89 ms, 246 GB/s
+  through the host's memory: 50.0 ms, 4.4 GB/s
+  the copy is 3.5 % of the prefill it carries
+4096 tokens: 448 MB of cache, prefill 114.8 ms
+  GPU to GPU: 2.89 ms
+  GPU to GPU as one tensor: 1.72 ms, 254 GB/s
+  through the host's memory: 91.7 ms, 4.8 GB/s
+  the copy is 2.5 % of the prefill it carries
+8192 tokens: 896 MB of cache, prefill 236.0 ms
+  GPU to GPU: 4.72 ms
+  GPU to GPU as one tensor: 3.41 ms, 257 GB/s
+  through the host's memory: 172.3 ms, 5.1 GB/s
+  the copy is 2.0 % of the prefill it carries
+prefill writes cache at 3.7 GB/s at 8192 tokens

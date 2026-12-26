@@ -1,0 +1,1 @@
+This script needs at least 2 GPUs; this machine has 1.

@@ -1,0 +1,11 @@
+prompt of 3964 tokens; the right answer is shelf 5258
+16 bits, the cache as it is: 434 MB sent in 3.0 ms
+  it answers: ' 5258.\n'
+8 bits: 220 MB sent, shrink 7.2 + copy 3.3 + restore 3.2 = 13.6 ms
+  it answers: ' 5258.\n'
+  same next token on 64 of 64 steps; a score moves by 0.17 on average
+  pays for itself on links slower than 20.1 GB/s
+4 bits: 112 MB sent, shrink 10.0 + copy 2.9 + restore 6.0 = 18.9 ms
+  it answers: ' 7258.\n\n'
+  same next token on 54 of 64 steps; a score moves by 2.172 on average
+  pays for itself on links slower than 19.6 GB/s
