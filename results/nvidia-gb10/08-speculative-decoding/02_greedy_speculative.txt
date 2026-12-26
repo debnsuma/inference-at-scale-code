@@ -1,0 +1,18 @@
+prompt: Explain how a refrigerator keeps food cold.
+round 1 draft guesses ['A', ' refrigerator', ' keeps', ' food']
+  target keeps 4 and writes ' cold'
+round 2 draft guesses [' through', ' a', ' combination', ' of']
+  target keeps 0 and writes ' by'
+round 3 draft guesses [' using', ' **', 'cold', ' energy']
+  target keeps 1 and writes ' a'
+round 4 draft guesses [' refriger', 'ation', ' system', ' that']
+  target keeps 0 and writes ' cooling'
+round 5 draft guesses [' system', ' that', ' removes', ' heat']
+  target keeps 4 and writes ' from'
+round 6 draft guesses [' the', ' food', ' and', ' transfers']
+  target keeps 1 and writes ' interior'
+target passes: 64 alone, 21 with the draft
+guesses kept: 44 of 84
+time: 3139 ms alone, 1876 ms with the draft
+same tokens as the target alone, in 16-bit numbers: 64 of 64
+same tokens as the target alone, in 32-bit numbers: 64 of 64

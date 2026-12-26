@@ -1,0 +1,42 @@
+{
+  "target": "Qwen/Qwen3-4B",
+  "draft": "Qwen/Qwen3-0.6B",
+  "new_tokens": 96,
+  "k": 8,
+  "ngram": 3,
+  "rows": [
+    {
+      "prompt": "edit",
+      "rounds": 62,
+      "matched_rounds": 5,
+      "kept": 34,
+      "tokens_per_pass": 1.5483870967741935,
+      "speedup": 1.5639235578544746,
+      "draft_rounds": 18,
+      "draft_speedup": 2.029950322071766,
+      "same_tokens": 96
+    },
+    {
+      "prompt": "summarise",
+      "rounds": 64,
+      "matched_rounds": 12,
+      "kept": 32,
+      "tokens_per_pass": 1.5,
+      "speedup": 1.5280921660324072,
+      "draft_rounds": 20,
+      "draft_speedup": 1.728456344733499,
+      "same_tokens": 96
+    },
+    {
+      "prompt": "story",
+      "rounds": 96,
+      "matched_rounds": 1,
+      "kept": 0,
+      "tokens_per_pass": 1.0,
+      "speedup": 0.9983658494161073,
+      "draft_rounds": 40,
+      "draft_speedup": 0.8849709711050373,
+      "same_tokens": 96
+    }
+  ]
+}

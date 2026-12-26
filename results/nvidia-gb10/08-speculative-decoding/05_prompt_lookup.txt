@@ -1,0 +1,9 @@
+edit | target passes: 96 alone, 62 with lookup, 18 with the draft model
+  lookup found text to copy in 5 rounds and 34 copied tokens were kept
+  speed-up: 1.56 with lookup, 2.03 with the draft model | same first tokens 96
+summarise | target passes: 96 alone, 64 with lookup, 20 with the draft model
+  lookup found text to copy in 12 rounds and 32 copied tokens were kept
+  speed-up: 1.53 with lookup, 1.73 with the draft model | same first tokens 96
+story | target passes: 96 alone, 96 with lookup, 40 with the draft model
+  lookup found text to copy in 1 rounds and 0 copied tokens were kept
+  speed-up: 1.0 with lookup, 0.88 with the draft model | same first tokens 96

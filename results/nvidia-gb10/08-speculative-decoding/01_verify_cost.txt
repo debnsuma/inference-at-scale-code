@@ -1,0 +1,11 @@
+target Qwen/Qwen3-4B | draft Qwen/Qwen3-0.6B | 512 tokens already in the cache
+1 new tokens: target 49.0 ms | target with a batch of 16 takes 58.5 ms | draft 13.1 ms
+2 new tokens: target 46.1 ms | target with a batch of 16 takes 103.9 ms | draft 13.7 ms
+4 new tokens: target 46.3 ms | target with a batch of 16 takes 106.4 ms | draft 13.7 ms
+8 new tokens: target 46.4 ms | target with a batch of 16 takes 113.5 ms | draft 13.7 ms
+16 new tokens: target 46.9 ms | target with a batch of 16 takes 125.2 ms | draft 13.7 ms
+32 new tokens: target 48.2 ms | target with a batch of 16 takes 152.3 ms | draft 13.8 ms
+one conversation: 16 tokens cost 0.96 times 1 token
+a batch of 16 conversations: 16 tokens each cost 2.14 times 1 token each
+one draft pass costs 0.27 of one target pass
+layers: draft 28 | target 36

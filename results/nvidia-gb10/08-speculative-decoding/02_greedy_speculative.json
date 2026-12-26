@@ -1,0 +1,353 @@
+{
+  "target": "Qwen/Qwen3-4B",
+  "draft": "Qwen/Qwen3-0.6B",
+  "k": 4,
+  "new_tokens": 64,
+  "same_tokens": 64,
+  "same_tokens_32": 64,
+  "tie": null,
+  "alone_ms": 3139.0048029869795,
+  "spec_ms": 1875.610369965434,
+  "draft_ms": 946.0267549753189,
+  "rounds": 21,
+  "kept": 44,
+  "alpha": 0.7719298245614035,
+  "trace": [
+    {
+      "proposed": [
+        "A",
+        " refrigerator",
+        " keeps",
+        " food"
+      ],
+      "target": [
+        "A",
+        " refrigerator",
+        " keeps",
+        " food",
+        " cold"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        " through",
+        " a",
+        " combination",
+        " of"
+      ],
+      "target": [
+        " by",
+        " a",
+        " process",
+        " of",
+        " insulation"
+      ],
+      "accepted": 0
+    },
+    {
+      "proposed": [
+        " using",
+        " **",
+        "cold",
+        " energy"
+      ],
+      "target": [
+        " using",
+        " a",
+        "ref",
+        " air",
+        "**"
+      ],
+      "accepted": 1
+    },
+    {
+      "proposed": [
+        " refriger",
+        "ation",
+        " system",
+        " that"
+      ],
+      "target": [
+        " cooling",
+        "ation",
+        " cycle",
+        " that",
+        " removes"
+      ],
+      "accepted": 0
+    },
+    {
+      "proposed": [
+        " system",
+        " that",
+        " removes",
+        " heat"
+      ],
+      "target": [
+        " system",
+        " that",
+        " removes",
+        " heat",
+        " from"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        " the",
+        " food",
+        " and",
+        " transfers"
+      ],
+      "target": [
+        " the",
+        " interior",
+        " and",
+        " transfers",
+        " it"
+      ],
+      "accepted": 1
+    },
+    {
+      "proposed": [
+        " and",
+        " transfers",
+        " it",
+        " to"
+      ],
+      "target": [
+        " and",
+        " transfers",
+        " it",
+        " to",
+        " the"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        " outside",
+        ".",
+        " Here",
+        "'s"
+      ],
+      "target": [
+        " outside",
+        " environment",
+        " Here",
+        "'s",
+        " a"
+      ],
+      "accepted": 1
+    },
+    {
+      "proposed": [
+        ".",
+        " Here",
+        "'s",
+        " a"
+      ],
+      "target": [
+        ".",
+        " Here",
+        "'s",
+        " a",
+        " step"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        "-by",
+        "-step",
+        " explanation",
+        ":\n\n"
+      ],
+      "target": [
+        "-by",
+        "-step",
+        " explanation",
+        " of",
+        "###"
+      ],
+      "accepted": 3
+    },
+    {
+      "proposed": [
+        " how",
+        " this",
+        " works",
+        ":\n\n"
+      ],
+      "target": [
+        " how",
+        " this",
+        " process",
+        ":\n\n",
+        "---\n\n"
+      ],
+      "accepted": 2
+    },
+    {
+      "proposed": [
+        " works",
+        ":\n\n",
+        "1",
+        "."
+      ],
+      "target": [
+        " works",
+        ":\n\n",
+        "---\n\n",
+        ".",
+        " **"
+      ],
+      "accepted": 2
+    },
+    {
+      "proposed": [
+        "###",
+        " ",
+        "1",
+        "."
+      ],
+      "target": [
+        "###",
+        " ",
+        "1",
+        ".",
+        " **"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        "He",
+        "ating",
+        " the",
+        " Food"
+      ],
+      "target": [
+        "Com",
+        "ating",
+        " the",
+        " Refriger",
+        "**\n"
+      ],
+      "accepted": 0
+    },
+    {
+      "proposed": [
+        "press",
+        "ing",
+        " the",
+        " Refriger"
+      ],
+      "target": [
+        "pressor",
+        "ing",
+        " the",
+        " Refriger",
+        "ant"
+      ],
+      "accepted": 0
+    },
+    {
+      "proposed": [
+        " Function",
+        "**\n",
+        "-",
+        " The"
+      ],
+      "target": [
+        " (",
+        "**\n",
+        "-",
+        " The",
+        " refrigerator"
+      ],
+      "accepted": 0
+    },
+    {
+      "proposed": [
+        "or",
+        " refriger",
+        "ant",
+        " cycle"
+      ],
+      "target": [
+        "Ev",
+        " Com",
+        "ation",
+        " compressor",
+        ")"
+      ],
+      "accepted": 0
+    },
+    {
+      "proposed": [
+        "apor",
+        "ator",
+        ")**",
+        "  \n"
+      ],
+      "target": [
+        "apor",
+        "ator",
+        " and",
+        "  \n",
+        "The"
+      ],
+      "accepted": 2
+    },
+    {
+      "proposed": [
+        " Cond",
+        "enser",
+        ")",
+        "**\n"
+      ],
+      "target": [
+        " Cond",
+        "enser",
+        ")",
+        "**\n",
+        "-"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        " The",
+        " refrigerator",
+        " has",
+        " a"
+      ],
+      "target": [
+        " The",
+        " refrigerator",
+        " has",
+        " a",
+        " **"
+      ],
+      "accepted": 4
+    },
+    {
+      "proposed": [
+        "compress",
+        "or",
+        "**",
+        " that"
+      ],
+      "target": [
+        "compress",
+        "or",
+        "**",
+        " that",
+        " is"
+      ],
+      "accepted": 4
+    }
+  ]
+}
