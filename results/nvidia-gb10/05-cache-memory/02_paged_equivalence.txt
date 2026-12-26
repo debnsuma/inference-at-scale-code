@@ -1,0 +1,11 @@
+pool: 48 blocks of 4 token rows
+shape of K: (2, 48, 4, 4, 16) = (L, blocks, rows, H, d)
+
+sequence A has 44 tokens in 11 blocks: [0, 1, 12, 15, 18, 21, 24, 27, 29, 31, 32]
+sequence B has 35 tokens in 9 blocks: [2, 3, 4, 11, 14, 17, 20, 23, 26]
+sequence C has 52 tokens in 13 blocks: [5, 6, 7, 8, 9, 10, 13, 16, 19, 22, 25, 28, 30]
+
+blocks in use: 33 of 48
+rows holding a token: 131  unfilled rows: 1
+same tokens as one tensor per layer: True
+largest difference between the scores: 8.881784197001252e-16

@@ -1,0 +1,14 @@
+Three sequences in a radix tree: 1 2 3 4 5 6, 1 2 3 4 9 9 and 1 2 7
+[1, 2]
+    [3, 4]
+        [5, 6]
+        [9, 9]
+    [7]
+longest cached prefix of [1, 2, 3, 8]: 3 tokens
+
+211 requests, 180378 prompt tokens in all
+cache of 4000 tokens: block hashes save 46.7 % of prefill, radix tree 45.4 %
+cache of 8000 tokens: block hashes save 55.7 % of prefill, radix tree 56.2 %
+cache of 16000 tokens: block hashes save 66.7 % of prefill, radix tree 66.9 %
+cache of 32000 tokens: block hashes save 92.4 % of prefill, radix tree 93.3 %
+cache of 64000 tokens: block hashes save 92.4 % of prefill, radix tree 93.3 %

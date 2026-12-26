@@ -1,0 +1,15 @@
+262144 token rows, 1500 steps measured
+block size 1: 310 sequences running, 0.0 % of rows unfilled, 827.3 table entries each
+block size 4: 310 sequences running, 0.2 % of rows unfilled, 207.1 table entries each
+block size 16: 308 sequences running, 0.9 % of rows unfilled, 52.1 table entries each
+block size 64: 301 sequences running, 3.6 % of rows unfilled, 13.3 table entries each
+block size 256: 274 sequences running, 13.2 % of rows unfilled, 3.7 table entries each
+block size 1024: 191 sequences running, 39.4 % of rows unfilled, 1.3 table entries each
+
+One attention step in one layer: 16 sequences of 2048 tokens, 8 KV heads of width 128
+one contiguous tensor: 0.837 ms
+gathered, block size 1: 3.39 ms, 4.1 times the contiguous read
+gathered, block size 4: 3.357 ms, 4.0 times the contiguous read
+gathered, block size 16: 3.34 ms, 4.0 times the contiguous read
+gathered, block size 64: 3.347 ms, 4.0 times the contiguous read
+gathered, block size 256: 3.508 ms, 4.2 times the contiguous read

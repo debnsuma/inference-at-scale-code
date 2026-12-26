@@ -1,0 +1,364 @@
+{
+  "block_size": 16,
+  "pool_blocks": 16384,
+  "tiny": [
+    {
+      "step": 1,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "A",
+          "blocks": [
+            0,
+            1
+          ],
+          "rows": 6,
+          "final": 9,
+          "done": false
+        },
+        {
+          "name": "B",
+          "blocks": [
+            2
+          ],
+          "rows": 4,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4
+          ],
+          "rows": 6,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "A",
+          "blocks": [
+            0,
+            1
+          ],
+          "rows": 7,
+          "final": 9,
+          "done": false
+        },
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5
+          ],
+          "rows": 5,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4
+          ],
+          "rows": 7,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "A",
+          "blocks": [
+            0,
+            1
+          ],
+          "rows": 8,
+          "final": 9,
+          "done": false
+        },
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5
+          ],
+          "rows": 6,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4
+          ],
+          "rows": 8,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "A",
+          "blocks": [
+            0,
+            1,
+            6
+          ],
+          "rows": 9,
+          "final": 9,
+          "done": true
+        },
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5
+          ],
+          "rows": 7,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4,
+            7
+          ],
+          "rows": 9,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5
+          ],
+          "rows": 8,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4,
+            7
+          ],
+          "rows": 10,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "D",
+          "blocks": [
+            6,
+            1
+          ],
+          "rows": 8,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5,
+            0
+          ],
+          "rows": 9,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4,
+            7
+          ],
+          "rows": 11,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "D",
+          "blocks": [
+            6,
+            1,
+            8
+          ],
+          "rows": 9,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5,
+            0
+          ],
+          "rows": 10,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "C",
+          "blocks": [
+            3,
+            4,
+            7
+          ],
+          "rows": 12,
+          "final": 12,
+          "done": true
+        },
+        {
+          "name": "D",
+          "blocks": [
+            6,
+            1,
+            8
+          ],
+          "rows": 10,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5,
+            0
+          ],
+          "rows": 11,
+          "final": 12,
+          "done": false
+        },
+        {
+          "name": "D",
+          "blocks": [
+            6,
+            1,
+            8
+          ],
+          "rows": 11,
+          "final": 12,
+          "done": false
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "waiting": [],
+      "sequences": [
+        {
+          "name": "B",
+          "blocks": [
+            2,
+            5,
+            0
+          ],
+          "rows": 12,
+          "final": 12,
+          "done": true
+        },
+        {
+          "name": "D",
+          "blocks": [
+            6,
+            1,
+            8
+          ],
+          "rows": 12,
+          "final": 12,
+          "done": true
+        }
+      ]
+    }
+  ],
+  "slab": {
+    "steps": 6000,
+    "measured": 4000,
+    "completed": 1935,
+    "tokens": 438035,
+    "passes": 0,
+    "preempted": 0,
+    "redone": 0,
+    "waiting": 4000,
+    "waiting_on_gaps": 4000,
+    "prefill_ms": 0,
+    "decode_ms": 0,
+    "mean_running": 109.999,
+    "share": {
+      "data": 0.345767596244812,
+      "coming": 0.07385150146484375,
+      "never": 0.42800837421417237,
+      "slack": 0.0,
+      "free": 0.15237252807617188
+    }
+  },
+  "paged": {
+    "steps": 6000,
+    "measured": 4000,
+    "completed": 5301,
+    "tokens": 1202115,
+    "passes": 0,
+    "preempted": 6,
+    "redone": 4247,
+    "waiting": 4000,
+    "waiting_on_gaps": 0,
+    "prefill_ms": 0,
+    "decode_ms": 0,
+    "mean_running": 301.853,
+    "share": {
+      "data": 0.9700552396774292,
+      "coming": 0.0,
+      "never": 0.0,
+      "slack": 0.00863647174835205,
+      "free": 0.02130828857421875
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "block_size": 16,
+  "pool_blocks": 512,
+  "requests": 600,
+  "tokens": 17419,
+  "same_outputs": true,
+  "sample": 15,
+  "alone_same": true,
+  "slab": {
+    "steps": 788,
+    "measured": 788,
+    "completed": 600,
+    "tokens": 16819,
+    "passes": 1387,
+    "preempted": 0,
+    "redone": 0,
+    "waiting": 672,
+    "waiting_on_gaps": 639,
+    "prefill_ms": 3735.688354965532,
+    "decode_ms": 6468.965352643863,
+    "mean_running": 22.10532994923858,
+    "share": {
+      "data": 0.3097661207170051,
+      "coming": 0.05873425478862627,
+      "never": 0.3512435370895463,
+      "slack": 0.0,
+      "free": 0.28025608740482233
+    },
+    "seconds": 10.28662502199586,
+    "decode_passes": 787,
+    "batch": 21.371029224904703,
+    "ms_per_decode": 8.219778084680893
+  },
+  "paged": {
+    "steps": 373,
+    "measured": 373,
+    "completed": 600,
+    "tokens": 16823,
+    "passes": 975,
+    "preempted": 3,
+    "redone": 158,
+    "waiting": 245,
+    "waiting_on_gaps": 0,
+    "prefill_ms": 3761.926583290915,
+    "decode_ms": 6319.280507916119,
+    "mean_running": 46.71849865951743,
+    "share": {
+      "data": 0.6545655605940014,
+      "coming": 0.0,
+      "never": 0.0,
+      "slack": 0.04279431708696381,
+      "free": 0.30264012231903487
+    },
+    "seconds": 10.14274855700205,
+    "decode_passes": 372,
+    "batch": 45.223118279569896,
+    "ms_per_decode": 16.9873131933229
+  }
+}

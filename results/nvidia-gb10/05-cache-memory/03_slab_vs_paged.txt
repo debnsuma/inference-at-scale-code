@@ -1,0 +1,26 @@
+The same four requests, 12 blocks of 4 rows.
+A sequence gets a new block only when its last one is full.
+
+A: key and value stored  a: allocated, token will come  x: allocated, never used  .: free
+AAAA AAaa BBBB CCCC CCcc .... .... .... .... .... .... ....   step 1, waiting: nobody
+AAAA AAAa BBBB CCCC CCCc Bbbb .... .... .... .... .... ....   step 2, waiting: nobody
+AAAA AAAA BBBB CCCC CCCC BBbb .... .... .... .... .... ....   step 3, waiting: nobody
+AAAA AAAA BBBB CCCC CCCC BBBb Axxx Cccc .... .... .... ....   step 4, waiting: nobody
+.... DDDD BBBB CCCC CCCC BBBB DDDD CCcc .... .... .... ....   step 5, waiting: nobody
+Bbbb DDDD BBBB CCCC CCCC BBBB DDDD CCCc Dddd .... .... ....   step 6, waiting: nobody
+BBbb DDDD BBBB CCCC CCCC BBBB DDDD CCCC DDdd .... .... ....   step 7, waiting: nobody
+BBBb DDDD BBBB .... .... BBBB DDDD .... DDDd .... .... ....   step 8, waiting: nobody
+BBBB DDDD BBBB .... .... BBBB DDDD .... DDDD .... .... ....   step 9, waiting: nobody
+
+262144 token rows and a long line of requests, 4000 steps measured.
+sequences running at once: slab 110  paged 302
+requests completed: slab 1935  paged 5301
+tokens generated: slab 438035  paged 1202115
+rows holding a key and a value: slab 34.6 %  paged 97.0 %
+rows reserved, a token will come: slab 7.4 %  paged 0.0 %
+rows reserved, never used: slab 42.8 %  paged 0.0 %
+rows at the unfilled end of a block: slab 0.0 %  paged 0.9 %
+rows free: slab 15.2 %  paged 2.1 %
+sequences evicted to make room: slab 0  paged 6
+token rows computed twice: slab 0  paged 4247
+Paged allocation kept 2.7 times as many sequences running in the same memory.

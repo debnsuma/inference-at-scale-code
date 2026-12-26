@@ -1,0 +1,31 @@
+Four requests, 48 token rows. A slab holds prompt + limit rows.
+A: prompt 6 + limit 14 = slab of 20 rows. Arrives at step 1 and answers with 3 tokens.
+B: prompt 4 + limit 8 = slab of 12 rows. Arrives at step 1 and answers with 8 tokens.
+C: prompt 6 + limit 10 = slab of 16 rows. Arrives at step 1 and answers with 6 tokens.
+D: prompt 8 + limit 16 = slab of 24 rows. Arrives at step 5 and answers with 4 tokens.
+
+A: key and value stored  a: reserved, token will come  x: reserved, never used  .: free
+AAAA AAaa axxx xxxx xxxx BBBB bbbb bbbb CCCC CCcc cccc xxxx   step 1, waiting: nobody
+AAAA AAAa axxx xxxx xxxx BBBB Bbbb bbbb CCCC CCCc cccc xxxx   step 2, waiting: nobody
+AAAA AAAA axxx xxxx xxxx BBBB BBbb bbbb CCCC CCCC cccc xxxx   step 3, waiting: nobody
+AAAA AAAA Axxx xxxx xxxx BBBB BBBb bbbb CCCC CCCC Cccc xxxx   step 4, waiting: nobody
+.... .... .... .... .... BBBB BBBB bbbb CCCC CCCC CCcc xxxx   step 5, waiting: D
+.... .... .... .... .... BBBB BBBB Bbbb CCCC CCCC CCCc xxxx   step 6, waiting: D
+.... .... .... .... .... BBBB BBBB BBbb CCCC CCCC CCCC xxxx   step 7, waiting: D
+.... .... .... .... .... BBBB BBBB BBBb .... .... .... ....   step 8, waiting: D
+.... .... .... .... .... BBBB BBBB BBBB .... .... .... ....   step 9, waiting: D
+DDDD DDDD dddd xxxx xxxx xxxx .... .... .... .... .... ....   step 10, waiting: nobody
+DDDD DDDD Dddd xxxx xxxx xxxx .... .... .... .... .... ....   step 11, waiting: nobody
+DDDD DDDD DDdd xxxx xxxx xxxx .... .... .... .... .... ....   step 12, waiting: nobody
+DDDD DDDD DDDd xxxx xxxx xxxx .... .... .... .... .... ....   step 13, waiting: nobody
+DDDD DDDD DDDD xxxx xxxx xxxx .... .... .... .... .... ....   step 14, waiting: nobody
+
+262144 token rows: 28 GB of cache at 112 KB per row.
+A long line of requests, 4000 steps measured.
+sequences running at once: 110
+rows holding a key and a value: 34.6 %
+rows reserved, a token will come: 7.4 %
+rows reserved, never used: 42.8 %
+rows free: 15.2 %
+steps on which a request was waiting: 100 %
+of those, steps on which the free rows would have held it in one piece: 100 %

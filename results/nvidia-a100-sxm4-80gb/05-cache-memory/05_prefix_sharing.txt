@@ -1,0 +1,16 @@
+8 users, a shared prefix of 50 tokens, blocks of 16 rows
+table of the prefix: [0, 1, 2, 3] used by [9, 9, 9, 1] tables
+table of user A: [0, 1, 2, 4, 5]
+table of user B: [0, 1, 2, 6, 7, 8]
+table of user C: [0, 1, 2, 9, 10, 11]
+users who copied the half-filled last block of the prefix: 8
+blocks in use with private copies: 49
+blocks in use with the prefix shared: 29
+same answers: True
+
+At full size: a system prompt of 1500 tokens, then 300 tokens of question
+and answer for each user, at 112 KB per token row.
+1 users: private 0.19 GB, shared 0.19 GB. Prompt tokens prefilled: 1500 or 1500
+8 users: private 1.54 GB, shared 0.43 GB. Prompt tokens prefilled: 12000 or 1500
+32 users: private 6.18 GB, shared 1.25 GB. Prompt tokens prefilled: 48000 or 1500
+128 users: private 24.72 GB, shared 4.54 GB. Prompt tokens prefilled: 192000 or 1500

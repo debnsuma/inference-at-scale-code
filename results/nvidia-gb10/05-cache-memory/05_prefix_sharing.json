@@ -1,0 +1,114 @@
+{
+  "block_size": 16,
+  "system": 50,
+  "users": 8,
+  "answer": 24,
+  "prefix_blocks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "prefix_refs": [
+    9,
+    9,
+    9,
+    1
+  ],
+  "tables": [
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8
+    ],
+    [
+      0,
+      1,
+      2,
+      9,
+      10,
+      11
+    ],
+    [
+      0,
+      1,
+      2,
+      12,
+      13,
+      14
+    ],
+    [
+      0,
+      1,
+      2,
+      15,
+      16,
+      17
+    ],
+    [
+      0,
+      1,
+      2,
+      18,
+      19,
+      20
+    ],
+    [
+      0,
+      1,
+      2,
+      21,
+      22,
+      23,
+      24
+    ],
+    [
+      0,
+      1,
+      2,
+      25,
+      26,
+      27,
+      28
+    ]
+  ],
+  "copied": 8,
+  "private_blocks": 49,
+  "shared_blocks": 29,
+  "same_tokens": true,
+  "big_system": 1500,
+  "turn": 300,
+  "row_bytes": 114688,
+  "rows": [
+    {
+      "users": 1,
+      "private_bytes": 207355904,
+      "shared_bytes": 209190912
+    },
+    {
+      "users": 8,
+      "private_bytes": 1658847232,
+      "shared_bytes": 466092032
+    },
+    {
+      "users": 32,
+      "private_bytes": 6635388928,
+      "shared_bytes": 1346895872
+    },
+    {
+      "users": 128,
+      "private_bytes": 26541555712,
+      "shared_bytes": 4870111232
+    }
+  ]
+}

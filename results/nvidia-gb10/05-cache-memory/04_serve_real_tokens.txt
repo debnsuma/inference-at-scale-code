@@ -1,0 +1,16 @@
+pool: 512 blocks of 16 rows. 600 requests, 17419 tokens to generate.
+
+slab: 787 decode passes with 21.4 sequences in each, on average
+slab: 8.22 ms for one decode pass, 6.5 seconds decoding
+slab: 3.7 seconds in prefill, one pass a request
+slab: 10.3 seconds from start to finish, 0 sequences evicted
+
+paged: 372 decode passes with 45.2 sequences in each, on average
+paged: 16.99 ms for one decode pass, 6.3 seconds decoding
+paged: 3.8 seconds in prefill, one pass a request
+paged: 10.1 seconds from start to finish, 3 sequences evicted
+
+every answer identical under both: True
+15 answers identical to generating alone: True
+decode passes, slab / paged: 2.1
+seconds from start to finish, slab / paged: 1.0
