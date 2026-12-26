@@ -1,0 +1,8 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "requests": 32,
+  "library_tpot_ms": 25.78955647589699,
+  "engine_tpot_ms": 27.281648444715145,
+  "same_alone": 31,
+  "same_together": 31
+}

@@ -1,0 +1,335 @@
+{
+  "block": 64,
+  "blocks": 10,
+  "budget": 128,
+  "plan": [
+    [
+      96,
+      4
+    ],
+    [
+      240,
+      3
+    ],
+    [
+      150,
+      3
+    ],
+    [
+      100,
+      2
+    ]
+  ],
+  "frames": [
+    {
+      "decode": [],
+      "prefill": [
+        [
+          0,
+          96
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "free": 1,
+      "requests": [
+        {
+          "state": "decode",
+          "cached": 96,
+          "written": 1,
+          "blocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "state": "prefill",
+          "cached": 32,
+          "written": 0,
+          "blocks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "state": "prefill",
+          "cached": 0,
+          "written": 0,
+          "blocks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "state": "waiting",
+          "cached": 0,
+          "written": 0,
+          "blocks": []
+        }
+      ]
+    },
+    {
+      "decode": [
+        0
+      ],
+      "prefill": [
+        [
+          1,
+          127
+        ]
+      ],
+      "free": 1,
+      "requests": [
+        {
+          "state": "decode",
+          "cached": 96,
+          "written": 2,
+          "blocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "state": "prefill",
+          "cached": 159,
+          "written": 0,
+          "blocks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "state": "prefill",
+          "cached": 0,
+          "written": 0,
+          "blocks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "state": "waiting",
+          "cached": 0,
+          "written": 0,
+          "blocks": []
+        }
+      ]
+    },
+    {
+      "decode": [
+        0
+      ],
+      "prefill": [
+        [
+          1,
+          81
+        ],
+        [
+          2,
+          46
+        ]
+      ],
+      "free": 1,
+      "requests": [
+        {
+          "state": "decode",
+          "cached": 96,
+          "written": 3,
+          "blocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "state": "decode",
+          "cached": 240,
+          "written": 1,
+          "blocks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "state": "prefill",
+          "cached": 46,
+          "written": 0,
+          "blocks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "state": "waiting",
+          "cached": 0,
+          "written": 0,
+          "blocks": []
+        }
+      ]
+    },
+    {
+      "decode": [
+        0,
+        1
+      ],
+      "prefill": [
+        [
+          2,
+          104
+        ]
+      ],
+      "free": 3,
+      "requests": [
+        {
+          "state": "done",
+          "cached": 96,
+          "written": 4,
+          "blocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "state": "decode",
+          "cached": 240,
+          "written": 2,
+          "blocks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "state": "decode",
+          "cached": 150,
+          "written": 1,
+          "blocks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "state": "waiting",
+          "cached": 0,
+          "written": 0,
+          "blocks": []
+        }
+      ]
+    },
+    {
+      "decode": [
+        1,
+        2
+      ],
+      "prefill": [
+        [
+          3,
+          100
+        ]
+      ],
+      "free": 5,
+      "requests": [
+        {
+          "state": "done",
+          "cached": 96,
+          "written": 4,
+          "blocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "state": "done",
+          "cached": 240,
+          "written": 3,
+          "blocks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "state": "decode",
+          "cached": 150,
+          "written": 2,
+          "blocks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "state": "decode",
+          "cached": 100,
+          "written": 1,
+          "blocks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "decode": [
+        2,
+        3
+      ],
+      "prefill": [],
+      "free": 10,
+      "requests": [
+        {
+          "state": "done",
+          "cached": 96,
+          "written": 4,
+          "blocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "state": "done",
+          "cached": 240,
+          "written": 3,
+          "blocks": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "state": "done",
+          "cached": 150,
+          "written": 3,
+          "blocks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "state": "done",
+          "cached": 100,
+          "written": 2,
+          "blocks": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

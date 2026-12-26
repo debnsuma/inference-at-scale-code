@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "questions": [
+    "In one sentence, why is the sky blue?",
+    "Name three prime numbers.",
+    "In one sentence, what does a cache do?"
+  ],
+  "answers": [
+    "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of light, such as blue, more efficiently than longer wavelengths, a phenomenon known as Rayleigh scattering.",
+    "Three prime numbers are:\n\n1. 2  \n2. 3  \n3. 5  \n\nThese are the first three prime numbers in the sequence of prime numbers.",
+    "A cache stores copies of data to speed up access to frequently used information."
+  ],
+  "ttft_ms": [
+    27.238214010139927,
+    53.5282330121845,
+    48.33984902361407
+  ],
+  "tokens": [
+    36,
+    35,
+    16
+  ],
+  "steps": 37
+}

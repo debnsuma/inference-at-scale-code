@@ -1,0 +1,5 @@
+32 requests, each answered three ways
+library, one at a time: 27.3 ms per token
+engine, one at a time: 27.2 ms per token
+answers identical to the library's, engine one at a time: 32 of 32
+answers identical to the library's, engine with all together: 32 of 32

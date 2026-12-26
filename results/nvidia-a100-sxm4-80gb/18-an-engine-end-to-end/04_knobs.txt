@@ -1,0 +1,18 @@
+64 requests, 12 per second
+
+knob: max_running
+  4  throughput: 114 tokens/s  TTFT p95: 10544 ms  TPOT: 32.6 ms  worst pause: 87 ms  good: 20 %  most at once: 4
+  16  throughput: 273 tokens/s  TTFT p95: 1045 ms  TPOT: 44.4 ms  worst pause: 117 ms  good: 100 %  most at once: 16
+  32  throughput: 304 tokens/s  TTFT p95: 440 ms  TPOT: 52.0 ms  worst pause: 205 ms  good: 100 %  most at once: 29
+  64  throughput: 304 tokens/s  TTFT p95: 431 ms  TPOT: 52.4 ms  worst pause: 206 ms  good: 100 %  most at once: 29
+
+knob: token_budget
+  128  throughput: 162 tokens/s  TTFT p95: 5710 ms  TPOT: 64.2 ms  worst pause: 120 ms  good: 20 %  most at once: 19
+  512  throughput: 304 tokens/s  TTFT p95: 431 ms  TPOT: 52.4 ms  worst pause: 206 ms  good: 100 %  most at once: 29
+  2048  throughput: 304 tokens/s  TTFT p95: 164 ms  TPOT: 44.4 ms  worst pause: 129 ms  good: 100 %  most at once: 25
+  inf  throughput: 303 tokens/s  TTFT p95: 161 ms  TPOT: 44.2 ms  worst pause: 129 ms  good: 100 %  most at once: 25
+
+knob: block
+  16  throughput: 304 tokens/s  TTFT p95: 431 ms  TPOT: 52.4 ms  worst pause: 206 ms  good: 100 %  most at once: 29
+  256  throughput: 306 tokens/s  TTFT p95: 464 ms  TPOT: 50.9 ms  worst pause: 201 ms  good: 100 %  most at once: 29
+  4096  throughput: 192 tokens/s  TTFT p95: 3873 ms  TPOT: 35.9 ms  worst pause: 114 ms  good: 42 %  most at once: 8

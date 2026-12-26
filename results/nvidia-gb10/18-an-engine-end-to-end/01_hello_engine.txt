@@ -1,0 +1,32 @@
+27 ms  user 0 'The'
+55 ms  user 0 ' sky'
+104 ms  user 0 ' appears'
+104 ms  user 1 'Three'
+148 ms  user 0 ' blue'
+148 ms  user 1 ' prime'
+148 ms  user 2 'A'
+171 ms  user 0 ' because'
+171 ms  user 1 ' numbers'
+171 ms  user 2 ' cache'
+193 ms  user 1 ' are'
+193 ms  user 2 ' stores'
+215 ms  user 1 ':\n\n'
+215 ms  user 2 ' copies'
+236 ms  user 2 ' of'
+
+user 0 asked: In one sentence, why is the sky blue?
+  answer: The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of light, such as blue, more efficiently than longer wavelengths, a phenomenon known as Rayleigh scattering.
+  first token after 27 ms, 36 tokens
+user 1 asked: Name three prime numbers.
+  answer: Three prime numbers are:
+
+1. 2  
+2. 3  
+3. 5  
+
+These are the first three prime numbers in the sequence of prime numbers.
+  first token after 54 ms, 35 tokens
+user 2 asked: In one sentence, what does a cache do?
+  answer: A cache stores copies of data to speed up access to frequently used information.
+  first token after 48 ms, 16 tokens
+steps of the engine: 37

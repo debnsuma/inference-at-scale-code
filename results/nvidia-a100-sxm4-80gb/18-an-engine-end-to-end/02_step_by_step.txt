@@ -1,0 +1,13 @@
+A has a prompt of 96 tokens and writes 4 so it needs 2 blocks
+B has a prompt of 240 tokens and writes 3 so it needs 4 blocks
+C has a prompt of 150 tokens and writes 3 so it needs 3 blocks
+D has a prompt of 100 tokens and writes 2 so it needs 2 blocks
+
+step 1  wrote: -  read: A 96, B 32  waiting: D  free blocks: 1
+step 2  wrote: A  read: B 127  waiting: D  free blocks: 1
+step 3  wrote: A  read: B 81, C 46  waiting: D  free blocks: 1
+step 4  wrote: AB  read: C 104  waiting: D  free blocks: 3
+step 5  wrote: BC  read: D 100  waiting: -  free blocks: 5
+step 6  wrote: CD  read: -  waiting: -  free blocks: 10
+
+requests done: 4 of 4  free blocks: 10 of 10
