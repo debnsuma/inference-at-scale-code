@@ -1,0 +1,26 @@
+matrix: model.layers.13.mlp.down_proj (2048, 6144) | 12.6 million weights
+a typical weight: 0.0204 | largest in the matrix: 0.973
+largest entry of a row: from 0.057 to 0.973 | middle row: 0.149
+
+8 bits, one step for the matrix
+  symmetric: weight error 6.77 %, output error 7.66 %, stored as zero 10 %
+  asymmetric: weight error 5.79 %, output error 6.53 %, stored as zero 9 %
+
+8 bits, a step per row
+  symmetric: weight error 1.1 %, output error 1.24 %, stored as zero 2 %
+  asymmetric: weight error 1.02 %, output error 1.15 %, stored as zero 2 %
+
+4 bits, one step for the matrix
+  symmetric: weight error 91.64 %, output error 92.59 %, stored as zero 96 %
+  asymmetric: weight error 83.26 %, output error 86.34 %, stored as zero 91 %
+
+4 bits, a step per row
+  symmetric: weight error 19.91 %, output error 22.51 %, stored as zero 29 %
+  asymmetric: weight error 17.29 %, output error 19.59 %, stored as zero 25 %
+
+4 bits, a step per row, symmetric, covering part of each row's range
+  1.0 of the range: weight error 19.91 %, output error 22.51 %
+  0.8 of the range: weight error 16.04 %, output error 18.04 %
+  0.6 of the range: weight error 13.42 %, output error 14.38 %
+  0.4 of the range: weight error 19.21 %, output error 17.25 %
+  0.2 of the range: weight error 44.84 %, output error 40.76 %

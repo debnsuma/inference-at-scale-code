@@ -1,0 +1,66 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 591,
+  "matrices": 196,
+  "weights_in_blocks": 1409286144,
+  "weights": 1720574976,
+  "base_perplexity": 20.42434310913086,
+  "perplexity_32": 20.298383712768555,
+  "changed_32": 0.02711864374577999,
+  "rows": [
+    {
+      "label": "8-bit, one step per matrix",
+      "bits": 8,
+      "perplexity": 20.431196212768555,
+      "changed": 0.11186440289020538
+    },
+    {
+      "label": "8-bit, a step per row",
+      "bits": 8.01,
+      "perplexity": 20.197378158569336,
+      "changed": 0.03220339119434357
+    },
+    {
+      "label": "8-bit float, scaled per row",
+      "bits": 8.01,
+      "perplexity": 20.2667179107666,
+      "changed": 0.06440678238868713
+    },
+    {
+      "label": "4-bit, one step per matrix",
+      "bits": 4,
+      "perplexity": 8747560.0,
+      "changed": 1.0
+    },
+    {
+      "label": "4-bit, a step per row",
+      "bits": 4.01,
+      "perplexity": 35.98097610473633,
+      "changed": 0.40847456455230713
+    },
+    {
+      "label": "4-bit, a step per row, asymmetric",
+      "bits": 4.02,
+      "perplexity": 33.09461212158203,
+      "changed": 0.34067797660827637
+    },
+    {
+      "label": "4-bit, a step per 128 weights",
+      "bits": 4.125,
+      "perplexity": 24.946998596191406,
+      "changed": 0.2542372941970825
+    },
+    {
+      "label": "4-bit, a step per 128, asymmetric",
+      "bits": 4.25,
+      "perplexity": 24.7081241607666,
+      "changed": 0.2474576234817505
+    },
+    {
+      "label": "3-bit, a step per 128, asymmetric",
+      "bits": 3.25,
+      "perplexity": 78.81475830078125,
+      "changed": 0.5203389525413513
+    }
+  ]
+}

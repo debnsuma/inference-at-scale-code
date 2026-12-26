@@ -1,0 +1,17 @@
+after the gate: smallest -0.28 largest 9.08
+  8 bits, symmetric: 110 levels used, error 3.6 %
+  8 bits, asymmetric: 199 levels used, error 2.01 %
+  4 bits, symmetric: 8 levels used, error 47.27 %
+  4 bits, asymmetric: 16 levels used, error 36.08 %
+
+input of down_proj, 8 bits: this text spans -21.7 to 17.6
+the calibration text spanned -19.4 to 15.3
+  dynamic, one range per call: input error 10.03 %, output error 11.34 %
+  dynamic, one range per token: input error 3.31 %, output error 3.74 %
+  static, the extremes of the calibration text: input error 8.92 %, output error 10.05 %
+  static, 99.99% of the calibration text: input error 8.61 %, output error 8.81 %
+
+integer multiply: the largest running total was 36463
+  (an 8-bit integer holds up to 127, a 32-bit one up to about 2.1 billion)
+  against the same rounded numbers multiplied as floats: differs by 0.0001 %
+  against the exact output: error 11.41 %

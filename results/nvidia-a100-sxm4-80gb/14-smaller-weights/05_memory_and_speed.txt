@@ -1,0 +1,13 @@
+32-bit float: 6.41 GB of weights, 6.41 GB in use on the GPU
+  decode: 26.3 ms per token, 38 tokens per second | prefill of 1024 tokens: 231 ms
+16-bit float: 3.2 GB of weights, 3.21 GB in use on the GPU
+  decode: 29.0 ms per token, 34 tokens per second | prefill of 1024 tokens: 33 ms
+8-bit integer: 1.89 GB of weights, 1.89 GB in use on the GPU
+  decode: 35.2 ms per token, 28 tokens per second | prefill of 1024 tokens: 44 ms
+4-bit integer: 1.24 GB of weights, 1.24 GB in use on the GPU
+  decode: 51.4 ms per token, 19 tokens per second | prefill of 1024 tokens: 56 ms
+
+32-bit float: the first 0 of 24 tokens are the ones the 16-bit model wrote
+16-bit float: the first 24 of 24 tokens are the ones the 16-bit model wrote
+8-bit integer: the first 24 of 24 tokens are the ones the 16-bit model wrote
+4-bit integer: the first 0 of 24 tokens are the ones the 16-bit model wrote

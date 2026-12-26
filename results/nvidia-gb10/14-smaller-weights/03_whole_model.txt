@@ -1,0 +1,14 @@
+model: Qwen/Qwen3-1.7B with 1.72 billion weights
+196 weight matrices inside the blocks hold 1.41 billion of them
+text of 591 tokens | 16-bit weights: perplexity 20.31
+the same weights, arithmetic in 32 bits: perplexity 20.3 | choices changed: 2.5 %
+
+8-bit, one step per matrix (8 bits): perplexity 20.51, choices changed 11.9 %
+8-bit, a step per row (8.01 bits): perplexity 20.34, choices changed 2.9 %
+8-bit float, scaled per row (8.01 bits): perplexity 20.23, choices changed 5.6 %
+4-bit, one step per matrix (4 bits): perplexity 11412625.0, choices changed 100.0 %
+4-bit, a step per row (4.01 bits): perplexity 36.25, choices changed 40.5 %
+4-bit, a step per row, asymmetric (4.02 bits): perplexity 33.05, choices changed 34.6 %
+4-bit, a step per 128 weights (4.12 bits): perplexity 25.05, choices changed 25.6 %
+4-bit, a step per 128, asymmetric (4.25 bits): perplexity 24.68, choices changed 24.4 %
+3-bit, a step per 128, asymmetric (3.25 bits): perplexity 78.14, choices changed 51.2 %

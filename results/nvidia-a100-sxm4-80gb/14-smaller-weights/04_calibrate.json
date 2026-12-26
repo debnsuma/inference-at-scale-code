@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 591,
+  "calibration_tokens": 349,
+  "base_perplexity": 20.42434310913086,
+  "rows": [
+    {
+      "bits": 4,
+      "label": "full range",
+      "perplexity": 35.99229431152344,
+      "changed": 0.41016948223114014,
+      "mean_clip": 1.0
+    },
+    {
+      "bits": 4,
+      "label": "clip chosen without data",
+      "perplexity": 1598.0084228515625,
+      "changed": 0.5830508470535278,
+      "mean_clip": 0.6539546710496046
+    },
+    {
+      "bits": 4,
+      "label": "clip chosen with calibration",
+      "perplexity": 24.601394653320312,
+      "changed": 0.24576270580291748,
+      "mean_clip": 0.6582406692358912
+    },
+    {
+      "bits": 3,
+      "label": "full range",
+      "perplexity": 378974.59375,
+      "changed": 0.993220329284668,
+      "mean_clip": 1.0
+    },
+    {
+      "bits": 3,
+      "label": "clip chosen without data",
+      "perplexity": 2968788.75,
+      "changed": 0.989830493927002,
+      "mean_clip": 0.5078001338608411
+    },
+    {
+      "bits": 3,
+      "label": "clip chosen with calibration",
+      "perplexity": 96.69473266601562,
+      "changed": 0.5322033762931824,
+      "mean_clip": 0.5113777098607044
+    }
+  ]
+}

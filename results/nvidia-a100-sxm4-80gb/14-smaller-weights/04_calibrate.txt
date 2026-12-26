@@ -1,0 +1,12 @@
+calibration text: 349 tokens | scored on 591 tokens of other text
+16-bit weights: perplexity 20.42
+
+4 bits, a step per row
+  full range (average 1.0): perplexity 36.0, choices changed 41.0 %
+  clip chosen without data (average 0.65): perplexity 1598.0, choices changed 58.3 %
+  clip chosen with calibration (average 0.66): perplexity 24.6, choices changed 24.6 %
+
+3 bits, a step per row
+  full range (average 1.0): perplexity 378974.6, choices changed 99.3 %
+  clip chosen without data (average 0.51): perplexity 2968788.8, choices changed 99.0 %
+  clip chosen with calibration (average 0.51): perplexity 96.7, choices changed 53.2 %

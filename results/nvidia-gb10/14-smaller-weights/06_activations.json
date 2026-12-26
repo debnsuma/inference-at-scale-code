@@ -1,0 +1,60 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "layer": 13,
+  "gate_range": [
+    -0.27846458554267883,
+    9.119380950927734
+  ],
+  "one_sided": [
+    {
+      "bits": 8,
+      "symmetric": true,
+      "error": 0.03642750158905983,
+      "levels_used": 110
+    },
+    {
+      "bits": 8,
+      "symmetric": false,
+      "error": 0.020245367661118507,
+      "levels_used": 198
+    },
+    {
+      "bits": 4,
+      "symmetric": true,
+      "error": 0.4737354815006256,
+      "levels_used": 8
+    },
+    {
+      "bits": 4,
+      "symmetric": false,
+      "error": 0.36114370822906494,
+      "levels_used": 16
+    }
+  ],
+  "ranges": [
+    {
+      "label": "dynamic, one range per call",
+      "input_error": 0.09825363755226135,
+      "output_error": 0.11118901520967484
+    },
+    {
+      "label": "dynamic, one range per token",
+      "input_error": 0.033070676028728485,
+      "output_error": 0.03744522109627724
+    },
+    {
+      "label": "static, the extremes of the calibration text",
+      "input_error": 0.08905381709337234,
+      "output_error": 0.10048285871744156
+    },
+    {
+      "label": "static, 99.99% of the calibration text",
+      "input_error": 0.08575563877820969,
+      "output_error": 0.08775921911001205
+    }
+  ],
+  "largest_total": 36775,
+  "int_vs_float": 4.6139598453009967e-07,
+  "int_error": 0.11191736161708832,
+  "tokens": 590
+}

@@ -1,0 +1,17 @@
+levels from zero to the largest value: 8-bit integer 128 | 8-bit float 117
+share of the weights: small 25.2 %, medium 51.5 %, large 23.3 %
+
+8-bit integer, a step per row: error 1.1 % of the matrix, 1.6 % stored as zero
+   small (under 1/16 of the row's largest) weights are off by 6.49 % of their own size
+   medium weights are off by 1.38 % of their own size
+   large (over 1/4) weights are off by 0.53 % of their own size
+
+8-bit float, no scale at all: error 2.85 % of the matrix, 2.7 % stored as zero
+   small (under 1/16 of the row's largest) weights are off by 9.99 % of their own size
+   medium weights are off by 2.59 % of their own size
+   large (over 1/4) weights are off by 2.24 % of their own size
+
+8-bit float, scaled per row: error 2.64 % of the matrix, 0.0 % stored as zero
+   small (under 1/16 of the row's largest) weights are off by 2.23 % of their own size
+   medium weights are off by 2.24 % of their own size
+   large (over 1/4) weights are off by 2.25 % of their own size

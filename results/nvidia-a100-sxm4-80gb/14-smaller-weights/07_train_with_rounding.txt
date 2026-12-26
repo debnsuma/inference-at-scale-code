@@ -1,0 +1,4 @@
+trained in floats: picks the teacher's class 78.6 % of the time
+4 bits: rounded after training 77.9 % | trained with rounding 78.4 %
+3 bits: rounded after training 74.5 % | trained with rounding 76.9 %
+2 bits: rounded after training 46.8 % | trained with rounding 70.5 %
