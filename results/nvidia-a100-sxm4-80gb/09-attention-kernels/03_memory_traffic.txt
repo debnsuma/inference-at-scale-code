@@ -1,7 +1,7 @@
 S = 8192  d = 128
 plain attention moves 520 MB for one head
-fast memory of 16 KB: tile of 15 rows, tiled attention moves 2192 MB, plain / tiled = 0.24
-fast memory of 64 KB: tile of 57 rows, tiled attention moves 580 MB, plain / tiled = 0.9
-fast memory of 256 KB: tile of 186 rows, tiled attention moves 184 MB, plain / tiled = 2.83
-fast memory of 1024 KB: tile of 511 rows, tiled attention moves 72 MB, plain / tiled = 7.22
-fast memory of 4096 KB: tile of 1213 rows, tiled attention moves 32 MB, plain / tiled = 16.25
+fast memory 16 KB: tiles of 15 rows, tiled moves 2192 MB, plain / tiled = 0.24
+fast memory 64 KB: tiles of 57 rows, tiled moves 580 MB, plain / tiled = 0.9
+fast memory 256 KB: tiles of 186 rows, tiled moves 184 MB, plain / tiled = 2.83
+fast memory 1024 KB: tiles of 511 rows, tiled moves 72 MB, plain / tiled = 7.22
+fast memory 4096 KB: tiles of 1213 rows, tiled moves 32 MB, plain / tiled = 16.25
