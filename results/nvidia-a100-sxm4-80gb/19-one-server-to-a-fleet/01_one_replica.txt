@@ -1,0 +1,16 @@
+model: Qwen/Qwen3-1.7B with 3.2 GB of weights
+cold start, one stage after another
+  read the weights into memory: 1.7 s
+  copy them to the GPU: 3.1 s
+  answer the first request: 0.9 s
+  from nothing to the first answer: 5.7 s
+
+a request: 8000 prefix tokens, 24 new tokens, 12 generated
+prefix not on this replica (miss)
+  first token after 257 ms, done after 561 ms
+prefix kept from an earlier request (hit)
+  first token after 32 ms, done after 337 ms
+one replica, one request at a time, can finish
+   1.8 requests a second if every request is a miss
+   3.0 requests a second if every request is a hit
+a cold start costs as much time as 17 answered requests

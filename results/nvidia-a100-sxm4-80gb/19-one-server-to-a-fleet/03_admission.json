@@ -1,0 +1,51 @@
+{
+  "replicas": 8,
+  "seconds": 15,
+  "slo_s": 1.0,
+  "queue_limit": 1,
+  "share": 0.15,
+  "cost_tokens": 8036,
+  "quiet_requests": 173,
+  "noisy_requests": 335,
+  "runs": [
+    {
+      "door": "open door",
+      "ordinary": {
+        "requests": 173,
+        "rejected": 0,
+        "ttft_p50_ms": 5008.3725564653005,
+        "ttft_p99_ms": 10372.582833089777,
+        "hit_rate": 0.5317919075144508,
+        "good_share": 0.057803468208092484,
+        "goodput": 0.670939809239156
+      },
+      "noisy_refused": 0.0
+    },
+    {
+      "door": "queue limit",
+      "ordinary": {
+        "requests": 173,
+        "rejected": 80,
+        "ttft_p50_ms": 257.89396963879517,
+        "ttft_p99_ms": 825.7547658801869,
+        "hit_rate": 0.4946236559139785,
+        "good_share": 0.5375722543352601,
+        "goodput": 6.23974022592415
+      },
+      "noisy_refused": 0.4626865671641791
+    },
+    {
+      "door": "token allowance",
+      "ordinary": {
+        "requests": 173,
+        "rejected": 0,
+        "ttft_p50_ms": 261.0048070432942,
+        "ttft_p99_ms": 814.4799775504819,
+        "hit_rate": 0.6242774566473989,
+        "good_share": 0.9942196531791907,
+        "goodput": 11.540164718913482
+      },
+      "noisy_refused": 0.8328358208955224
+    }
+  ]
+}

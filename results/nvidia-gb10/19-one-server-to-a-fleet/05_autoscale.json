@@ -1,0 +1,54 @@
+{
+  "service_s": 0.4610948008019477,
+  "cold_s": 21.31773394299671,
+  "new_machine_s": 120,
+  "timeout_s": 10,
+  "busy_target": 0.7,
+  "most": 16,
+  "calm_rate": 2.6025016936060212,
+  "surge_at": 60,
+  "slo_s": 1.0,
+  "requests": 3231,
+  "rows": [
+    {
+      "case": "spare replicas already warm",
+      "cold_s": 0.0,
+      "attempts": 3231,
+      "late_share": 0.0018570102135561746,
+      "worst_wait_s": 1.312077465928013,
+      "bad_seconds": 3.9875111026124017,
+      "wasted": 0,
+      "replicas_at_end": 10
+    },
+    {
+      "case": "weights on local disk",
+      "cold_s": 21.31773394299671,
+      "attempts": 3231,
+      "late_share": 0.08418446301454657,
+      "worst_wait_s": 9.303136918830532,
+      "bad_seconds": 29.1298207402955,
+      "wasted": 0,
+      "replicas_at_end": 16
+    },
+    {
+      "case": "a new machine each time",
+      "cold_s": 141.3177339429967,
+      "attempts": 3231,
+      "late_share": 0.5484370164035902,
+      "worst_wait_s": 73.36693034079505,
+      "bad_seconds": 173.96381406684912,
+      "wasted": 0,
+      "replicas_at_end": 16
+    },
+    {
+      "case": "a new machine, impatient clients",
+      "cold_s": 141.3177339429967,
+      "attempts": 9265,
+      "late_share": 0.9834862385321101,
+      "worst_wait_s": 105.25906791982213,
+      "bad_seconds": 319.8918564209127,
+      "wasted": 9051,
+      "replicas_at_end": 16
+    }
+  ]
+}

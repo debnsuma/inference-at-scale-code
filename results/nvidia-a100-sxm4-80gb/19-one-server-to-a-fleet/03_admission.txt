@@ -1,0 +1,13 @@
+173 requests from 24 ordinary tenants and 335 from one noisy tenant, in 15 s
+
+open door
+  ordinary tenants: p99 first token 10373 ms, 6 % answered within 1.0 s, 0 refused
+  noisy tenant: 0 % of its requests refused
+
+queue limit
+  ordinary tenants: p99 first token 826 ms, 54 % answered within 1.0 s, 80 refused
+  noisy tenant: 46 % of its requests refused
+
+token allowance
+  ordinary tenants: p99 first token 814 ms, 99 % answered within 1.0 s, 0 refused
+  noisy tenant: 83 % of its requests refused

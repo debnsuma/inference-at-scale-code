@@ -1,0 +1,22 @@
+measured: a request takes 333 ms and a replica starts in 5.8 s
+simulated: 4473 requests, 3.6 a second, then 14.4 a second from second 60
+
+spare replicas already warm (a replica is useful 0.0 s after it is ordered)
+  late: 0 % of requests, the worst waited 0.8 s
+  users were still waiting too long 0 s after the surge began
+  replicas at the end: 10  answers computed for nobody: 0
+
+weights on local disk (a replica is useful 5.8 s after it is ordered)
+  late: 2 % of requests, the worst waited 1.8 s
+  users were still waiting too long 11 s after the surge began
+  replicas at the end: 16  answers computed for nobody: 0
+
+a new machine each time (a replica is useful 125.8 s after it is ordered)
+  late: 49 % of requests, the worst waited 66.5 s
+  users were still waiting too long 156 s after the surge began
+  replicas at the end: 16  answers computed for nobody: 0
+
+a new machine, impatient clients (a replica is useful 125.8 s after it is ordered)
+  late: 98 % of requests, the worst waited 93.7 s
+  users were still waiting too long 320 s after the surge began
+  replicas at the end: 16  answers computed for nobody: 12468

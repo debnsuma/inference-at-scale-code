@@ -1,0 +1,54 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "dollars_per_gpu_hour": 2.0,
+  "context": 1000,
+  "batches": [
+    {
+      "batch": 1,
+      "tokens_per_s": 33.95862394740441,
+      "dollars_per_million": 16.359778194075464
+    },
+    {
+      "batch": 8,
+      "tokens_per_s": 253.1701476268673,
+      "dollars_per_million": 2.1943959853211306
+    },
+    {
+      "batch": 32,
+      "tokens_per_s": 454.74019429171045,
+      "dollars_per_million": 1.221698812925196
+    }
+  ],
+  "busy": [
+    {
+      "busy": 0.5,
+      "cost_factor": 2.0,
+      "p99_wait_n1": 3.320708927220039,
+      "p99_wait_n8": 0.2922372533980706
+    },
+    {
+      "busy": 0.7,
+      "cost_factor": 1.4285714285714286,
+      "p99_wait_n1": 5.846002253487313,
+      "p99_wait_n8": 0.6071245967164032
+    },
+    {
+      "busy": 0.8,
+      "cost_factor": 1.25,
+      "p99_wait_n1": 8.824233259190805,
+      "p99_wait_n8": 1.005121603065163
+    },
+    {
+      "busy": 0.9,
+      "cost_factor": 1.1111111111111112,
+      "p99_wait_n1": 18.782246179482172,
+      "p99_wait_n8": 2.224601592842646
+    }
+  ],
+  "plan": {
+    "peak": 100,
+    "service_s": 0.25,
+    "replicas": 36,
+    "dollars_per_day": 1728.0
+  }
+}
