@@ -1,0 +1,43 @@
+{
+  "S": 8192,
+  "d": 128,
+  "bytes_per_value": 2,
+  "plain_bytes": 545259520,
+  "rows": [
+    {
+      "fast_kb": 16,
+      "tile": 15,
+      "tiled_bytes": 2298478592,
+      "formula_bytes": 2294843528.5333333,
+      "ratio": 0.23722627737226276
+    },
+    {
+      "fast_kb": 64,
+      "tile": 57,
+      "tiled_bytes": 608174080,
+      "formula_bytes": 606996731.5087719,
+      "ratio": 0.896551724137931
+    },
+    {
+      "fast_kb": 256,
+      "tile": 186,
+      "tiled_bytes": 192937984,
+      "formula_bytes": 188924080.17204303,
+      "ratio": 2.8260869565217392
+    },
+    {
+      "fast_kb": 1024,
+      "tile": 511,
+      "tiled_bytes": 75497472,
+      "formula_bytes": 71434496.50097847,
+      "ratio": 7.222222222222222
+    },
+    {
+      "fast_kb": 4096,
+      "tile": 1213,
+      "tiled_bytes": 33554432,
+      "formula_bytes": 32520551.624072548,
+      "ratio": 16.25
+    }
+  ]
+}

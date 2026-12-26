@@ -1,0 +1,6 @@
+plain attention holds 262144 scores at once
+tile of 256 holds 65536 scores at once, largest difference 1.2212453270876722e-15
+tile of 64 holds 4096 scores at once, largest difference 9.992007221626409e-16
+tile of 16 holds 256 scores at once, largest difference 1.1102230246251565e-15
+tile of 7 holds 49 scores at once, largest difference 8.881784197001252e-16
+in 32-bit floats, tile of 64: largest difference 5.960464477539062e-07

@@ -1,0 +1,96 @@
+{
+  "H": 16,
+  "d": 128,
+  "tile": 1024,
+  "dtype": "bfloat16",
+  "rows": [
+    {
+      "S": 512,
+      "table_bytes": 8388608,
+      "inputs_bytes": 6291456,
+      "kernel_ms": 0.07792888209223747,
+      "kernel_bytes": 19039232,
+      "tiled_ms": 0.4751342348754406,
+      "tiled_bytes": 34017280,
+      "tiled_gap": 0.015625,
+      "plain_ms": 0.21642399951815605,
+      "plain_bytes": 27656192,
+      "plain_gap": 0.015625
+    },
+    {
+      "S": 1024,
+      "table_bytes": 33554432,
+      "inputs_bytes": 12582912,
+      "kernel_ms": 0.10577309876680374,
+      "kernel_bytes": 4260864,
+      "tiled_ms": 0.7083569653332233,
+      "tiled_bytes": 110239744,
+      "tiled_gap": 0.0234375,
+      "plain_ms": 0.4428769461810589,
+      "plain_bytes": 80871424,
+      "plain_gap": 0.015625
+    },
+    {
+      "S": 2048,
+      "table_bytes": 134217728,
+      "inputs_bytes": 25165824,
+      "kernel_ms": 0.21923286840319633,
+      "kernel_bytes": 8520704,
+      "tiled_ms": 1.8211929127573967,
+      "tiled_bytes": 147996672,
+      "tiled_gap": 0.015625,
+      "plain_ms": 1.4871149323880672,
+      "plain_bytes": 289538048,
+      "plain_gap": 0.015625
+    },
+    {
+      "S": 4096,
+      "table_bytes": 536870912,
+      "inputs_bytes": 50331648,
+      "kernel_ms": 0.5885958671569824,
+      "kernel_bytes": 17040384,
+      "tiled_ms": 5.682629998773336,
+      "tiled_bytes": 156401664,
+      "tiled_gap": 0.0234375,
+      "plain_ms": 6.166324019432068,
+      "plain_bytes": 1115815936,
+      "plain_gap": 0.015625
+    },
+    {
+      "S": 8192,
+      "table_bytes": 2147483648,
+      "inputs_bytes": 100663296,
+      "kernel_ms": 1.9442150369286537,
+      "kernel_bytes": 34079744,
+      "tiled_ms": 19.920053891837597,
+      "tiled_bytes": 173211648,
+      "tiled_gap": 0.0234375,
+      "plain_ms": 22.184863220900297,
+      "plain_bytes": 4404150272,
+      "plain_gap": 0.015625
+    },
+    {
+      "S": 16384,
+      "table_bytes": 8589934592,
+      "inputs_bytes": 201326592,
+      "kernel_ms": 5.749532952904701,
+      "kernel_bytes": 68158464,
+      "tiled_ms": 67.17279879376292,
+      "tiled_bytes": 206831616,
+      "tiled_gap": 0.015625,
+      "plain_ms": 72.43174128234386,
+      "plain_bytes": 17523933184,
+      "plain_gap": 0.015625
+    },
+    {
+      "S": 32768,
+      "table_bytes": 34359738368,
+      "inputs_bytes": 402653184,
+      "kernel_ms": 22.884776815772057,
+      "kernel_bytes": 136315904,
+      "tiled_ms": 259.8589570261538,
+      "tiled_bytes": 274071552,
+      "tiled_gap": 0.015625
+    }
+  ]
+}
