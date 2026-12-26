@@ -1,0 +1,9 @@
+context of 1024 tokens
+  every row kept: 112 MB held and read per step, 27.3 ms per token
+  newest 1024 rows kept: 112 MB held and read per step, 27.3 ms per token
+context of 4096 tokens
+  every row kept: 448 MB held and read per step, 27.3 ms per token
+  newest 1024 rows kept: 112 MB held and read per step, 27.3 ms per token
+context of 16384 tokens
+  every row kept: 1792 MB held and read per step, 27.5 ms per token
+  newest 1024 rows kept: 112 MB held and read per step, 27.5 ms per token

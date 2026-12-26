@@ -4,8 +4,9 @@
 setup:
 	uv sync
 
+# One test file at a time, so each chapter's tests see only that chapter's modules.
 test:
-	uv run pytest -q
+	@for t in tests/test_*.py; do uv run pytest -q $$t || exit 1; done
 
 lint:
 	uv run ruff check .

@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "prefill": 1024,
+  "window": 256,
+  "steps": 256,
+  "rows_full": 1280,
+  "rows_small": 256,
+  "bytes_full": 146800640,
+  "bytes_small": 29360128,
+  "agree_right": 0.40234375,
+  "agree_wrong": 0.00390625
+}

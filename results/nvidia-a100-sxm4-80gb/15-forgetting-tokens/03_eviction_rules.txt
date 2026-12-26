@@ -1,0 +1,19 @@
+full cache: 1536 rows, perplexity 13.27
+
+cache of 64 rows per layer, 7.0 MB
+  window: 26.8 % agree, perplexity 8305.11
+  first tokens + window: 53.7 % agree, perplexity 47.14
+  heavy hitters + recent: 56.1 % agree, perplexity 46.23
+
+cache of 128 rows per layer, 14.0 MB
+  window: 30.7 % agree, perplexity 4858.89
+  first tokens + window: 61.1 % agree, perplexity 37.81
+  heavy hitters + recent: 61.1 % agree, perplexity 32.73
+
+cache of 256 rows per layer, 28.0 MB
+  window: 40.8 % agree, perplexity 1910.11
+  first tokens + window: 64.3 % agree, perplexity 34.63
+  heavy hitters + recent: 67.4 % agree, perplexity 25.17
+
+old tokens still held by layer 14 with 64 rows:
+  'The' | ' harbour' | ' Br' | 'ann' | 'ock' | ' Sound' | '\n\n' | 'Br' | ' Sound' | ' is' | ' inlet' | ' town' | '.' | 'ries' | ' Sound' | '.' | ' oldest' | ' is' | ',' | ' boat' | ' vehicles' | '.' | ' second' | ' fastest' | ' cargo' | ' crane' | ' master' | ' is' | ' buoy' | ' pier' | '.' | ' winter'

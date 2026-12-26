@@ -1,0 +1,7 @@
+full cache: 1280 rows per layer, 140.0 MB
+small cache: 256 rows per layer, 28.0 MB
+K of one layer: (1, 8, 1280, 128) -> (1, 8, 256, 128)
+
+next tokens predicted: 256
+same as the full cache, position given: 40.2 %
+same as the full cache, position not given: 0.4 %

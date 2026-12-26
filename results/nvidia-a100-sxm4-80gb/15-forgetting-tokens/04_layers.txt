@@ -1,0 +1,13 @@
+share of attention that lands on the first token, in %
+  first token, layers 0 to 13: 0 0 1 51 46 54 28 33 39 32 27 25 25 18
+  first token, layers 14 to 27: 27 31 35 27 41 42 53 59 53 67 67 63 60 69
+rows that hold 90% of a token's attention
+  rows needed, layers 0 to 13: 147 220 179 132 68 49 75 137 105 143 101 67 123 90
+  rows needed, layers 14 to 27: 83 122 78 120 139 132 64 75 131 39 34 73 101 67
+
+same for every layer: 3584 rows in all, 14.0 MB, 60.7 % agree, perplexity 32.74
+  rows in layers 0, 9, 18, 27: 128 128 128 128
+by need: 3582 rows in all, 14.0 MB, 62.1 % agree, perplexity 32.14
+  rows in layers 0, 9, 18, 27: 175 171 167 89
+against need: 3582 rows in all, 14.0 MB, 59.6 % agree, perplexity 31.9
+  rows in layers 0, 9, 18, 27: 69 85 89 167

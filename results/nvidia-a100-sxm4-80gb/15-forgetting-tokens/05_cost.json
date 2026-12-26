@@ -1,0 +1,31 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "budget": 1024,
+  "layers": 28,
+  "kv_heads": 8,
+  "head_dim": 128,
+  "bytes_per_row": 114688,
+  "rows": [
+    {
+      "context": 1024,
+      "full_bytes": 117440512,
+      "full_ms": 27.276079752482474,
+      "capped_bytes": 117440512,
+      "capped_ms": 27.315403742250055
+    },
+    {
+      "context": 4096,
+      "full_bytes": 469762048,
+      "full_ms": 27.298820350551978,
+      "capped_bytes": 117440512,
+      "capped_ms": 27.26375186466612
+    },
+    {
+      "context": 16384,
+      "full_bytes": 1879048192,
+      "full_ms": 27.46693044900894,
+      "capped_bytes": 117440512,
+      "capped_ms": 27.521796466317028
+    }
+  ]
+}

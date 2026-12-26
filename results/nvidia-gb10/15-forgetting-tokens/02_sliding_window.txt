@@ -1,0 +1,27 @@
+document: 1536 tokens, the last 512 predictions are scored
+full cache: 1536 rows, perplexity 13.27
+
+newest rows only
+  16 rows: 12.1 % agree, perplexity 147415.66
+  32 rows: 18.0 % agree, perplexity 33090.56
+  64 rows: 27.3 % agree, perplexity 8518.0
+  128 rows: 30.1 % agree, perplexity 5234.63
+  256 rows: 40.8 % agree, perplexity 1983.4
+  512 rows: 47.1 % agree, perplexity 695.56
+  1024 rows: 55.7 % agree, perplexity 661.35
+
+newest rows and the first 4 tokens
+  16 rows: 45.1 % agree, perplexity 74.39
+  32 rows: 50.0 % agree, perplexity 59.36
+  64 rows: 52.9 % agree, perplexity 47.36
+  128 rows: 59.6 % agree, perplexity 37.72
+  256 rows: 64.3 % agree, perplexity 34.51
+  512 rows: 73.0 % agree, perplexity 22.99
+  1024 rows: 89.5 % agree, perplexity 14.2
+
+a cache of 256 rows, by how many opening tokens it never drops
+  0 kept: 40.8 % agree, perplexity 1983.4
+  1 kept: 65.2 % agree, perplexity 34.41
+  2 kept: 65.0 % agree, perplexity 34.13
+  4 kept: 64.3 % agree, perplexity 34.51
+  16 kept: 65.4 % agree, perplexity 34.08

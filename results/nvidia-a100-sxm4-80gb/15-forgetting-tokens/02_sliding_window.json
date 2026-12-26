@@ -1,0 +1,93 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 1536,
+  "scored": 512,
+  "first": 4,
+  "full_perplexity": 13.258837944918206,
+  "rows": [
+    {
+      "window": 16,
+      "kept_fraction": 0.010416666666666666,
+      "window_agreement": 0.115234375,
+      "window_perplexity": 148127.7540291844,
+      "first_agreement": 0.443359375,
+      "first_perplexity": 74.95771054844748
+    },
+    {
+      "window": 32,
+      "kept_fraction": 0.020833333333333332,
+      "window_agreement": 0.189453125,
+      "window_perplexity": 33777.50461139985,
+      "first_agreement": 0.494140625,
+      "first_perplexity": 59.200994411083265
+    },
+    {
+      "window": 64,
+      "kept_fraction": 0.041666666666666664,
+      "window_agreement": 0.275390625,
+      "window_perplexity": 8234.724510810192,
+      "first_agreement": 0.529296875,
+      "first_perplexity": 47.232975732777
+    },
+    {
+      "window": 128,
+      "kept_fraction": 0.08333333333333333,
+      "window_agreement": 0.3046875,
+      "window_perplexity": 5196.989373155096,
+      "first_agreement": 0.603515625,
+      "first_perplexity": 37.890079797340135
+    },
+    {
+      "window": 256,
+      "kept_fraction": 0.16666666666666666,
+      "window_agreement": 0.408203125,
+      "window_perplexity": 1979.8426063453653,
+      "first_agreement": 0.642578125,
+      "first_perplexity": 34.58637755560657
+    },
+    {
+      "window": 512,
+      "kept_fraction": 0.3333333333333333,
+      "window_agreement": 0.474609375,
+      "window_perplexity": 703.2411235760788,
+      "first_agreement": 0.73046875,
+      "first_perplexity": 23.02840114963284
+    },
+    {
+      "window": 1024,
+      "kept_fraction": 0.6666666666666666,
+      "window_agreement": 0.5546875,
+      "window_perplexity": 649.6735419641698,
+      "first_agreement": 0.896484375,
+      "first_perplexity": 14.183378640300408
+    }
+  ],
+  "openings_window": 256,
+  "openings": [
+    {
+      "first": 0,
+      "agreement": 0.408203125,
+      "perplexity": 1979.8426063453653
+    },
+    {
+      "first": 1,
+      "agreement": 0.6484375,
+      "perplexity": 34.35044230026896
+    },
+    {
+      "first": 2,
+      "agreement": 0.65234375,
+      "perplexity": 34.038103975762354
+    },
+    {
+      "first": 4,
+      "agreement": 0.642578125,
+      "perplexity": 34.58637755560657
+    },
+    {
+      "first": 16,
+      "agreement": 0.65625,
+      "perplexity": 34.34852594435329
+    }
+  ]
+}
