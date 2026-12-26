@@ -1,0 +1,31 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "batch": 128,
+  "context": 256,
+  "rows": [
+    {
+      "replicas": 1,
+      "fastest_ms": 31.162495375610888,
+      "slowest_ms": 31.162495375610888,
+      "tokens_per_s": 4107.501612344508
+    },
+    {
+      "replicas": 2,
+      "fastest_ms": 30.85921221645549,
+      "slowest_ms": 31.136042409343645,
+      "tokens_per_s": 8258.861298629192
+    },
+    {
+      "replicas": 4,
+      "fastest_ms": 30.84275996661745,
+      "slowest_ms": 31.119390376261435,
+      "tokens_per_s": 16530.562561734252
+    },
+    {
+      "replicas": 8,
+      "fastest_ms": 30.792213554377668,
+      "slowest_ms": 31.117740465560928,
+      "tokens_per_s": 33022.92453838151
+    }
+  ]
+}

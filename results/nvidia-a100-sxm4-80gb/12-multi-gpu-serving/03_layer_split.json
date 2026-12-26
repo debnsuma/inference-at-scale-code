@@ -1,0 +1,41 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 256,
+  "layers": 28,
+  "rows": [
+    {
+      "stages": 1,
+      "step_ms_b1": 23.03746622055769,
+      "step_ms_b64": 23.84710405021906,
+      "max_weights_bytes": 3441145856,
+      "hops": 0,
+      "hop_bytes": 4096
+    },
+    {
+      "stages": 2,
+      "step_ms_b1": 23.659648839384317,
+      "step_ms_b64": 24.320140946656466,
+      "max_weights_bytes": 2031737856,
+      "hops": 2,
+      "hop_bytes": 4096
+    },
+    {
+      "stages": 4,
+      "step_ms_b1": 24.22080934047699,
+      "step_ms_b64": 24.82614293694496,
+      "max_weights_bytes": 1327033856,
+      "hops": 4,
+      "hop_bytes": 4096
+    },
+    {
+      "stages": 8,
+      "step_ms_b1": 24.57493031397462,
+      "step_ms_b64": 25.423924904316664,
+      "max_weights_bytes": 1025017856,
+      "hops": 8,
+      "hop_bytes": 4096
+    }
+  ],
+  "copy_small_ms": 0.0985320657491684,
+  "copy_gb_ms": 3.908056765794754
+}

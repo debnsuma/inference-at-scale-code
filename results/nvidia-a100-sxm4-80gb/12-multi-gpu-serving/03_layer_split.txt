@@ -1,0 +1,6 @@
+copying 4096 bytes between two GPUs: 99 microseconds
+copying 1 GB between two GPUs: 3.9 ms, so 256 GB/s
+1 stages: 23.0 ms at batch 1, 23.8 ms at batch 64, 3.2 GB on the fullest GPU
+2 stages: 23.7 ms at batch 1, 24.3 ms at batch 64, 1.89 GB on the fullest GPU
+4 stages: 24.2 ms at batch 1, 24.8 ms at batch 64, 1.24 GB on the fullest GPU
+8 stages: 24.6 ms at batch 1, 25.4 ms at batch 64, 0.95 GB on the fullest GPU

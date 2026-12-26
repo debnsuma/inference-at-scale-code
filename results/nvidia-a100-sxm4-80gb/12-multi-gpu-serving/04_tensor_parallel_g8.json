@@ -1,0 +1,34 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "gpus": 8,
+  "rows": [
+    {
+      "batch": 1,
+      "step_ms": 33.644394397735596,
+      "tokens_per_s": 29.72263338071272
+    },
+    {
+      "batch": 16,
+      "step_ms": 35.14046096801758,
+      "tokens_per_s": 455.3155980100004
+    },
+    {
+      "batch": 256,
+      "step_ms": 34.77277421951294,
+      "tokens_per_s": 7362.081563694856
+    },
+    {
+      "batch": 1024,
+      "step_ms": 39.90271186828613,
+      "tokens_per_s": 25662.416213216187
+    }
+  ],
+  "prefill_ms": 82.7029299736023,
+  "prefill_tokens": 8192,
+  "floor_ms": 2.418857479095459,
+  "all_reduces": 56,
+  "gap": 0.3125,
+  "same": true,
+  "layer_weights_bytes": 352565248,
+  "cache_bytes_per_token": 14336.0
+}

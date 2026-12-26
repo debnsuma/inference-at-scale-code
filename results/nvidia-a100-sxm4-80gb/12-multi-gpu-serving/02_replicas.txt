@@ -1,0 +1,4 @@
+1 replicas: 31.2 to 31.2 ms per step, 4108 tokens/s in total
+2 replicas: 30.9 to 31.1 ms per step, 8259 tokens/s in total
+4 replicas: 30.8 to 31.1 ms per step, 16531 tokens/s in total
+8 replicas: 30.8 to 31.1 ms per step, 33023 tokens/s in total

@@ -1,0 +1,97 @@
+{
+  "D": 2048,
+  "experts": 64,
+  "k": 4,
+  "gpus": 8,
+  "rows": [
+    {
+      "batch": 1,
+      "load": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      "away_per_token": 4.0,
+      "idle_gpus": 5,
+      "chosen": [
+        [
+          51,
+          45,
+          19,
+          42
+        ]
+      ]
+    },
+    {
+      "batch": 8,
+      "load": [
+        2,
+        1,
+        3,
+        4,
+        8,
+        7,
+        1,
+        6
+      ],
+      "away_per_token": 3.75,
+      "idle_gpus": 0,
+      "chosen": null
+    },
+    {
+      "batch": 64,
+      "load": [
+        34,
+        29,
+        32,
+        33,
+        27,
+        29,
+        38,
+        34
+      ],
+      "away_per_token": 3.46875,
+      "idle_gpus": 0,
+      "chosen": null
+    },
+    {
+      "batch": 256,
+      "load": [
+        116,
+        119,
+        126,
+        128,
+        121,
+        137,
+        141,
+        136
+      ],
+      "away_per_token": 3.546875,
+      "idle_gpus": 0,
+      "chosen": null
+    }
+  ],
+  "expert_bytes": 33554432,
+  "timing": [
+    {
+      "batch": 1,
+      "one_gpu_ms": 3.7359362468123436,
+      "spread_ms": 3.998176194727421
+    },
+    {
+      "batch": 64,
+      "one_gpu_ms": 12.16872502118349,
+      "spread_ms": 16.234250739216805
+    },
+    {
+      "batch": 256,
+      "one_gpu_ms": 12.219201773405075,
+      "spread_ms": 16.195141710340977
+    }
+  ]
+}

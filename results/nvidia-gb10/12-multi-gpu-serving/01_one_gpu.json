@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 256,
+  "same_tokens": 32,
+  "steps": 32,
+  "rows": [
+    {
+      "batch": 1,
+      "step_ms": 25.212578009814024,
+      "tokens_per_s": 39.66274292183643
+    },
+    {
+      "batch": 16,
+      "step_ms": 34.64432299369946,
+      "tokens_per_s": 461.8361283293028
+    },
+    {
+      "batch": 256,
+      "step_ms": 275.14034102205187,
+      "tokens_per_s": 930.4342614719743
+    },
+    {
+      "batch": 1024,
+      "step_ms": 1069.3729360064026,
+      "tokens_per_s": 957.5705214909881
+    }
+  ],
+  "weights_bytes": 3441145856
+}

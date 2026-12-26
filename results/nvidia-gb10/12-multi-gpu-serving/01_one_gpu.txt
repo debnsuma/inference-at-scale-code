@@ -1,0 +1,7 @@
+tokens equal to the library's: 32 of 32
+they begin:  users actually touch. Inference is the part of machine learning
+batch 1 : 25.2 ms per step, 40 tokens/s
+batch 16 : 34.6 ms per step, 462 tokens/s
+batch 256 : 275.1 ms per step, 930 tokens/s
+batch 1024 : 1069.4 ms per step, 958 tokens/s
+weights on the GPU: 3.2 GB
