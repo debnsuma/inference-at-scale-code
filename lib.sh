@@ -6,7 +6,7 @@
 # numbers the script saved in results/<machine>/<chapter>/.
 
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)   # the folder that holds the chapters
-TAG=$(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | head -1 \
+TAG=$(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | awk 'NR==1' \
     | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-//; s/-$//')
 TAG=${TAG:-cpu}
 mkdir -p "results/$TAG"
