@@ -1,0 +1,3 @@
+batch of 16 | the cache holds 0.94 GB
+per_layer cache | plain step: 25.8 ms | compiled step: 23.0 ms
+stacked cache | plain step: 25.7 ms | compiled step: 204.2 ms

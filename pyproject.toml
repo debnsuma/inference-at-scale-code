@@ -15,6 +15,8 @@ dev = ["ruff>=0.6", "pytest>=8.3"]
 
 [tool.uv]
 package = false
+# A Python that uv installs itself ships its C headers, which torch.compile needs.
+python-preference = "only-managed"
 
 [tool.ruff]
 line-length = 100

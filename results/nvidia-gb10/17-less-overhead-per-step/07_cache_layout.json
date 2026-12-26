@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "batch": 16,
+  "cache_bytes": 939524096,
+  "per_layer": {
+    "eager_ms": 25.781025004107505,
+    "compiled_ms": 23.009631506283768
+  },
+  "stacked": {
+    "eager_ms": 25.650938507169485,
+    "compiled_ms": 204.17429800727405
+  }
+}

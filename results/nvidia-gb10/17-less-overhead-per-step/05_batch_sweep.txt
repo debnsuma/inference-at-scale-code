@@ -1,0 +1,20 @@
+batch of 1
+  plain: 25.9 ms | 39 tokens/s
+  compiled: 22.8 ms | 44 tokens/s
+  recorded: 22.9 ms | 44 tokens/s
+  compiled, then recorded: 21.6 ms | 46 tokens/s
+batch of 4
+  plain: 22.3 ms | 180 tokens/s
+  compiled: 18.4 ms | 217 tokens/s
+  recorded: 19.1 ms | 210 tokens/s
+  compiled, then recorded: 17.5 ms | 229 tokens/s
+batch of 16
+  plain: 25.9 ms | 618 tokens/s
+  compiled: 21.7 ms | 737 tokens/s
+  recorded: 22.5 ms | 710 tokens/s
+  compiled, then recorded: 20.7 ms | 773 tokens/s
+batch of 64
+  plain: 38.9 ms | 1647 tokens/s
+  compiled: 34.2 ms | 1870 tokens/s
+  recorded: 35.8 ms | 1787 tokens/s
+  compiled, then recorded: 33.4 ms | 1918 tokens/s

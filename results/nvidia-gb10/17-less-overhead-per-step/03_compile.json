@@ -1,0 +1,27 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "steps": 32,
+  "eager_ms": 25.88278998155147,
+  "eager_kernels": 1694,
+  "default": {
+    "first_calls_s": [
+      13.04858409697772,
+      0.02395801298553124,
+      0.023581489018397406
+    ],
+    "step_ms": 23.42816950113047,
+    "same_tokens": 32,
+    "kernels": 450
+  },
+  "reduce-overhead": {
+    "first_calls_s": [
+      11.66941145900637,
+      0.02451847799238749,
+      0.02405590598937124
+    ],
+    "step_ms": 23.018370993668213,
+    "same_tokens": 32,
+    "kernels": 450
+  },
+  "cached_first_call_s": 1.0371329740155488
+}

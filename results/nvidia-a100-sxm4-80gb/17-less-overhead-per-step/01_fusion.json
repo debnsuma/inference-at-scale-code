@@ -1,0 +1,19 @@
+{
+  "norm_eager": {
+    "kernels": 8,
+    "us": 99.21341358373562
+  },
+  "norm_compiled": {
+    "kernels": 1,
+    "us": 27.32485377540191
+  },
+  "attention_by_hand": {
+    "kernels": 6,
+    "us": 192.75636256982884
+  },
+  "attention_fused": {
+    "kernels": 4,
+    "us": 83.14650040119886
+  },
+  "same": true
+}

@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 256,
+  "s_max": 512,
+  "steps": 32,
+  "same_tokens": 32,
+  "max_gap": 1.125,
+  "library": {
+    "kernels": 1617,
+    "step_ms": 27.81396685168147,
+    "queued_ms": 27.505181031301618
+  },
+  "static": {
+    "kernels": 1694,
+    "step_ms": 31.64755436591804,
+    "queued_ms": 31.32680244743824
+  }
+}

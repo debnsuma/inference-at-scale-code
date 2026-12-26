@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 256,
+  "s_max": 512,
+  "eager_ms": 23.558672983199358,
+  "capture_ms": 35.197018180042505,
+  "replay_ms": 6.942532956600189,
+  "queued_ms": 0.06668735295534134,
+  "same_tokens": true
+}
