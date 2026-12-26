@@ -1,0 +1,63 @@
+{
+  "bandwidth_bytes_per_s": 1761460545172.2546,
+  "compute_flops_per_s": 247342057437076.0,
+  "weights_bytes": 2147483648,
+  "rows": [
+    {
+      "batch": 1,
+      "intensity": 1.0,
+      "ms": 1.4295359142124653,
+      "flops_per_s": 1502224341934.8115,
+      "roofline_flops_per_s": 1761460545172.2546,
+      "bytes_per_s": 1502224341934.8115
+    },
+    {
+      "batch": 4,
+      "intensity": 4.0,
+      "ms": 1.4378298074007034,
+      "flops_per_s": 5974235996351.203,
+      "roofline_flops_per_s": 7045842180689.019,
+      "bytes_per_s": 1493558999087.8008
+    },
+    {
+      "batch": 16,
+      "intensity": 16.0,
+      "ms": 1.4491300098598003,
+      "flops_per_s": 23710597485538.387,
+      "roofline_flops_per_s": 28183368722756.074,
+      "bytes_per_s": 1481912342846.1492
+    },
+    {
+      "batch": 64,
+      "intensity": 64.0,
+      "ms": 1.4419551007449627,
+      "flops_per_s": 95314308608495.78,
+      "roofline_flops_per_s": 112733474891024.3,
+      "bytes_per_s": 1489286072007.7466
+    },
+    {
+      "batch": 256,
+      "intensity": 256.0,
+      "ms": 3.0172602273523808,
+      "flops_per_s": 182203645845425.1,
+      "roofline_flops_per_s": 247342057437076.0,
+      "bytes_per_s": 711732991583.6918
+    },
+    {
+      "batch": 1024,
+      "intensity": 1024.0,
+      "ms": 9.061694610863924,
+      "flops_per_s": 242672408416371.2,
+      "roofline_flops_per_s": 247342057437076.0,
+      "bytes_per_s": 236984773844.1125
+    },
+    {
+      "batch": 4096,
+      "intensity": 4096.0,
+      "ms": 34.41957384347916,
+      "flops_per_s": 255554965968134.25,
+      "roofline_flops_per_s": 247342057437076.0,
+      "bytes_per_s": 62391349113.314026
+    }
+  ]
+}

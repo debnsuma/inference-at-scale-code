@@ -1,0 +1,9 @@
+40 requests, 4.0 per second, 11 with a long prompt
+fcfs
+  time to first token, all requests: mean 685 ms
+  short prompts: mean 642 ms, worst 1455 ms
+  long prompts: mean 797 ms, worst 1479 ms
+shortest
+  time to first token, all requests: mean 517 ms
+  short prompts: mean 332 ms, worst 1277 ms
+  long prompts: mean 1006 ms, worst 5377 ms

@@ -1,0 +1,24 @@
+1 requests per second
+  time to first token: mean 73 ms, 95th percentile 194 ms
+  sequences per pass 1.7 of 8 slots, time per output token 29.5 ms
+  still working 1.0 s after the last request arrived
+2 requests per second
+  time to first token: mean 80 ms, 95th percentile 273 ms
+  sequences per pass 2.7 of 8 slots, time per output token 30.1 ms
+  still working 1.1 s after the last request arrived
+3 requests per second
+  time to first token: mean 82 ms, 95th percentile 271 ms
+  sequences per pass 3.9 of 8 slots, time per output token 30.2 ms
+  still working 1.1 s after the last request arrived
+4 requests per second
+  time to first token: mean 98 ms, 95th percentile 322 ms
+  sequences per pass 5.0 of 8 slots, time per output token 30.3 ms
+  still working 1.3 s after the last request arrived
+5 requests per second
+  time to first token: mean 162 ms, 95th percentile 509 ms
+  sequences per pass 6.0 of 8 slots, time per output token 30.6 ms
+  still working 1.5 s after the last request arrived
+6 requests per second
+  time to first token: mean 386 ms, 95th percentile 892 ms
+  sequences per pass 6.9 of 8 slots, time per output token 31.0 ms
+  still working 1.8 s after the last request arrived

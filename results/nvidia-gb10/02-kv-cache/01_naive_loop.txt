@@ -1,0 +1,12 @@
+step 1 | fed in 4 | used 1 | wasted 3 | [197, 161, 139, 191]
+step 2 | fed in 5 | used 1 | wasted 4 | [197, 161, 139, 191, 93]
+step 3 | fed in 6 | used 1 | wasted 5 | [197, 161, 139, 191, 93, 237]
+step 4 | fed in 7 | used 1 | wasted 6 | [197, 161, 139, 191, 93, 237, 152]
+step 5 | fed in 8 | used 1 | wasted 7 | [197, 161, 139, 191, 93, 237, 152, 26]
+step 6 | fed in 9 | used 1 | wasted 8 | [197, 161, 139, 191, 93, 237, 152, 26, 243]
+step 7 | fed in 10 | used 1 | wasted 9 | [197, 161, 139, 191, 93, 237, 152, 26, 243, 138]
+step 8 | fed in 11 | used 1 | wasted 10 | [197, 161, 139, 191, 93, 237, 152, 26, 243, 138, 163]
+
+positions pushed through the model: 60
+positions that were new: 11
+the loop did 5.5 times the necessary work

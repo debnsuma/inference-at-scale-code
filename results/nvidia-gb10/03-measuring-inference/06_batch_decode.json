@@ -1,0 +1,60 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 64,
+  "rows": [
+    {
+      "batch": 1,
+      "step_ms": 23.813897001673467,
+      "tokens_per_s": 41.992287105706694,
+      "cache_bytes": 10436608
+    },
+    {
+      "batch": 2,
+      "step_ms": 20.15808000578545,
+      "tokens_per_s": 99.21579830152434,
+      "cache_bytes": 20873216
+    },
+    {
+      "batch": 4,
+      "step_ms": 20.474128003115766,
+      "tokens_per_s": 195.368515786913,
+      "cache_bytes": 41746432
+    },
+    {
+      "batch": 8,
+      "step_ms": 20.900742994854227,
+      "tokens_per_s": 382.761512448127,
+      "cache_bytes": 83492864
+    },
+    {
+      "batch": 16,
+      "step_ms": 22.106917000201065,
+      "tokens_per_s": 723.7553748383132,
+      "cache_bytes": 166985728
+    },
+    {
+      "batch": 32,
+      "step_ms": 23.52701000199886,
+      "tokens_per_s": 1360.1388360561446,
+      "cache_bytes": 333971456
+    },
+    {
+      "batch": 64,
+      "step_ms": 27.84031299961498,
+      "tokens_per_s": 2298.8247294807747,
+      "cache_bytes": 667942912
+    },
+    {
+      "batch": 128,
+      "step_ms": 37.69815049599856,
+      "tokens_per_s": 3395.3920369007615,
+      "cache_bytes": 1335885824
+    },
+    {
+      "batch": 256,
+      "step_ms": 58.11453499336494,
+      "tokens_per_s": 4405.094182190876,
+      "cache_bytes": 2671771648
+    }
+  ]
+}

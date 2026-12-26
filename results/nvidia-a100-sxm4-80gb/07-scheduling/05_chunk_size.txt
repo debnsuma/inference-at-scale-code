@@ -1,0 +1,21 @@
+one 4096-token prompt alone, budget 64 -> 64 passes, 1762 ms
+one 4096-token prompt alone, budget 256 -> 16 passes, 428 ms
+one 4096-token prompt alone, budget 512 -> 8 passes, 217 ms
+one 4096-token prompt alone, budget 1024 -> 4 passes, 154 ms
+one 4096-token prompt alone, budget 4096 -> 1 passes, 145 ms
+now the workload of 40 requests
+budget 64 tokens per pass
+  time to first token: long prompts 4546 ms, short prompts 3223 ms
+  worst stall 39 ms, time per output token 32.5 ms, 83 tokens/s
+budget 256 tokens per pass
+  time to first token: long prompts 453 ms, short prompts 123 ms
+  worst stall 40 ms, time per output token 29.8 ms, 114 tokens/s
+budget 512 tokens per pass
+  time to first token: long prompts 237 ms, short prompts 57 ms
+  worst stall 40 ms, time per output token 29.6 ms, 115 tokens/s
+budget 1024 tokens per pass
+  time to first token: long prompts 154 ms, short prompts 50 ms
+  worst stall 50 ms, time per output token 29.7 ms, 116 tokens/s
+budget 4096 tokens per pass
+  time to first token: long prompts 123 ms, short prompts 46 ms
+  worst stall 141 ms, time per output token 30.3 ms, 116 tokens/s

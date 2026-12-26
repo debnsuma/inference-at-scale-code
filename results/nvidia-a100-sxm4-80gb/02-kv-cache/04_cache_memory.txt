@@ -1,0 +1,12 @@
+model: Qwen/Qwen3-1.7B | L = 28 | H_kv = 8 | d = 128
+256 tokens: 28.0 MB measured, 28.0 MB from the formula, K is (1, 8, 256, 128)
+1024 tokens: 112.0 MB measured, 112.0 MB from the formula, K is (1, 8, 1024, 128)
+4096 tokens: 448.0 MB measured, 448.0 MB from the formula, K is (1, 8, 4096, 128)
+8192 tokens: 896.0 MB measured, 896.0 MB from the formula, K is (1, 8, 8192, 128)
+Every new token adds 112 KB to the cache of one sequence.
+
+GPT-2 small | 36 KB per token | 0.04 GB at its full context of 1024
+Qwen3-1.7B | 112 KB per token | 3.5 GB at its full context of 32768
+Qwen3-4B | 144 KB per token | 4.5 GB at its full context of 32768
+Llama 3.1 8B | 128 KB per token | 16.0 GB at its full context of 131072
+Llama 3.3 70B | 320 KB per token | 40.0 GB at its full context of 131072

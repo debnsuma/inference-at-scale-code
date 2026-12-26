@@ -1,0 +1,7 @@
+GPU: NVIDIA GB10 with 122 GB
+weights: 3.2 GB
+left for the KV cache: 106.3 GB
+context of 1024 tokens: 112 MB per user, 972 users fit
+context of 4096 tokens: 448 MB per user, 243 users fit
+context of 16384 tokens: 1792 MB per user, 60 users fit
+context of 32768 tokens: 3584 MB per user, 30 users fit

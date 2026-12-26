@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "context": 256,
+  "hooked_step_ms": 26.678892850031843,
+  "parts_ms": {
+    "embedding": 0.0146703481732402,
+    "norms": 2.0569967717165127,
+    "attention": 7.616133456758689,
+    "feed-forward": 12.50323143976857,
+    "output layer": 3.439177799737081,
+    "between the parts": 1.0486830338777509
+  }
+}

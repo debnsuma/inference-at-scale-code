@@ -1,0 +1,7 @@
+147 tokens in the cache, 114688 bytes per token at 16 bits
+16-bit, rotated: 114688 bytes per token, key error 0.2%, value error 0.2%, attention moved 1.1%
+8-bit: 58240 bytes per token, key error 1.7%, value error 0.8%, attention moved 3.8%
+8-bit, rotated: 58240 bytes per token, key error 0.7%, value error 0.7%, attention moved 1.9%
+4-bit: 29568 bytes per token, key error 23.5%, value error 14.3%, attention moved 36.1%
+4-bit, rotated: 29568 bytes per token, key error 11.8%, value error 11.7%, attention moved 20.5%
+keys 8, values 4, rotated: 43904 bytes per token, key error 0.7%, value error 11.7%, attention moved 2.4%

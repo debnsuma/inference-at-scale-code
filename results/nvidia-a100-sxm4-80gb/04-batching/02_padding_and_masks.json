@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "lengths": [
+    7,
+    3,
+    5,
+    2
+  ],
+  "new": 12,
+  "tiny": {
+    "masked_same": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "unmasked_same": [
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "real": {
+    "masked_same": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "unmasked_same": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "gap_masked": 0.625,
+    "gap_unmasked": 25.3125
+  }
+}

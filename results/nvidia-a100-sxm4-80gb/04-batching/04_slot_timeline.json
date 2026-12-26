@@ -1,0 +1,84 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "slots": 4,
+  "names": "ABCDEFGHIJ",
+  "tokens": 61,
+  "scenario": [
+    {
+      "arrival": 0,
+      "prompt": 6,
+      "max_new": 12
+    },
+    {
+      "arrival": 0,
+      "prompt": 4,
+      "max_new": 4
+    },
+    {
+      "arrival": 0,
+      "prompt": 8,
+      "max_new": 7
+    },
+    {
+      "arrival": 0,
+      "prompt": 5,
+      "max_new": 3
+    },
+    {
+      "arrival": 2,
+      "prompt": 6,
+      "max_new": 5
+    },
+    {
+      "arrival": 3,
+      "prompt": 4,
+      "max_new": 9
+    },
+    {
+      "arrival": 5,
+      "prompt": 7,
+      "max_new": 3
+    },
+    {
+      "arrival": 8,
+      "prompt": 5,
+      "max_new": 6
+    },
+    {
+      "arrival": 9,
+      "prompt": 6,
+      "max_new": 4
+    },
+    {
+      "arrival": 12,
+      "prompt": 4,
+      "max_new": 8
+    }
+  ],
+  "static": {
+    "rows": [
+      "AAAAAAAAAAAAEEEEExxxxIIIIxxxx",
+      "BBBBxxxxxxxxFFFFFFFFFJJJJJJJJ",
+      "CCCCCCCxxxxxGGGxxxxxx........",
+      "DDDxxxxxxxxxHHHHHHxxx........"
+    ],
+    "passes": 29,
+    "dead": 39,
+    "stalled": 0,
+    "mean_first_token": 6.1,
+    "same_as_alone": 10
+  },
+  "continuous": {
+    "rows": [
+      "AAA-A-AAA-AA-AAAJJJJJJJJ",
+      "BBB-BFFFF-FF-FFF........",
+      "CCC-C-CCCGGGIIII........",
+      "DDDEE-EEEHHH-HHH........"
+    ],
+    "passes": 24,
+    "dead": 0,
+    "stalled": 11,
+    "mean_first_token": 2.5,
+    "same_as_alone": 9
+  }
+}

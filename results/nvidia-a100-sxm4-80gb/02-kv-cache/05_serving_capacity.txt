@@ -1,0 +1,7 @@
+GPU: NVIDIA A100-SXM4-80GB with 79 GB
+weights: 3.2 GB
+left for the KV cache: 68.1 GB
+context of 1024 tokens: 112 MB per user, 622 users fit
+context of 4096 tokens: 448 MB per user, 155 users fit
+context of 16384 tokens: 1792 MB per user, 38 users fit
+context of 32768 tokens: 3584 MB per user, 19 users fit

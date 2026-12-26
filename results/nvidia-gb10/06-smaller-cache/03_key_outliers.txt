@@ -1,0 +1,16 @@
+largest entry / typical entry, and share of energy in the 2 largest entries
+layer 0: keys 221x and 95%, values 12x and 28%
+layer 4: keys 62x and 76%, values 6x and 16%
+layer 8: keys 24x and 60%, values 6x and 18%
+layer 12: keys 55x and 84%, values 5x and 15%
+layer 16: keys 16x and 35%, values 6x and 17%
+layer 20: keys 24x and 51%, values 6x and 16%
+layer 24: keys 24x and 44%, values 5x and 15%
+
+one key from layer 0. largest entries: [-149.0, 52.5, -7.8]  median magnitude: 0.62
+8 bits, rotated: False. step 1.17, 61 of 128 entries stored as 0, error 2.3%
+8 bits, rotated: True. step 0.28, 0 of 128 entries stored as 0, error 0.6%
+4 bits, rotated: False. step 21.28, 126 of 128 entries stored as 0, error 12.8%
+4 bits, rotated: True. step 5.07, 17 of 128 entries stored as 0, error 10.7%
+
+dot product of two keys: 25801.46  after rotating both: 25801.46

@@ -1,0 +1,60 @@
+{
+  "heads": 8,
+  "tokens": 64,
+  "rows": [
+    {
+      "kv_heads": 8,
+      "k_shape": [
+        1,
+        8,
+        64,
+        8
+      ],
+      "cache_bytes": 65536,
+      "formula_bytes": 65536,
+      "kv_weights": 8192,
+      "same_tokens": true
+    },
+    {
+      "kv_heads": 4,
+      "k_shape": [
+        1,
+        4,
+        64,
+        8
+      ],
+      "cache_bytes": 32768,
+      "formula_bytes": 32768,
+      "kv_weights": 4096,
+      "same_tokens": true
+    },
+    {
+      "kv_heads": 2,
+      "k_shape": [
+        1,
+        2,
+        64,
+        8
+      ],
+      "cache_bytes": 16384,
+      "formula_bytes": 16384,
+      "kv_weights": 2048,
+      "same_tokens": true
+    },
+    {
+      "kv_heads": 1,
+      "k_shape": [
+        1,
+        1,
+        64,
+        8
+      ],
+      "cache_bytes": 8192,
+      "formula_bytes": 8192,
+      "kv_weights": 1024,
+      "same_tokens": true
+    }
+  ],
+  "gap_full": 0.0,
+  "gap_tied": 0.0
+}

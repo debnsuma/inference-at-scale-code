@@ -1,0 +1,1 @@
+{"gpu": "NVIDIA A100-SXM4-80GB", "gpu_count": 8, "memory_gb": 79.2, "torch": "2.16.0+cu132"}

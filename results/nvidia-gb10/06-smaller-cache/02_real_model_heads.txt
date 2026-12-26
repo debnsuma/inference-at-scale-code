@@ -1,0 +1,16 @@
+W_Q has 2048 outputs = 16 heads * 128
+W_K has 1024 outputs = 8 heads * 128
+W_V has 1024 outputs = 8 heads * 128
+
+one layer's K after 256 tokens: (1, 8, 256, 128)
+cache measured: 28.0 MB
+with a K, V head for every query head: 56.0 MB
+
+erase K,V head 0: query heads [0, 1] change
+erase K,V head 1: query heads [2, 3] change
+erase K,V head 2: query heads [4, 5] change
+erase K,V head 3: query heads [6, 7] change
+erase K,V head 4: query heads [8, 9] change
+erase K,V head 5: query heads [10, 11] change
+erase K,V head 6: query heads [12, 13] change
+erase K,V head 7: query heads [14, 15] change

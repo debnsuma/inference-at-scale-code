@@ -1,0 +1,19 @@
+Part 1. Requests served alone (the first 6 of 24)
+prompt 2048, answer 128 tokens: TTFT 169.4 ms, TPOT 27.3 ms, end to end 3632 ms, 35.2 tok/s
+prompt 64, answer 64 tokens: TTFT 21.7 ms, TPOT 24.7 ms, end to end 1578 ms, 40.6 tok/s
+prompt 2048, answer 128 tokens: TTFT 162.8 ms, TPOT 27.6 ms, end to end 3667 ms, 34.9 tok/s
+prompt 1024, answer 128 tokens: TTFT 88.3 ms, TPOT 25.9 ms, end to end 3373 ms, 38.0 tok/s
+prompt 1024, answer 32 tokens: TTFT 75.8 ms, TPOT 26.1 ms, end to end 884 ms, 36.2 tok/s
+prompt 256, answer 64 tokens: TTFT 32.8 ms, TPOT 24.9 ms, end to end 1599 ms, 40.0 tok/s
+
+mean time to serve one request: 1666 ms, so at most 0.6 requests per second
+
+Part 2. The same requests arriving at random (20000 arrivals per load)
+target: first token within 2 s
+load 20%: TTFT median 0.08 s, p99 4.17 s, on time 93%, goodput 0.11 of 0.12 requests/s
+load 40%: TTFT median 0.16 s, p99 7.06 s, on time 82%, goodput 0.2 of 0.24 requests/s
+load 60%: TTFT median 0.74 s, p99 11.77 s, on time 65%, goodput 0.23 of 0.36 requests/s
+load 80%: TTFT median 3.27 s, p99 27.5 s, on time 39%, goodput 0.19 of 0.48 requests/s
+load 90%: TTFT median 7.79 s, p99 49.93 s, on time 22%, goodput 0.12 of 0.54 requests/s
+
+The requests arriving keep rising with the load. The requests served on time do not.

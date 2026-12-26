@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "gpu": "NVIDIA GB10",
+  "weights_bytes": 3441150464,
+  "total_bytes": 130661003264,
+  "reserve": 0.1,
+  "rows": [
+    {
+      "context": 1024,
+      "bytes_per_user": 117440512,
+      "users": 972
+    },
+    {
+      "context": 4096,
+      "bytes_per_user": 469762048,
+      "users": 243
+    },
+    {
+      "context": 16384,
+      "bytes_per_user": 1879048192,
+      "users": 60
+    },
+    {
+      "context": 32768,
+      "bytes_per_user": 3758096384,
+      "users": 30
+    }
+  ]
+}

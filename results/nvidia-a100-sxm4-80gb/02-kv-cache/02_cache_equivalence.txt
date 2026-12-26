@@ -1,0 +1,5 @@
+same tokens: True
+largest logit gap: 7.152557373046875e-07
+positions computed without a cache: 1512
+positions computed with a cache: 56
+cache after the prompt: 8192 bytes measured, 8192 bytes from the formula

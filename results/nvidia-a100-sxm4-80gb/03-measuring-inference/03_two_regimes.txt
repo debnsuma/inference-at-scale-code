@@ -1,0 +1,9 @@
+Qwen/Qwen3-1.7B: 3.44 GB of weights, 3.44 billion operations per token
+this machine: 247.4 TFLOP/s, 1761 GB/s
+
+decode step, 1 token: 28.0 ms, 0.13 TFLOP/s (0.05% of compute), 123 GB/s (7.0% of bandwidth)
+prefill, 16 tokens: 28.0 ms, 1.97 TFLOP/s (0.8% of compute), 123 GB/s (7.0% of bandwidth)
+prefill, 128 tokens: 27.8 ms, 15.96 TFLOP/s (6.45% of compute), 124 GB/s (7.0% of bandwidth)
+prefill, 512 tokens: 28.6 ms, 63.67 TFLOP/s (25.73% of compute), 120 GB/s (6.8% of bandwidth)
+prefill, 2048 tokens: 55.4 ms, 144.58 TFLOP/s (58.44% of compute), 62 GB/s (3.5% of bandwidth)
+prefill, 8192 tokens: 231.6 ms, 188.21 TFLOP/s (76.07% of compute), 15 GB/s (0.8% of bandwidth)

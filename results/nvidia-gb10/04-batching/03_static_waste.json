@@ -1,0 +1,68 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "batch": 8,
+  "width": 273,
+  "batch_s": 2.544193463996635,
+  "requests": [
+    {
+      "rid": 0,
+      "prompt": 22,
+      "max_new": 94,
+      "done_s": 2.544193463996635
+    },
+    {
+      "rid": 1,
+      "prompt": 230,
+      "max_new": 15,
+      "done_s": 0.5400003649992868
+    },
+    {
+      "rid": 2,
+      "prompt": 106,
+      "max_new": 32,
+      "done_s": 0.9611747469898546
+    },
+    {
+      "rid": 3,
+      "prompt": 172,
+      "max_new": 82,
+      "done_s": 2.2397614929941483
+    },
+    {
+      "rid": 4,
+      "prompt": 19,
+      "max_new": 8,
+      "done_s": 0.36585830499825533
+    },
+    {
+      "rid": 5,
+      "prompt": 273,
+      "max_new": 30,
+      "done_s": 0.9116494189947844
+    },
+    {
+      "rid": 6,
+      "prompt": 229,
+      "max_new": 8,
+      "done_s": 0.36585830499825533
+    },
+    {
+      "rid": 7,
+      "prompt": 89,
+      "max_new": 70,
+      "done_s": 1.9258804120036075
+    }
+  ],
+  "cells": 2184,
+  "pad_cells": 1044,
+  "decode_steps": 93,
+  "slot_steps": 744,
+  "dead_steps": 413,
+  "idle_slot_s": 10.499171201998251,
+  "end_cache_bytes": 335806464,
+  "end_pad_bytes": 119734272.0,
+  "end_dead_bytes": 202883072.0,
+  "late_arrival_s": 0.1,
+  "late_wait_s": 2.470945892992313,
+  "late_prefill_s": 0.0267524289956782
+}

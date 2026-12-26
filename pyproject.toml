@@ -1,0 +1,26 @@
+[project]
+name = "inference-at-scale-code"
+version = "0.1.0"
+description = "Runnable code for the book Inference at Scale"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.6",
+    "transformers>=5.27",
+    "accelerate>=1.0",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.6", "pytest>=8.3"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

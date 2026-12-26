@@ -1,0 +1,19 @@
+model: Qwen/Qwen3-1.7B   10 requests, 4 slots
+letter: that request writes a token   x: finished, still holding the slot
+-: paused while newcomers prefill     .: empty slot
+
+static batching
+  slot 0 AAAAAAAAAAAAEEEEExxxxIIIIxxxx
+  slot 1 BBBBxxxxxxxxFFFFFFFFFJJJJJJJJ
+  slot 2 CCCCCCCxxxxxGGGxxxxxx........
+  slot 3 DDDxxxxxxxxxHHHHHHxxx........
+29 passes for 61 tokens, 39 dead slot-steps, mean wait for a first token 6.1 passes
+10 of 10 requests wrote exactly the tokens they write alone
+
+continuous batching
+  slot 0 AAA-A-AAA-AA-AAAJJJJJJJJ
+  slot 1 BBB-BFFFF-FF-FFF........
+  slot 2 CCC-C-CCCGGGIIII........
+  slot 3 DDDEE-EEEHHH-HHH........
+24 passes for 61 tokens, 0 dead slot-steps, mean wait for a first token 2.5 passes
+10 of 10 requests wrote exactly the tokens they write alone

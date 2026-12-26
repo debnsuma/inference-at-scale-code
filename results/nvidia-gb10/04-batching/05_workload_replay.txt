@@ -1,0 +1,22 @@
+model: Qwen/Qwen3-1.7B
+workload: 40 requests over 11.5 s, 2009 tokens to write
+
+one at a time: done in 49.4 s, 41 tokens/s
+  time to first token: mean 18.45 s, 99th percentile 37.07 s
+  time per output token: mean 24.5 ms, 99th percentile 29.3 ms
+  slot-steps that wrote a wanted token: 100%
+
+static: done in 17.3 s, 116 tokens/s
+  time to first token: mean 3.28 s, 99th percentile 5.99 s
+  time per output token: mean 25.9 ms, 99th percentile 31.2 ms
+  slot-steps that wrote a wanted token: 44%
+
+dynamic: done in 18.2 s, 111 tokens/s
+  time to first token: mean 3.16 s, 99th percentile 5.73 s
+  time per output token: mean 25.4 ms, 99th percentile 31.0 ms
+  slot-steps that wrote a wanted token: 37%
+
+continuous: done in 12.6 s, 159 tokens/s
+  time to first token: mean 0.04 s, 99th percentile 0.06 s
+  time per output token: mean 26.3 ms, 99th percentile 60.7 ms
+  slot-steps that wrote a wanted token: 51%

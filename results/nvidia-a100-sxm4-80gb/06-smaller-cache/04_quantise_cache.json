@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 147,
+  "bytes_per_token_16": 114688.0,
+  "rows": [
+    {
+      "label": "16-bit, rotated",
+      "bytes_per_token": 114688.0,
+      "key_error": 0.0016519834753125906,
+      "value_error": 0.0016088505508378148,
+      "attention_moved": 0.010055901482701302
+    },
+    {
+      "label": "8-bit",
+      "bytes_per_token": 58240.0,
+      "key_error": 0.017473449930548668,
+      "value_error": 0.008137142285704613,
+      "attention_moved": 0.036331284791231155
+    },
+    {
+      "label": "8-bit, rotated",
+      "bytes_per_token": 58240.0,
+      "key_error": 0.006535049062222242,
+      "value_error": 0.006623511202633381,
+      "attention_moved": 0.017593054100871086
+    },
+    {
+      "label": "4-bit",
+      "bytes_per_token": 29568.0,
+      "key_error": 0.23538358509540558,
+      "value_error": 0.14263089001178741,
+      "attention_moved": 0.3549315333366394
+    },
+    {
+      "label": "4-bit, rotated",
+      "bytes_per_token": 29568.0,
+      "key_error": 0.11763337254524231,
+      "value_error": 0.11718408018350601,
+      "attention_moved": 0.21122877299785614
+    },
+    {
+      "label": "keys 8, values 4, rotated",
+      "bytes_per_token": 43904.0,
+      "key_error": 0.006535049062222242,
+      "value_error": 0.11718408018350601,
+      "attention_moved": 0.025775961577892303
+    }
+  ]
+}

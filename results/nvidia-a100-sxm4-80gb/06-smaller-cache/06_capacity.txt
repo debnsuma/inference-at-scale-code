@@ -1,0 +1,13 @@
+memory 79 GB, weights 3.2 GB, left for caches 68.1 GB
+users that fit at contexts of [1024, 4096, 16384, 32768] tokens
+16-bit, a K,V head per query head: 224.0 KB per token, users [311, 77, 19, 9]
+16-bit, shared heads: 112.0 KB per token, users [622, 155, 38, 19]
+8-bit: 56.9 KB per token, users [1226, 306, 76, 38]
+keys 8-bit, values 4-bit: 42.9 KB per token, users [1626, 406, 101, 50]
+4-bit: 28.9 KB per token, users [2415, 603, 150, 75]
+
+reading a 1024-token cache back into floats, all layers:
+8-bit: 3.5 ms
+keys 8-bit, values 4-bit: 5.7 ms
+4-bit: 7.9 ms
+one decode step of the model: 27.4 ms

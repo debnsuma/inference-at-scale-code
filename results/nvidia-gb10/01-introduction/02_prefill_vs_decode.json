@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "rows": [
+    {
+      "prompt_tokens": 128,
+      "prefill_ms": 29.792918995022774,
+      "decode_ms": 25.05888375081122
+    },
+    {
+      "prompt_tokens": 512,
+      "prefill_ms": 47.440602004528046,
+      "decode_ms": 24.970614566467702
+    },
+    {
+      "prompt_tokens": 2048,
+      "prefill_ms": 170.1169579923153,
+      "decode_ms": 26.834119940176606
+    },
+    {
+      "prompt_tokens": 8192,
+      "prefill_ms": 825.2586030066013,
+      "decode_ms": 36.17034093942493
+    }
+  ]
+}

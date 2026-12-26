@@ -1,0 +1,21 @@
+model: Qwen/Qwen3-1.7B  a burst of 48 requests, 2431 tokens to write
+
+batch limit 4: done in 15.8 s, 154 tokens/s
+  time to first token: mean 7.09 s
+  time per output token: mean 25.0 ms, 99th percentile 58.8 ms
+  peak KV cache: 204 MB, 50% of it padding
+
+batch limit 8: done in 10.4 s, 233 tokens/s
+  time to first token: mean 3.9 s
+  time per output token: mean 29.7 ms, 99th percentile 69.4 ms
+  peak KV cache: 408 MB, 43% of it padding
+
+batch limit 16: done in 7.9 s, 309 tokens/s
+  time to first token: mean 2.29 s
+  time per output token: mean 38.7 ms, 99th percentile 105.6 ms
+  peak KV cache: 816 MB, 48% of it padding
+
+batch limit 32: done in 6.1 s, 398 tokens/s
+  time to first token: mean 1.4 s
+  time per output token: mean 46.1 ms, 99th percentile 150.9 ms
+  peak KV cache: 1320 MB, 46% of it padding

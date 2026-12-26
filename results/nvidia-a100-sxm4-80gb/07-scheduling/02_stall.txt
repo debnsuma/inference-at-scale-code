@@ -1,0 +1,6 @@
+4 sequences decoding on their own: a step takes 31.7 ms
+a 128-token prompt joins: 35.5 ms, 1.1 times longer (prompt alone: 29.4 ms)
+a 512-token prompt joins: 35.5 ms, 1.1 times longer (prompt alone: 29.5 ms)
+a 1024-token prompt joins: 36.1 ms, 1.1 times longer (prompt alone: 31.8 ms)
+a 2048-token prompt joins: 64.9 ms, 2.0 times longer (prompt alone: 62.6 ms)
+a 4096-token prompt joins: 147.0 ms, 4.6 times longer (prompt alone: 144.6 ms)

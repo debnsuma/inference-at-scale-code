@@ -1,0 +1,7 @@
+reference text: A refrigerator keeps food cold through a combination of **therm ...
+16-bit, rotated: same text for [128, 128, 22] of 128 tokens, 99.2% of choices kept
+8-bit: same text for [95, 68, 52] of 128 tokens, 97.1% of choices kept
+8-bit, rotated: same text for [88, 29, 22] of 128 tokens, 97.4% of choices kept
+4-bit: same text for [1, 1, 1] of 128 tokens, 18.2% of choices kept
+4-bit, rotated: same text for [2, 1, 14] of 128 tokens, 60.4% of choices kept
+keys 8, values 4, rotated: same text for [78, 29, 67] of 128 tokens, 96.6% of choices kept

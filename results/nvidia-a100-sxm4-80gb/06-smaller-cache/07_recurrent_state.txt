@@ -1,0 +1,9 @@
+Qwen/Qwen3.5-0.8B has 24 layers: {'full_attention': 6, 'linear_attention': 18}
+attention sits at depths [3, 7, 11, 15, 19, 23]
+256 tokens: attention layers keep 3.0 MB, recurrent layers keep 18.8 MB
+1024 tokens: attention layers keep 12.0 MB, recurrent layers keep 18.8 MB
+4096 tokens: attention layers keep 48.0 MB, recurrent layers keep 18.8 MB
+state of one recurrent layer: tensors of shape [[1, 6144, 4], [1, 16, 128, 128]]
+grows by 12 KB per token, plus 18.8 MB that never grows
+with attention in every layer: 48 KB per token
+the two are equal at about 536 tokens

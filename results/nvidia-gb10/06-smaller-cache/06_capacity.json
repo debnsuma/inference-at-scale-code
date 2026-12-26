@@ -1,0 +1,71 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 1024,
+  "contexts": [
+    1024,
+    4096,
+    16384,
+    32768
+  ],
+  "total_bytes": 130661003264,
+  "weights_bytes": 3441150464,
+  "reserve": 0.1,
+  "formats": [
+    {
+      "label": "16-bit, a K,V head per query head",
+      "bytes_per_token": 229376.0,
+      "read_ms": null,
+      "users": [
+        486,
+        121,
+        30,
+        15
+      ]
+    },
+    {
+      "label": "16-bit, shared heads",
+      "bytes_per_token": 114688.0,
+      "read_ms": 1.6531069995835423,
+      "users": [
+        972,
+        243,
+        60,
+        30
+      ]
+    },
+    {
+      "label": "8-bit",
+      "bytes_per_token": 58240.0,
+      "read_ms": 3.755614990950562,
+      "users": [
+        1914,
+        478,
+        119,
+        59
+      ]
+    },
+    {
+      "label": "keys 8-bit, values 4-bit",
+      "bytes_per_token": 43904.0,
+      "read_ms": 5.5616320023545995,
+      "users": [
+        2539,
+        634,
+        158,
+        79
+      ]
+    },
+    {
+      "label": "4-bit",
+      "bytes_per_token": 29568.0,
+      "read_ms": 6.796362999011762,
+      "users": [
+        3770,
+        942,
+        235,
+        117
+      ]
+    }
+  ],
+  "decode_ms": 26.324713995563798
+}

@@ -1,0 +1,8 @@
+{
+  "same_tokens": true,
+  "max_logit_gap": 7.152557373046875e-07,
+  "positions_naive": 1512,
+  "positions_cached": 56,
+  "cache_bytes_measured": 8192,
+  "cache_bytes_formula": 8192
+}

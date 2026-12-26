@@ -1,0 +1,65 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 128,
+  "prompts": [
+    "Explain in detail how a refrigerator keeps food cold.",
+    "Write a short story about a lighthouse keeper who finds a message in a bottle.",
+    "Describe step by step how to bake a loaf of bread from scratch."
+  ],
+  "rows": [
+    {
+      "label": "16-bit, rotated",
+      "same_until": [
+        128,
+        110,
+        128
+      ],
+      "choices_kept": 0.9947916666666666
+    },
+    {
+      "label": "8-bit",
+      "same_until": [
+        120,
+        29,
+        33
+      ],
+      "choices_kept": 0.9713541666666666
+    },
+    {
+      "label": "8-bit, rotated",
+      "same_until": [
+        45,
+        29,
+        76
+      ],
+      "choices_kept": 0.9817708333333334
+    },
+    {
+      "label": "4-bit",
+      "same_until": [
+        1,
+        1,
+        1
+      ],
+      "choices_kept": 0.15364583333333334
+    },
+    {
+      "label": "4-bit, rotated",
+      "same_until": [
+        2,
+        1,
+        10
+      ],
+      "choices_kept": 0.6041666666666666
+    },
+    {
+      "label": "keys 8, values 4, rotated",
+      "same_until": [
+        78,
+        31,
+        22
+      ],
+      "choices_kept": 0.96875
+    }
+  ]
+}

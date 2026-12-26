@@ -1,0 +1,84 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "slots": 3,
+  "plan": [
+    [
+      0.0,
+      48,
+      9
+    ],
+    [
+      0.0,
+      24,
+      5
+    ],
+    [
+      0.07,
+      64,
+      7
+    ],
+    [
+      0.12,
+      32,
+      6
+    ]
+  ],
+  "same_answers": 3,
+  "table": [
+    [
+      "A reads 48",
+      "B reads 24",
+      "empty"
+    ],
+    [
+      "A writes",
+      "B writes",
+      "empty"
+    ],
+    [
+      "A writes",
+      "B writes",
+      "empty"
+    ],
+    [
+      "A writes",
+      "B writes",
+      "C reads 64"
+    ],
+    [
+      "A writes",
+      "B writes",
+      "C writes"
+    ],
+    [
+      "A writes",
+      "D reads 32",
+      "C writes"
+    ],
+    [
+      "A writes",
+      "D writes",
+      "C writes"
+    ],
+    [
+      "A writes",
+      "D writes",
+      "C writes"
+    ],
+    [
+      "A writes",
+      "D writes",
+      "C writes"
+    ],
+    [
+      "empty",
+      "D writes",
+      "C writes"
+    ],
+    [
+      "empty",
+      "D writes",
+      "empty"
+    ]
+  ]
+}

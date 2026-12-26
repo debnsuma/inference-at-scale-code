@@ -1,0 +1,15 @@
+memory bandwidth: 1761 GB/s
+compute rate: 247.3 TFLOP/s
+the two limits meet at 140 operations per byte
+
+16 matrices of 8192 x 8192: 2.1 GB of weights, read once
+B rows in a pass = B operations per byte
+B = 1: 1.43 ms, achieved 1.5 TFLOP/s, roofline 1.76 TFLOP/s (memory-bound)
+B = 4: 1.44 ms, achieved 5.97 TFLOP/s, roofline 7.05 TFLOP/s (memory-bound)
+B = 16: 1.45 ms, achieved 23.71 TFLOP/s, roofline 28.18 TFLOP/s (memory-bound)
+B = 64: 1.44 ms, achieved 95.31 TFLOP/s, roofline 112.73 TFLOP/s (memory-bound)
+B = 256: 3.02 ms, achieved 182.2 TFLOP/s, roofline 247.34 TFLOP/s (compute-bound)
+B = 1024: 9.06 ms, achieved 242.67 TFLOP/s, roofline 247.34 TFLOP/s (compute-bound)
+B = 4096: 34.42 ms, achieved 255.55 TFLOP/s, roofline 247.34 TFLOP/s (compute-bound)
+
+Few rows: the time is set by reading the weights. Many rows: by the arithmetic.

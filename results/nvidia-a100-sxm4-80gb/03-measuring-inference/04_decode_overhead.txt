@@ -1,0 +1,7 @@
+one decode step of Qwen/Qwen3-1.7B, 256 tokens in the cache
+the whole step: 27.4 ms
+Python had queued all of it after: 27.1 ms
+kernels launched: 1617
+the same step in the tiny twin: 26.6 ms (1190 times fewer weights)
+
+With almost nothing to compute, the twin still takes 97% of the real step.

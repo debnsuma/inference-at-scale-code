@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "weights_bytes": 3441150464,
+  "total_bytes": 85093777408,
+  "reserve": 0.1,
+  "rows": [
+    {
+      "context": 1024,
+      "bytes_per_user": 117440512,
+      "users": 622
+    },
+    {
+      "context": 4096,
+      "bytes_per_user": 469762048,
+      "users": 155
+    },
+    {
+      "context": 16384,
+      "bytes_per_user": 1879048192,
+      "users": 38
+    },
+    {
+      "context": 32768,
+      "bytes_per_user": 3758096384,
+      "users": 19
+    }
+  ]
+}

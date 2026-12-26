@@ -1,0 +1,71 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "layers": 24,
+  "kinds": [
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention"
+  ],
+  "count": {
+    "full_attention": 6,
+    "linear_attention": 18
+  },
+  "heads": 8,
+  "kv_heads": 2,
+  "head_dim": 256,
+  "rows": [
+    {
+      "tokens": 256,
+      "attention_bytes": 3145728,
+      "recurrent_bytes": 19759104
+    },
+    {
+      "tokens": 1024,
+      "attention_bytes": 12582912,
+      "recurrent_bytes": 19759104
+    },
+    {
+      "tokens": 4096,
+      "attention_bytes": 50331648,
+      "recurrent_bytes": 19759104
+    }
+  ],
+  "state_shapes": [
+    [
+      1,
+      6144,
+      4
+    ],
+    [
+      1,
+      16,
+      128,
+      128
+    ]
+  ],
+  "per_token_bytes": 12288.0,
+  "fixed_bytes": 19759104,
+  "all_attention_per_token_bytes": 49152.0,
+  "break_even_tokens": 536.0
+}

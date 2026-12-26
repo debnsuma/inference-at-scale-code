@@ -1,0 +1,71 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "weights_bytes": 3441149952,
+  "flops_per_token": 3440902144,
+  "vocab": 151936,
+  "layers": 28,
+  "bandwidth_bytes_per_s": 1761107395885.8188,
+  "compute_flops_per_s": 247422916367413.75,
+  "rows": [
+    {
+      "kind": "decode",
+      "tokens": 1,
+      "ms": 27.958188904449344,
+      "intensity": 1.016992124381565,
+      "flops_per_s": 125173429937.12517,
+      "bytes_per_s": 123082005195.70729,
+      "compute_share": 0.0005059087968684652,
+      "memory_share": 0.06988898319503015
+    },
+    {
+      "kind": "prefill",
+      "tokens": 16,
+      "ms": 27.995429001748562,
+      "intensity": 16.015911927339342,
+      "flops_per_s": 1968648330288.4087,
+      "bytes_per_s": 122918278972.7948,
+      "compute_share": 0.007956612747078932,
+      "memory_share": 0.06979601542753625
+    },
+    {
+      "kind": "prefill",
+      "tokens": 128,
+      "ms": 27.82390103675425,
+      "intensity": 129.08288711970667,
+      "flops_per_s": 15964460563212.838,
+      "bytes_per_s": 123676041955.9565,
+      "compute_share": 0.0645229665772196,
+      "memory_share": 0.07022629184618734
+    },
+    {
+      "kind": "prefill",
+      "tokens": 512,
+      "ms": 28.61594338901341,
+      "intensity": 529.4368060924304,
+      "flops_per_s": 63666307103873.98,
+      "bytes_per_s": 120252892075.58221,
+      "compute_share": 0.2573177458200028,
+      "memory_share": 0.06828254333410272
+    },
+    {
+      "kind": "prefill",
+      "tokens": 2048,
+      "ms": 55.39372400380671,
+      "intensity": 2327.4313461873808,
+      "flops_per_s": 144583893017656.84,
+      "bytes_per_s": 62121657532.24175,
+      "compute_share": 0.5843593436711222,
+      "memory_share": 0.03527420171953522
+    },
+    {
+      "kind": "prefill",
+      "tokens": 8192,
+      "ms": 231.55135614797473,
+      "intensity": 12664.67133383207,
+      "flops_per_s": 188213249438544.4,
+      "bytes_per_s": 14861281787.530994,
+      "compute_share": 0.7606944910432419,
+      "memory_share": 0.008438600520473042
+    }
+  ]
+}

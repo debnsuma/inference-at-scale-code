@@ -1,0 +1,7 @@
+H = 8, H_kv = 8: K is (1, 8, 64, 8), cache 65536 bytes, formula 65536 bytes, K and V weights 8192, same tokens: True
+H = 8, H_kv = 4: K is (1, 4, 64, 8), cache 32768 bytes, formula 32768 bytes, K and V weights 4096, same tokens: True
+H = 8, H_kv = 2: K is (1, 2, 64, 8), cache 16384 bytes, formula 16384 bytes, K and V weights 2048, same tokens: True
+H = 8, H_kv = 1: K is (1, 1, 64, 8), cache 8192 bytes, formula 8192 bytes, K and V weights 1024, same tokens: True
+
+H_kv = 8: largest gap between grouped and plain multi-head attention: 0.0
+H_kv = 2: largest gap to plain attention with each K, V head copied 4 times: 0.0

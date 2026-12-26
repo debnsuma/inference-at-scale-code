@@ -1,0 +1,76 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "layers": 28,
+  "kv_heads": 8,
+  "head_dim": 128,
+  "bytes_per_token": 114688,
+  "rows": [
+    {
+      "tokens": 256,
+      "measured_bytes": 29360128,
+      "formula_bytes": 29360128
+    },
+    {
+      "tokens": 1024,
+      "measured_bytes": 117440512,
+      "formula_bytes": 117440512
+    },
+    {
+      "tokens": 4096,
+      "measured_bytes": 469762048,
+      "formula_bytes": 469762048
+    },
+    {
+      "tokens": 8192,
+      "measured_bytes": 939524096,
+      "formula_bytes": 939524096
+    }
+  ],
+  "models": [
+    {
+      "model": "GPT-2 small",
+      "layers": 12,
+      "kv_heads": 12,
+      "head_dim": 64,
+      "context": 1024,
+      "bytes_per_token": 36864,
+      "bytes_full_context": 37748736
+    },
+    {
+      "model": "Qwen3-1.7B",
+      "layers": 28,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "context": 32768,
+      "bytes_per_token": 114688,
+      "bytes_full_context": 3758096384
+    },
+    {
+      "model": "Qwen3-4B",
+      "layers": 36,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "context": 32768,
+      "bytes_per_token": 147456,
+      "bytes_full_context": 4831838208
+    },
+    {
+      "model": "Llama 3.1 8B",
+      "layers": 32,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "context": 131072,
+      "bytes_per_token": 131072,
+      "bytes_full_context": 17179869184
+    },
+    {
+      "model": "Llama 3.3 70B",
+      "layers": 80,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "context": 131072,
+      "bytes_per_token": 327680,
+      "bytes_full_context": 42949672960
+    }
+  ]
+}

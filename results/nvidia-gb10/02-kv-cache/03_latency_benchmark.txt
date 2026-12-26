@@ -1,0 +1,20 @@
+context of 256 tokens
+  without the cache: 28.7 ms per token
+  with the cache: 24.6 ms per token
+  speedup: 1.2
+context of 1024 tokens
+  without the cache: 76.5 ms per token
+  with the cache: 25.8 ms per token
+  speedup: 3.0
+context of 2048 tokens
+  without the cache: 166.8 ms per token
+  with the cache: 27.1 ms per token
+  speedup: 6.2
+context of 4096 tokens
+  without the cache: 379.4 ms per token
+  with the cache: 29.5 ms per token
+  speedup: 12.8
+context of 8192 tokens
+  without the cache: 813.9 ms per token
+  with the cache: 36.2 ms per token
+  speedup: 22.5

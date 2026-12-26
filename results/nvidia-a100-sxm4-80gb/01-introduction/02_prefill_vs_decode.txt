@@ -1,0 +1,12 @@
+prompt of 128 tokens
+  prefill: 34.4 ms, so 3726 tokens/s
+  one decode step: 29.8 ms, so 34 tokens/s
+prompt of 512 tokens
+  prefill: 40.3 ms, so 12714 tokens/s
+  one decode step: 29.0 ms, so 35 tokens/s
+prompt of 2048 tokens
+  prefill: 68.3 ms, so 30000 tokens/s
+  one decode step: 29.2 ms, so 34 tokens/s
+prompt of 8192 tokens
+  prefill: 230.8 ms, so 35501 tokens/s
+  one decode step: 29.2 ms, so 34 tokens/s
