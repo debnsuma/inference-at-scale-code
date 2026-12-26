@@ -1,0 +1,10 @@
+swap
+  blocks before it left: [0, 1, 2, 3, 4, 5, 6, 7]
+  blocks after it came back: [5, 4, 3, 2, 1, 0, 8, 9]
+  same tokens as the uninterrupted run: True
+  largest difference in any score: 0.0
+recompute
+  blocks before it left: [0, 1, 2, 3, 4, 5, 6, 7]
+  blocks after it came back: [5, 4, 3, 2, 1, 0, 8, 9]
+  same tokens as the uninterrupted run: True
+  largest difference in any score: 6.661338147750939e-16

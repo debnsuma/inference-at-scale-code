@@ -1,0 +1,40 @@
+reserve
+pass 1 | running: A | waiting: B C | free blocks: 2 | A in
+pass 2 | running: A | waiting: B C | free blocks: 2 | 
+pass 3 | running: A | waiting: B C | free blocks: 2 | 
+pass 4 | running: A | waiting: B C | free blocks: 2 | 
+pass 5 | running: A | waiting: B C | free blocks: 2 | 
+pass 6 | running: A | waiting: B C | free blocks: 2 | 
+pass 7 | running: - | waiting: B C | free blocks: 6 | A done
+pass 8 | running: B | waiting: C | free blocks: 2 | B in
+pass 9 | running: B | waiting: C | free blocks: 2 | 
+pass 10 | running: B | waiting: C | free blocks: 2 | 
+pass 11 | running: B | waiting: C | free blocks: 2 | 
+pass 12 | running: - | waiting: C | free blocks: 6 | B done
+pass 13 | running: C | waiting: - | free blocks: 3 | C in
+pass 14 | running: C | waiting: - | free blocks: 3 | 
+pass 15 | running: C | waiting: - | free blocks: 3 | 
+pass 16 | running: - | waiting: - | free blocks: 6 | C done
+   16 decode passes, 0 preemptions, 0 token rows computed again, 0 bytes moved
+
+recompute
+pass 1 | running: A B C | waiting: - | free blocks: 1 | A in, B in, C in
+pass 2 | running: A B C | waiting: - | free blocks: 0 | 
+pass 3 | running: A B | waiting: C | free blocks: 1 | C out
+pass 4 | running: A B | waiting: C | free blocks: 0 | 
+pass 5 | running: A | waiting: C | free blocks: 3 | B done
+pass 6 | running: A C | waiting: - | free blocks: 1 | C in
+pass 7 | running: - | waiting: - | free blocks: 6 | A done, C done
+   7 decode passes, 1 preemptions, 5 token rows computed again, 0 bytes moved
+
+swap
+pass 1 | running: A B C | waiting: - | free blocks: 1 | A in, B in, C in
+pass 2 | running: A B C | waiting: - | free blocks: 0 | 
+pass 3 | running: A B | waiting: C | free blocks: 1 | C out
+pass 4 | running: A B | waiting: C | free blocks: 0 | 
+pass 5 | running: A | waiting: C | free blocks: 3 | B done
+pass 6 | running: A C | waiting: - | free blocks: 1 | C in
+pass 7 | running: - | waiting: - | free blocks: 6 | A done, C done
+   7 decode passes, 1 preemptions, 0 token rows computed again, 32768 bytes moved
+
+all three policies produced the same tokens: True

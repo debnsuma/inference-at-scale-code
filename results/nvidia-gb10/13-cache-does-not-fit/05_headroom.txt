@@ -1,0 +1,18 @@
+headroom of 0 % of the pool
+  recompute: 320 preemptions, 1819 ms bringing them back, 39.5 in a pass, 2316 tokens/s
+  swap: 320 preemptions, 3607 ms bringing them back, 39.5 in a pass, 2053 tokens/s
+headroom of 2 % of the pool
+  recompute: 96 preemptions, 561 ms bringing them back, 39.4 in a pass, 2519 tokens/s
+  swap: 96 preemptions, 1221 ms bringing them back, 39.4 in a pass, 2391 tokens/s
+headroom of 5 % of the pool
+  recompute: 46 preemptions, 246 ms bringing them back, 38.9 in a pass, 2569 tokens/s
+  swap: 46 preemptions, 637 ms bringing them back, 38.9 in a pass, 2491 tokens/s
+headroom of 10 % of the pool
+  recompute: 25 preemptions, 131 ms bringing them back, 37.3 in a pass, 2577 tokens/s
+  swap: 25 preemptions, 350 ms bringing them back, 37.3 in a pass, 2534 tokens/s
+headroom of 20 % of the pool
+  recompute: 13 preemptions, 69 ms bringing them back, 34.8 in a pass, 2565 tokens/s
+  swap: 13 preemptions, 165 ms bringing them back, 34.8 in a pass, 2547 tokens/s
+headroom of 40 % of the pool
+  recompute: 0 preemptions, 0 ms bringing them back, 27.7 in a pass, 2640 tokens/s
+  swap: 0 preemptions, 0 ms bringing them back, 27.7 in a pass, 2639 tokens/s

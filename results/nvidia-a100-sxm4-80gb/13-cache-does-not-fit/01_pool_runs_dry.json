@@ -1,0 +1,908 @@
+{
+  "reserve": {
+    "seconds": 0.15081879775971174,
+    "tokens": 19,
+    "tokens_per_s": 125.97899122807803,
+    "batch": 1.0,
+    "passes": 16,
+    "preempted": 0,
+    "recomputed_tokens": 0,
+    "bytes_moved": 0,
+    "came_back_different": 0,
+    "prefill_ms": 54.12275390699506,
+    "decode_ms": 94.60159530863166,
+    "recompute_ms": 0.0,
+    "swap_out_ms": 0.0,
+    "swap_in_ms": 0.0,
+    "first_token_median_s": 0.09886429877951741,
+    "pause_median_ms": 6.235518958419561,
+    "pause_worst_ms": 10.759345255792141,
+    "history": [
+      {
+        "step": 1,
+        "events": [
+          [
+            "in",
+            0
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "rows": 7
+          }
+        ],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "rows": 8
+          }
+        ],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "rows": 9
+          }
+        ],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "rows": 10
+          }
+        ],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "rows": 11
+          }
+        ],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "rows": 12
+          }
+        ],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "events": [
+          [
+            "done",
+            0
+          ]
+        ],
+        "running": [],
+        "waiting": [
+          {
+            "name": "B",
+            "rows": 5,
+            "started": false,
+            "on_host": false
+          },
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "events": [
+          [
+            "in",
+            1
+          ]
+        ],
+        "running": [
+          {
+            "name": "B",
+            "blocks": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "rows": 6
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "events": [],
+        "running": [
+          {
+            "name": "B",
+            "blocks": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "rows": 7
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "events": [],
+        "running": [
+          {
+            "name": "B",
+            "blocks": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "rows": 8
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "events": [],
+        "running": [
+          {
+            "name": "B",
+            "blocks": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "rows": 9
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "events": [
+          [
+            "done",
+            1
+          ]
+        ],
+        "running": [],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 3,
+            "started": false,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 13,
+        "events": [
+          [
+            "in",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "C",
+            "blocks": [
+              0,
+              1,
+              2
+            ],
+            "rows": 4
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 14,
+        "events": [],
+        "running": [
+          {
+            "name": "C",
+            "blocks": [
+              0,
+              1,
+              2
+            ],
+            "rows": 5
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 15,
+        "events": [],
+        "running": [
+          {
+            "name": "C",
+            "blocks": [
+              0,
+              1,
+              2
+            ],
+            "rows": 6
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 16,
+        "events": [
+          [
+            "done",
+            2
+          ]
+        ],
+        "running": [],
+        "waiting": []
+      }
+    ]
+  },
+  "recompute": {
+    "seconds": 0.01554109901189804,
+    "tokens": 19,
+    "tokens_per_s": 1222.5647610541491,
+    "batch": 2.2857142857142856,
+    "passes": 7,
+    "preempted": 1,
+    "recomputed_tokens": 5,
+    "bytes_moved": 0,
+    "came_back_different": 0,
+    "prefill_ms": 5.79935684800148,
+    "decode_ms": 7.591051049530506,
+    "recompute_ms": 1.3926876708865166,
+    "swap_out_ms": 0.0,
+    "swap_in_ms": 0.0,
+    "first_token_median_s": 0.004751645959913731,
+    "pause_median_ms": 3.320808056741953,
+    "pause_worst_ms": 6.305641029030085,
+    "history": [
+      {
+        "step": 1,
+        "events": [
+          [
+            "in",
+            0
+          ],
+          [
+            "in",
+            1
+          ],
+          [
+            "in",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1
+            ],
+            "rows": 7
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3
+            ],
+            "rows": 6
+          },
+          {
+            "name": "C",
+            "blocks": [
+              4
+            ],
+            "rows": 4
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 2,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1
+            ],
+            "rows": 8
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3
+            ],
+            "rows": 7
+          },
+          {
+            "name": "C",
+            "blocks": [
+              4,
+              5
+            ],
+            "rows": 5
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 3,
+        "events": [
+          [
+            "out",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 9
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3
+            ],
+            "rows": 8
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 5,
+            "started": true,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 10
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3,
+              4
+            ],
+            "rows": 9
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 5,
+            "started": true,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "events": [
+          [
+            "done",
+            1
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 11
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 5,
+            "started": true,
+            "on_host": false
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "events": [
+          [
+            "in",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 12
+          },
+          {
+            "name": "C",
+            "blocks": [
+              4,
+              3
+            ],
+            "rows": 6
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 7,
+        "events": [
+          [
+            "done",
+            0
+          ],
+          [
+            "done",
+            2
+          ]
+        ],
+        "running": [],
+        "waiting": []
+      }
+    ]
+  },
+  "swap": {
+    "seconds": 0.012377099134027958,
+    "tokens": 19,
+    "tokens_per_s": 1535.0931421211546,
+    "batch": 2.2857142857142856,
+    "passes": 7,
+    "preempted": 1,
+    "recomputed_tokens": 0,
+    "bytes_moved": 32768,
+    "came_back_different": 0,
+    "prefill_ms": 4.020587541162968,
+    "decode_ms": 7.468611467629671,
+    "recompute_ms": 0.0,
+    "swap_out_ms": 0.11893920600414276,
+    "swap_in_ms": 0.08510192856192589,
+    "first_token_median_s": 0.002842102199792862,
+    "pause_median_ms": 3.794756717979908,
+    "pause_worst_ms": 4.7251698561012745,
+    "history": [
+      {
+        "step": 1,
+        "events": [
+          [
+            "in",
+            0
+          ],
+          [
+            "in",
+            1
+          ],
+          [
+            "in",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1
+            ],
+            "rows": 7
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3
+            ],
+            "rows": 6
+          },
+          {
+            "name": "C",
+            "blocks": [
+              4
+            ],
+            "rows": 4
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 2,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1
+            ],
+            "rows": 8
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3
+            ],
+            "rows": 7
+          },
+          {
+            "name": "C",
+            "blocks": [
+              4,
+              5
+            ],
+            "rows": 5
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 3,
+        "events": [
+          [
+            "out",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 9
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3
+            ],
+            "rows": 8
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 5,
+            "started": true,
+            "on_host": true
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "events": [],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 10
+          },
+          {
+            "name": "B",
+            "blocks": [
+              2,
+              3,
+              4
+            ],
+            "rows": 9
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 5,
+            "started": true,
+            "on_host": true
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "events": [
+          [
+            "done",
+            1
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 11
+          }
+        ],
+        "waiting": [
+          {
+            "name": "C",
+            "rows": 5,
+            "started": true,
+            "on_host": true
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "events": [
+          [
+            "in",
+            2
+          ]
+        ],
+        "running": [
+          {
+            "name": "A",
+            "blocks": [
+              0,
+              1,
+              5
+            ],
+            "rows": 12
+          },
+          {
+            "name": "C",
+            "blocks": [
+              4,
+              3
+            ],
+            "rows": 6
+          }
+        ],
+        "waiting": []
+      },
+      {
+        "step": 7,
+        "events": [
+          [
+            "done",
+            0
+          ],
+          [
+            "done",
+            2
+          ]
+        ],
+        "running": [],
+        "waiting": []
+      }
+    ]
+  },
+  "block_size": 4,
+  "pool_blocks": 6,
+  "same": true,
+  "requests": [
+    {
+      "name": "A",
+      "prompt": 6,
+      "limit": 10,
+      "answer": 8
+    },
+    {
+      "name": "B",
+      "prompt": 5,
+      "limit": 8,
+      "answer": 6
+    },
+    {
+      "name": "C",
+      "prompt": 3,
+      "limit": 8,
+      "answer": 5
+    }
+  ]
+}

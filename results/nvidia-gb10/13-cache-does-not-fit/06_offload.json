@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "tokens": 8192,
+  "layers": 28,
+  "layer_bytes": 33554432,
+  "same": true,
+  "rows": [
+    {
+      "offloaded": 0,
+      "ms": 37.20084136875812,
+      "bytes_per_step": 0,
+      "token": 279
+    },
+    {
+      "offloaded": 7,
+      "ms": 40.83434562198818,
+      "bytes_per_step": 234881024,
+      "token": 279
+    },
+    {
+      "offloaded": 14,
+      "ms": 46.32044451136608,
+      "bytes_per_step": 469762048,
+      "token": 279
+    },
+    {
+      "offloaded": 21,
+      "ms": 48.899336496106116,
+      "bytes_per_step": 704643072,
+      "token": 279
+    },
+    {
+      "offloaded": 28,
+      "ms": 53.38326787750702,
+      "bytes_per_step": 939524096,
+      "token": 279
+    }
+  ]
+}

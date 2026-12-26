@@ -1,0 +1,38 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "rows": [
+    {
+      "tokens": 512,
+      "bytes": 58720256,
+      "recompute_ms": 42.47346700867638,
+      "exact": true,
+      "out_plain_ms": 185.827548004454,
+      "in_plain_ms": 1.552229019580409,
+      "out_pinned_ms": 1.4149670023471117,
+      "in_pinned_ms": 1.5090929809957743,
+      "in_pinned_gb_s": 36.23865506545162
+    },
+    {
+      "tokens": 2048,
+      "bytes": 234881024,
+      "recompute_ms": 166.58177497447468,
+      "exact": true,
+      "out_plain_ms": 237.35931699047796,
+      "in_plain_ms": 4.558193002594635,
+      "out_pinned_ms": 4.450323001947254,
+      "in_pinned_ms": 4.485218989429995,
+      "in_pinned_gb_s": 48.7713087177043
+    },
+    {
+      "tokens": 8192,
+      "bytes": 939524096,
+      "recompute_ms": 825.0675600138493,
+      "exact": true,
+      "out_plain_ms": 16.57306298147887,
+      "in_plain_ms": 16.415802005212754,
+      "out_pinned_ms": 16.403497982537374,
+      "in_pinned_ms": 16.414841986261308,
+      "in_pinned_gb_s": 53.305417178693936
+    }
+  ]
+}

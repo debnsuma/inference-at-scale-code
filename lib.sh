@@ -24,6 +24,7 @@ run() {
     shift
     local out="results/$TAG/$CHAPTER"
     mkdir -p "$out"
+    rm -f "$HERE/$CHAPTER"/*.json   # a stale file from a run by hand must not be filed under this name
     echo
     echo "\$ $*"
     "$@" | tee "$out/$name.txt"

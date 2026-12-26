@@ -1,0 +1,22 @@
+pool: 8192 token rows. 300 requests that will need 56868 rows between them.
+
+reserve: 9.5 seconds for the whole queue, 3544 tokens/s, 18.1 sequences in a pass
+reserve: 0 preemptions, 0 token rows computed again, 0 MB moved
+reserve: 0 ms spent bringing sequences back, 0.0 % of the run
+reserve: first token after 4.36 s for the median request
+reserve: longest pause inside an answer: 18 ms for the median request, 97 ms at worst
+
+recompute: 5.4 seconds for the whole queue, 6215 tokens/s, 38.9 sequences in a pass
+recompute: 46 preemptions, 3871 token rows computed again, 0 MB moved
+recompute: 204 ms spent bringing sequences back, 3.8 % of the run
+recompute: first token after 2.01 s for the median request
+recompute: longest pause inside an answer: 84 ms for the median request, 693 ms at worst
+
+swap: 5.3 seconds for the whole queue, 6326 tokens/s, 38.9 sequences in a pass
+swap: 46 preemptions, 0 token rows computed again, 196 MB moved
+swap: 87 ms spent bringing sequences back, 1.6 % of the run
+swap: first token after 1.93 s for the median request
+swap: longest pause inside an answer: 84 ms for the median request, 617 ms at worst
+
+every answer identical under all three: True
+recomputed sequences that came back to a different token: 0
